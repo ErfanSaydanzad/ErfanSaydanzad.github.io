@@ -1,0 +1,240 @@
+/* ==========================================================================
+   Group website: stylesheet
+
+   The rules the design holds to:
+     1. The pages are plain; the colour comes from the physics pictures. The
+        one accent, blue, marks a link or a state and is never decoration.
+     2. Nothing moves that the reader did not point at. No buttons: a thing
+        that leads somewhere is a tile, and it wakes up under the pointer.
+     3. Spacing is in rem, so a reader who enlarges the text gets a page that
+        grows with it.
+     4. Both themes are first-class.
+     5. Small and all at once: every course in one screen of a laptop, every
+        block on the left edge of the header.
+     6. One scale of type: page title 40 px, section 24, tile 17, chapter 15.5,
+        text 17.
+   ========================================================================== */
+
+:root {
+  --ink: #0f1318;
+  --ink-soft: #3b434d;
+  --muted: #48515c;
+  --line: #e2e5e9;
+  --line-strong: #7b8490;
+  --paper: #ffffff;
+  --tile: #f5f5f7;
+  --on-accent: #ffffff;
+  --accent: #084f9e;
+  --warn: #8a2a12;
+
+  /* The dark ground of the pictures, the same in both themes. */
+  --night: #05070a;
+
+  --sans: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+
+  --page: 84rem;
+  --prose: 42rem;
+  --gutter: max(clamp(1.25rem, 3vw, 2.5rem), calc((100% - var(--page)) / 2));
+
+  --title-page: clamp(2rem, 1.6rem + 1.2vw, 2.5rem);
+  --title-section: 1.5rem;
+
+  --band: clamp(2.25rem, 4vw, 3.25rem);
+  --gap: 1rem;
+  --round: 0.75rem;
+
+  color-scheme: light dark;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    --ink: #eceff3;
+    --ink-soft: #c3cad3;
+    --muted: #aab2bd;
+    --line: #262b32;
+    --line-strong: #6f7985;
+    --paper: #0d1014;
+    --tile: #191d23;
+    --on-accent: #06101c;
+    --accent: #8fc1f7;
+    --warn: #ffb59c;
+  }
+}
+
+
+
+
+/* Instrument Sans, SIL Open Font License (assets/fonts/instrument-sans-LICENSE.txt). */
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/instrument-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/instrument-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/instrument-sans-latin-italic.woff2") format("woff2");
+}
+
+
+
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 2rem;
+  padding: 0.2rem var(--gutter);
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: saturate(180%) blur(18px);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 0.55rem;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.brand-mark { width: 1.45rem; height: 1.45rem; flex: none; }
+
+.top-nav { display: flex; flex-wrap: wrap; margin-right: -0.9rem; font-size: 0.92rem; }
+.top-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 0.9rem;
+  color: var(--ink-soft);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.top-nav a:hover { color: var(--accent); }
+.top-nav a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.5em;
+}
+/* On a phone the six words share one line under the name. */
+@media (max-width: 48rem) {
+  .top-nav { margin-inline: -1.1vw; font-size: clamp(0.8rem, 3.45vw, 0.95rem); }
+  .top-nav a { padding-inline: 1.1vw; }
+}
+
+
+
+
+.site-footer { padding: 2.5rem var(--gutter); background: var(--tile); font-size: 0.92rem; }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.75rem 4rem; }
+.footer-name { font-weight: 600; margin: 0; }
+.footer-org, .footer-address { color: var(--muted); margin: 0.2rem 0 0; max-width: 28rem; }
+.footer-links { display: grid; grid-template-columns: repeat(2, auto); gap: 0 2.25rem; align-content: start; }
+.footer-links a { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 44px; color: var(--ink-soft); text-decoration: none; }
+.footer-links a:hover { color: var(--accent); }
+.icon { width: 1.05rem; height: 1.05rem; flex: none; }
+.footer-legal { margin: 2rem 0 0; color: var(--muted); font-size: 0.88rem; max-width: 60rem; }
+@media (max-width: 30rem) { .footer-links { grid-template-columns: 1fr; } }
+
+/* ==========================================================================
+   The pages of a course's notes, in the look of this site (Erfan, 2026-12-31:
+   the old course pages and the new site were mixed).
+
+   A course builds its notes on its own, with its own stylesheet. In the copy
+   inside this site, course-notes.css is loaded after it. The build writes that
+   file from the colours, type, header and footer of site.css, followed by the
+   rules below, so the two can not drift apart (join_course_to_site in
+   tools/build_site.py). The colours of the boxes (definition, theorem, example)
+   stay the course's own: they mean something. Print is left to the course.
+   ========================================================================== */
+
+@view-transition { navigation: auto; }
+
+@media screen {
+  :root {
+    --serif: var(--sans);
+    --wash: var(--tile);
+    --line-strong: color-mix(in srgb, var(--ink) 18%, var(--paper));
+    --accent-soft: color-mix(in srgb, var(--accent) 9%, var(--paper));
+  }
+
+  body { font-size: 1.0625rem; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  html { scroll-padding-top: 1rem; }
+
+  /* What the course's stylesheet adds to the header and the footer, taken away. */
+  .site-header { border-bottom: 0; min-height: 0; }
+  .brand { font-size: inherit; line-height: inherit; }
+  .brand span:last-child { display: inline; }
+  .top-nav { gap: 0; }
+  .top-nav a { margin: 0; }
+  .site-footer { margin-top: var(--band); border-top: 0; }
+  .site-footer .footer-org, .site-footer .footer-address { margin-top: 0.2rem; }
+  .site-footer .footer-legal { margin-top: 2rem; }
+  .site-footer .site-footer-notice { margin-bottom: 1.75rem; max-width: 60rem; }
+
+  /* The way back to the course page, where every other page of the site has it. */
+  .course-toolbar { padding-inline: var(--gutter); font-size: 0.95rem; }
+  .course-toolbar a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+  .course-toolbar a:hover { text-decoration: underline; }
+
+  /* Every page stands in the column of the header. */
+  .layout, .home, .toc-page, .projects-page, .project,
+  .content.projects-page, .content.project { width: auto; max-width: none; margin: 0; padding-inline: var(--gutter); }
+  .content { padding-top: 0.75rem; }
+  .project > * { max-width: var(--measure); }
+  .sidebar-inner { top: 4rem; padding-top: 0.75rem; }
+
+  /* One scale of type, the one of the site. */
+  .simple-header, .chapter-hero { padding: 0 0 0.5rem; margin: 0 0 1.25rem; border-bottom: 0; }
+  .simple-header p, .chapter-hero p, .home-hero p, .sidebar-kicker {
+    margin: 0 0 0.35rem; color: var(--muted); font-size: 0.95rem; font-weight: 400; letter-spacing: 0; text-transform: none;
+  }
+  .simple-header h1, .chapter-hero h1, .home-hero h1, .project-head h1 {
+    max-width: 30ch; font-size: var(--title-page); font-weight: 600; line-height: 1.08; letter-spacing: -0.03em;
+  }
+  .sidebar h2 { color: var(--ink); font-size: 1rem; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; text-transform: none; }
+  .content h2 { font-size: var(--title-section); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; }
+  .content h3 { font-size: 1.2rem; letter-spacing: -0.015em; }
+  .content h4 { font-size: 1.0625rem; letter-spacing: -0.01em; }
+
+  /* The number of an equation belongs to the mathematics. */
+  .eqn-number { color: var(--ink-soft); font-family: "Latin Modern Math", serif; font-size: 1.06em; }
+
+  /* Corners and quiet tiles, as on the other pages. */
+  .callout { border-radius: var(--round); }
+  .chapter-toc a { border-radius: 0 0.4rem 0.4rem 0; }
+  .chapter-nav { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--gap); border-top: 0; padding-top: 0; font-size: 1rem; }
+  .chapter-nav a, .chapter-nav a:last-child {
+    padding: 1rem 1.2rem; border: 0; border-radius: var(--round); background: var(--tile);
+    color: var(--ink); font-weight: 600; line-height: 1.35; text-align: left;
+  }
+  .chapter-nav a:hover { color: var(--accent); }
+  .overview, .preface { padding-top: 0; border-top: 0; }
+  .preface { margin: 2.5rem 0 0; }
+}
+
+@media screen and (max-width: 560px) { .chapter-nav { grid-auto-flow: row; } }
+@media print { .course-toolbar { display: none; } }

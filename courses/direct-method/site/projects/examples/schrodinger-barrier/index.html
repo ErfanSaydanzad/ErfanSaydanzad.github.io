@@ -3,48 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quantum Tunnelling of a Wave Packet through a Rectangular Barrier (Numerical) | Quantum Mechanics and Spectroscopy</title>
+  <title>Quantum Tunnelling of a Wave Packet through a Rectangular Barrier (Numerical) | Direct Method: Molecules</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../../assets/css/site.css?v=f2ba66fb">
+  <link rel="preload" href="../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../assets/css/site.css?v=df99ee26">
   <link rel="preload" href="../../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../../assets/js/main.js?v=f2ba66fb"></script>
+  <script defer src="../../../assets/js/main.js?v=df99ee26"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../../index.html">
+  <a class="brand" href="../../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Quantum Mechanics and Spectroscopy</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../../index.html">Home</a>
-    <a href="../../../toc.html">Contents</a>
-    <a href="../../../projects.html">Projects</a>
+    <a href="../../../../../../index.html">Home</a>
+    <a href="../../../../../../research.html">Research</a>
+    <a href="../../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../../group.html">Group</a>
+    <a href="../../../../../../publications.html">Publications</a>
+    <a href="../../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../../courses/direct-method/index.html">&larr; Direct Method: Molecules</a></nav>
 <main class="content project" id="main">
-<header class="project-head"><p class="project-kicker">Worked example · solved on a computer</p><h1>Quantum Tunnelling of a Wave Packet through a Rectangular Barrier (Numerical)</h1><p class="project-author">Worked example — Quantum Mechanics</p></header>
+<header class="project-head"><p class="project-kicker">Extra to Chapter 2: Simple Model Systems: Solving the Schrödinger Equation</p><h1>Quantum Tunnelling of a Wave Packet through a Rectangular Barrier (Numerical)</h1></header>
 <section class="project-problem" aria-label="The problem"><p class="project-problem-kicker">The problem</p><p>A particle of mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>m</mi>
 </math></span> moves in one dimension and meets a rectangular barrier of height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -422,7 +409,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span> with kinetic part <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> with kinetic part <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>T</mi>
@@ -452,7 +439,7 @@
     <mi>x</mi>
     <mn>2</mn>
   </msup>
-</math></span> and potential part <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and potential part <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>V</mi>
@@ -855,7 +842,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span> is simple in position space, and the two operators do not commute. In fact, their commutator is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is simple in position space, and the two operators do not commute. In fact, their commutator is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">[</mo>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -874,7 +861,7 @@
   <mo>∝</mo>
   <msup>
     <mi>V</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -883,7 +870,7 @@
     <mi>∂</mi>
     <mi>x</mi>
   </msub>
-</math></span>, so they do not commute in general.</p>
+</math></span></span>, so they do not commute in general.</p>
 <h3 id="sec-900-strang-splitting"><span class="sec-number">3.2</span>Strang splitting</h3>
 <p>For a small step <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
@@ -996,7 +983,7 @@
       <mn>3</mn>
     </mrow>
   </msup>
-</math></span> per step (the error is proportional to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> per step (the error is proportional to <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <msup>
     <mi>t</mi>
@@ -1026,7 +1013,7 @@
   </mrow>
   <mo stretchy="false">]</mo>
   <mo stretchy="false">]</mo>
-</math></span> and higher-order commutators). This is a second-order method in time, which is sufficiently accurate for our purposes and superior to the first-order (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and higher-order commutators). This is a second-order method in time, which is sufficiently accurate for our purposes and superior to the first-order (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -1176,7 +1163,7 @@
   <mi mathvariant="normal">Δ</mi>
   <mi>t</mi>
 </math></span> is:</p>
-<ol><li><p><strong>Half potential kick</strong> in position space: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ol><li><p><strong>Half potential kick</strong> in position space: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">←</mo>
   <msup>
@@ -1200,7 +1187,7 @@
     <mspace width="0.167em" />
   </mstyle>
   <mi>ψ</mi>
-</math></span>.</p></li><li><p><strong>Transform to Fourier space</strong>: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></li><li><p><strong>Transform to Fourier space</strong>: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>ψ</mi>
@@ -1217,7 +1204,7 @@
   <mo stretchy="false">[</mo>
   <mi>ψ</mi>
   <mo stretchy="false">]</mo>
-</math></span>.</p></li><li><p><strong>Full kinetic drift</strong>: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></li><li><p><strong>Full kinetic drift</strong>: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>ψ</mi>
@@ -1251,7 +1238,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">˜</mo>
     </mover>
   </mrow>
-</math></span>.</p></li><li><p><strong>Transform back</strong>: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></li><li><p><strong>Transform back</strong>: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo>=</mo>
   <msup>
@@ -1271,7 +1258,7 @@
     </mover>
   </mrow>
   <mo stretchy="false">]</mo>
-</math></span>.</p></li><li><p><strong>Half potential kick</strong> again: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></li><li><p><strong>Half potential kick</strong> again: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">←</mo>
   <msup>
@@ -1295,7 +1282,7 @@
     <mspace width="0.167em" />
   </mstyle>
   <mi>ψ</mi>
-</math></span>.</p></li></ol>
+</math></span></span>.</p></li></ol>
 <p>Repeating this loop marches the packet forward in time. The forward and inverse transforms are done with the Fast Fourier Transform (FFT), so each step is fast. Notice that the whole algorithm is nothing but the two course ideas applied in alternation: multiply by a complex exponential, Fourier transform, multiply by a complex exponential, transform back.</p>
 <h3 id="sec-900-numerical-parameters-and-absorbing-boundaries"><span class="sec-number">3.4</span>Numerical parameters and absorbing boundaries</h3>
 <p>Because we use a finite computational domain and the FFT implies periodic boundary conditions, a packet that reaches the edges would wrap around. To prevent this, we apply a soft absorbing mask near the boundaries:</p>
@@ -1546,7 +1533,7 @@
     <mn>2</mn>
   </msup>
 </math></span> as the packet moves right, strikes the barrier, and splits into a reflected part travelling back to the left and a transmitted part continuing to the right.</p>
-<figure id="fig-2" class="figure animation"><img class="diagram" src="assets/img/anim.gif" alt="Time evolution of the probability density |(x,t)|^2 from t=0 to t=55. The packet approaches the barrier (hatched), ripples as the incident and reflected waves interfere on top of one another, and then separates into two pieces moving in opposite directions. The strip underneath integrates ||^2 on each side of the barrier as the collision happens, so the two curves become R and T rather than being quoted at the end: nothing crosses until the packet arrives near t=20, the transfer is over by t 35, and the two levels are flat afterwards because the pieces have separated for good." loading="lazy"><figcaption>Figure 2. Time evolution of the probability density <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="fig-2" class="figure animation"><img class="diagram" src="assets/img/anim.gif" alt="Time evolution of the probability density |ψ(x,t)|^2 from t=0 to t=55. The packet approaches the barrier (hatched), ripples as the incident and reflected waves interfere on top of one another, and then separates into two pieces moving in opposite directions. The strip underneath integrates |ψ|^2 on each side of the barrier as the collision happens, so the two curves become R and T rather than being quoted at the end: nothing crosses until the packet arrives near t=20, the transfer is over by t ≈ 35, and the two levels are flat afterwards because the pieces have separated for good." loading="lazy"><figcaption>Figure 2. Time evolution of the probability density <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
@@ -1603,7 +1590,7 @@
   <mo>=</mo>
   <mn>55</mn>
 </math></span> the two pieces are cleanly separated: the reflected packet moves left, the transmitted packet moves right.</p>
-<figure id="fig-3" class="figure"><img src="assets/img/fig_snapshots.png" class="diagram" alt="Snapshots of ||^2 at four selected times. Top to bottom: the incident packet approaching; the moment of interaction, showing incident/reflected interference; the reflected and transmitted parts separating; and the final state with a large reflected packet (left) and a smaller transmitted packet (right). The barrier region is shaded grey." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 3. Snapshots of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="fig-3" class="figure"><img src="assets/img/fig_snapshots.png" class="diagram" alt="Snapshots of |ψ|^2 at four selected times. Top to bottom: the incident packet approaching; the moment of interaction, showing incident/reflected interference; the reflected and transmitted parts separating; and the final state with a large reflected packet (left) and a smaller transmitted packet (right). The barrier region is shaded grey." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 3. Snapshots of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
   <mi>ψ</mi>
   <msup>
@@ -1875,7 +1862,7 @@
   <mi>E</mi>
   <mo>=</mo>
   <mn>1.28</mn>
-</math></span> with width <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> with width <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>E</mi>
   <mo>≈</mo>
@@ -1887,7 +1874,7 @@
   <mi>k</mi>
   <mo>≈</mo>
   <mn>0.16</mn>
-</math></span> (since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> (since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>k</mi>
   <mo>≈</mo>
@@ -1902,7 +1889,7 @@
   <mo>=</mo>
   <mn>0.1</mn>
 </math></span>), behaves as the single-energy theory predicts because the transmission varies slowly over that energy range.</p>
-<figure id="fig-4" class="figure"><img src="assets/img/fig_transmission.png" class="diagram" alt="Analytic transmission coefficient T(E) for the barrier (green). The shaded region E&amp;lt;V0 is classically forbidden, yet T&amp;gt;0 there — this is tunnelling. The red dot is the transmission measured from the wave-packet simulation, which agrees with the analytic value at the mean packet energy." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 4. Analytic transmission coefficient <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="fig-4" class="figure"><img src="assets/img/fig_transmission.png" class="diagram" alt="Analytic transmission coefficient T(E) for the barrier (green). The shaded region E&lt;V0 is classically forbidden, yet T&gt;0 there — this is tunnelling. The red dot is the transmission measured from the wave-packet simulation, which agrees with the analytic value at the mean packet energy." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 4. Analytic transmission coefficient <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>T</mi>
   <mo stretchy="false">(</mo>
   <mi>E</mi>
@@ -1974,7 +1961,7 @@
   <mi>T</mi>
 </math></span> and the running norm.</p>
 <h2 id="sec-900-discussion-which-course-methods-were-used"><span class="sec-number">6</span>Discussion: which course methods were used</h2>
-<p>Every step of this project used a tool from the course:</p>
+<p>Every step of this work used a tool from the course:</p>
 <ul><li><p><strong>The momentum representation (Chapter 1).</strong> The split-step method works only because the kinetic operator is diagonal in the momentum representation; the FFT is what makes each time step cheap. Writing the packet as a superposition of plane waves is exactly the change of basis <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
@@ -2023,7 +2010,7 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>φ</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> across each interface, solve for the amplitudes. The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
@@ -2065,19 +2052,33 @@
   <mi>T</mi>
   <mo>=</mo>
   <mn>0.30</mn>
-</math></span>, conserving probability and matching the analytic transmission coefficient. The project shows tunnelling directly and demonstrates how the course's methods — complex exponentials, the Fourier transform, and the PDE viewpoint — combine into a single working calculation.</p>
-<p>The split-step Fourier method is versatile and can be extended to more complex potentials and higher dimensions. It also illustrates the deep connection between operator splitting and the Baker–Campbell–Hausdorff formula, a topic that appears in advanced quantum mechanics. This project thus serves as both a concrete application of course material and a stepping stone to more sophisticated simulations.</p>
+</math></span>, conserving probability and matching the analytic transmission coefficient. The simulation shows tunnelling directly and demonstrates how the course's methods — complex exponentials, the Fourier transform, and the PDE viewpoint — combine into a single working calculation.</p>
+<p>The split-step Fourier method is versatile and can be extended to more complex potentials and higher dimensions. It also illustrates the deep connection between operator splitting and the Baker–Campbell–Hausdorff formula, a topic that appears in advanced quantum mechanics. This calculation thus serves as both a concrete application of course material and a stepping stone to more sophisticated simulations.</p>
 <h2 id="sec-900-references">References</h2>
 <ul><li><p>D. J. Griffiths, <em>Introduction to Quantum Mechanics</em>, Cambridge University Press, 3rd ed., 2018.</p></li><li><p>M. L. Boas, <em>Mathematical Methods in the Physical Sciences</em>, Wiley, 3rd ed., 2006.</p></li><li><p>R. W. Hamming, <em>Numerical Methods for Scientists and Engineers</em>, Dover, 1986 (for split-step methods).</p></li></ul>
 <h2 id="sec-900-acknowledgments">Acknowledgments</h2>
 <p>The Python implementation uses NumPy and Matplotlib, which are open-source libraries.</p>
-<p class="project-back"><a href="../../../projects.html">← All projects</a></p>
+<p class="project-back"><a href="../../../chapters/chapter-02/index.html#extra-schrodinger-barrier">&larr; Back to Chapter 2: Simple Model Systems: Solving the Schrödinger Equation</a></p>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

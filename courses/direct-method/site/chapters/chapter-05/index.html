@@ -3,51 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chapter 5: Many-Electron Atoms | Quantum Mechanics and Spectroscopy</title>
+  <title>Chapter 5: Many-Electron Atoms | Direct Method: Molecules</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=f2ba66fb">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=df99ee26">
   <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../assets/js/main.js?v=f2ba66fb"></script>
+  <script defer src="../../assets/js/main.js?v=df99ee26"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../index.html">
+  <a class="brand" href="../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Quantum Mechanics and Spectroscopy</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../index.html">Home</a>
-    <a href="../../toc.html">Contents</a>
-    <a href="../../projects.html">Projects</a>
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/direct-method/index.html">&larr; Direct Method: Molecules</a></nav>
 <main class="layout" id="main">
   <aside class="sidebar">
   <div class="sidebar-inner">
-    <p class="sidebar-kicker">Chapter 5</p>
-    <h2>Many-Electron Atoms</h2>
+    <h2>In this chapter</h2>
     <nav class="chapter-toc" aria-label="Chapter contents">
       <a class="toc-level-2" href="#sec-5-introduction"><span>5.1 Introduction</span></a>
 <a class="toc-level-2" href="#sec-5-identical-particles-and-antisymmetry"><span>5.2 Identical Particles and Antisymmetry</span></a>
@@ -59,7 +45,8 @@
 <a class="toc-level-2" href="#sec-5-heavier-atoms-screening-and-the-quantum-defect"><span>5.8 Heavier Atoms: Screening and the Quantum Defect</span></a>
 <a class="toc-level-2" href="#sec-5-term-symbols"><span>5.9 Term Symbols</span></a>
 <a class="toc-level-2" href="#sec-5-states-inside-a-continuum"><span>5.10 States Inside a Continuum</span></a>
-<a class="toc-level-3" href="#sec-5-first-pass-self-checks-counting-improving-and-missing"><span>5.10.1 First-Pass Self-Checks: Counting, Improving, and Missing</span></a>
+<a class="toc-level-3" href="#sec-5-two-thresholds"><span>5.10.1 Two Thresholds</span></a>
+<a class="toc-level-3" href="#sec-5-first-pass-self-checks-counting-improving-and-missing"><span>5.10.2 First-Pass Self-Checks: Counting, Improving, and Missing</span></a>
 <a class="toc-level-2" href="#sec-5-summary"><span>5.11 Summary</span></a>
 <a class="toc-level-2" href="#sec-5-exercises"><span>5.12 Exercises</span></a>
 <a class="toc-level-2" href="#sec-5-project-screening-and-the-quantum-defect"><span>5.13 Project: Screening and the Quantum Defect</span></a>
@@ -73,12 +60,13 @@
       <h1>Many-Electron Atoms</h1>
     </header>
     <h2 id="sec-5-introduction"><span class="sec-number">5.1</span>Introduction</h2>
+<p>Chapter 4 solved hydrogen because it has one electron. The next atom has two, and they repel each other. How much of hydrogen survives the second electron, and what is new?</p>
 <p>When a second electron is added to hydrogen, the problem ceases to be solvable in closed form. This is not merely a matter of difficulty: the situation is the same as that of the three-body problem in classical mechanics, and no exact expression exists for the ground-state energy of helium.</p>
 <p>The character of the subject therefore changes at this point. From here on we work with controlled approximations, and the essential skill is to judge how good each one is. Helium is a convenient case in which to develop that skill. Three successively better treatments, each requiring about a page of algebra, bring us to within two percent of the true answer, and each of them introduces an idea that is used repeatedly later.</p>
 <p>Four results are established in this chapter:</p>
 <ol><li><p><strong>Antisymmetry</strong>, from which the Pauli principle follows as a theorem rather than a postulate;</p></li><li><p><strong>Screening</strong>, which we compute rather than assume, and which breaks hydrogen's accidental <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
-</math></span>-degeneracy and produces the <em>quantum defect</em>;</p></li><li><p><strong>Exchange</strong>, an energy splitting of nearly an electron volt that arises from antisymmetry alone and has no classical analogue;</p></li><li><p><strong>Term symbols</strong>, the notation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>-degeneracy and produces the <em>quantum defect</em> (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-heavier-atoms-screening-and-the-quantum-defect">5.8</a>);</p></li><li><p><strong>Exchange</strong>, an energy splitting of nearly an electron volt that the repulsion produces only because of antisymmetry, and that has no classical analogue;</p></li><li><p><strong>Term symbols</strong>, the notation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi />
     <mrow data-mjx-texclass="ORD">
@@ -93,11 +81,62 @@
     <mi>J</mi>
   </msub>
 </math></span> in which tables of atomic data are written.</p></li></ol>
-<p>The chapter closes with a state that can decay without absorbing radiation, namely a bound state degenerate with a continuum. Such states are the subject of the final chapters of this book, and helium provides the simplest example of one.</p>
-<section class="callout remark" id="remark-rem-me-first-pass"><header><span class="callout-kind">Remark 5.1.1</span><span class="callout-title">First-pass route</span></header><p> Read antisymmetry (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-identical-particles-and-antisymmetry">5.2</a>), the helium Hamiltonian (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-helium-the-hamiltonian">5.3</a>), and then the three successive treatments of the same atom in Secs. <a class="xref" href="../chapter-05/index.html#sec-5-first-approximation-independent-electrons">5.4</a>, <a class="xref" href="../chapter-05/index.html#sec-5-second-approximation-first-order-perturbation-theory">5.5</a> and <a class="xref" href="../chapter-05/index.html#sec-5-third-approximation-the-variational-method">5.6</a>, which are the core of the chapter: one problem solved three times, each time better, with the reason for the improvement visible. Add exchange (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-exchange-singlet-and-triplet-helium">5.7</a>), then work the three self-checks in Sec. <a class="xref" href="../chapter-05/index.html#sec-5-first-pass-self-checks-counting-improving-and-missing">5.10.1</a> before the Summary. Screening and the quantum defect (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-heavier-atoms-screening-and-the-quantum-defect">5.8</a>) are needed for Chapters 8–11 and for the companion course <em>Quantum Chemistry</em>; term symbols (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-term-symbols">5.9</a>) are notation to consult rather than to learn in one pass; autoionization (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-states-inside-a-continuum">5.10</a>) is the seed of Chapters 10 and 11 and may be postponed.</p></section>
-<section class="callout remark" id="remark-rem-me-variational-recall"><header><span class="callout-kind">Remark 5.1.2</span><span class="callout-title">Prerequisite recall: the variational principle is the same one</span></header><p> Chapter 1 minimized the Rayleigh quotient <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The chapter closes with a state that can decay without emitting radiation, namely a bound state degenerate with a continuum. Such states are the subject of the final chapters of this book, and helium provides the simplest example of one.</p>
+<figure id="chapter-05-opener" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/device_ch05_dark.png"><img src="assets/img/device_ch05.png" class="diagram own-dark" alt="Earned in this chapter: the second threshold. A level can lie below the upper threshold and above the lower one at the same time." loading="lazy" style="--figure-width: 60%;"></picture><figcaption>Earned in this chapter: the second threshold. A level can lie below
+	the upper threshold and above the lower one at the same time.</figcaption></figure>
+<p>Figure <a class="xref" href="../chapter-05/index.html#chapter-05-fig-1">5.1</a> is the situation of the chapter: helium, the simplest atom with two electrons, and the three distances that its energy depends on.</p>
+<figure id="chapter-05-fig-1" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch05_fig00_helium_setup_dark.png"><img src="assets/img/ch05_fig00_helium_setup.png" class="diagram own-dark" alt="The situation of this chapter. Left: a sealed glass cell of helium gas. Inset: one helium atom before any approximation is made, a nucleus of charge +2e and two electrons, with the three distances of its Hamiltonian, Eq. (5.3): r1 and r2 from the nucleus to each electron (solid), and r12 between the electrons (dashed). The solid distances each join one electron to a fixed center, which is what makes a product wavefunction thinkable; the dashed one joins two moving particles, which is what makes a product wavefunction wrong. Each approximation in this chapter is a different answer to what to do about the dashed line. The questions: how much does the repulsion along r12 raise the energy, how does the sign rule for two identical electrons sort the levels, and how can a level lie inside a continuum?" loading="lazy" style="--figure-width: 96%;"></picture><figcaption>Figure 5.1. The situation of this chapter. Left: a sealed glass cell of
+	helium gas. Inset: one helium atom before any approximation is made, a
+	nucleus of charge <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mn>2</mn>
+  <mi>e</mi>
+</math></span> and two electrons, with the three distances of
+	its Hamiltonian, Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-helium-hamiltonian">(5.3)</a>: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>r</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>r</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>
+	from the nucleus to each electron (solid), and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>r</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>12</mn>
+    </mrow>
+  </msub>
+</math></span> between the
+	electrons (dashed). The solid distances each join one electron to a
+	fixed center, which is what makes a product wavefunction thinkable; the
+	dashed one joins two moving particles, which is what makes a product
+	wavefunction wrong. Each approximation in this chapter is a different
+	answer to what to do about the dashed line. The questions: how much does
+	the repulsion along <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>r</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>12</mn>
+    </mrow>
+  </msub>
+</math></span> raise the energy, how does the sign rule for
+	two identical electrons sort the levels, and how can a level lie inside
+	a continuum?</figcaption></figure>
+<section class="callout remark" id="remark-rem-me-first-pass"><header><span class="callout-kind">Remark 5.1.1</span> <span class="callout-title">First-pass route</span></header><p> Read antisymmetry (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-identical-particles-and-antisymmetry">5.2</a>), the helium Hamiltonian (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-helium-the-hamiltonian">5.3</a>), and then the three successive treatments of the same atom in Secs. <a class="xref" href="../chapter-05/index.html#sec-5-first-approximation-independent-electrons">5.4</a>, <a class="xref" href="../chapter-05/index.html#sec-5-second-approximation-first-order-perturbation-theory">5.5</a> and <a class="xref" href="../chapter-05/index.html#sec-5-third-approximation-the-variational-method">5.6</a>, which are the core of the chapter: one problem solved three times, each time better, with the reason for the improvement visible. Add exchange (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-exchange-singlet-and-triplet-helium">5.7</a>), then work the three self-checks in Sec. <a class="xref" href="../chapter-05/index.html#sec-5-first-pass-self-checks-counting-improving-and-missing">5.10.2</a> before the Summary. Screening and the quantum defect (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-heavier-atoms-screening-and-the-quantum-defect">5.8</a>) are needed for Chapters 8–11 and for the companion course <em>Quantum Chemistry</em>; term symbols (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-term-symbols">5.9</a>) are notation to consult rather than to learn in one pass; autoionization (Sec. <a class="xref" href="../chapter-05/index.html#sec-5-states-inside-a-continuum">5.10</a>) is the seed of Chapters 10 and 11. Readers on the way to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <msub>
+      <mi data-mjx-auto-op="false">CO</mi>
+      <mn>2</mn>
+    </msub>
+  </mrow>
+</math></span> need screening and autoionization with its two thresholds now; for the others both can wait.</p></section>
+<section class="callout remark" id="remark-rem-me-variational-recall"><header><span class="callout-kind">Remark 5.1.2</span> <span class="callout-title">Prerequisite recall: the variational principle is the same one</span></header><p> Chapter 1 minimized the Rayleigh quotient <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mrow data-mjx-texclass="ORD">
         <mover accent="true">
@@ -106,15 +145,15 @@
         </mover>
       </mrow>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -123,27 +162,27 @@
     </mover>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mrow data-mjx-texclass="ORD">
     <mo>/</mo>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span> over the two components of a vector, and the minimum was the exact lower eigenvalue because the two-dimensional trial space <em>was</em> the whole space. This chapter minimizes the same quotient over a one-parameter family of functions inside an infinite-dimensional space, so the minimum is an upper bound rather than the answer. Nothing about the principle changes; only the size of the search space does, and with it the meaning of the number that comes out. That distinction — exact diagonalization in a small space versus optimization within a restricted family — is the whole of what separates the methods catalogued in <em>Quantum Chemistry</em>.</p></section>
+</math></span></span> over the two components of a vector, and the minimum was the exact lower eigenvalue because the two-dimensional trial space <em>was</em> the whole space. This chapter minimizes the same quotient over a one-parameter family of functions inside an infinite-dimensional space, so the minimum is an upper bound rather than the answer. Nothing about the principle changes; only the size of the search space does, and with it the meaning of the number that comes out. That distinction — exact diagonalization in a small space versus optimization within a restricted family — is the whole of what separates the methods cataloged in <em>Quantum Chemistry</em>.</p></section>
 <h2 id="sec-5-identical-particles-and-antisymmetry"><span class="sec-number">5.2</span>Identical Particles and Antisymmetry</h2>
 <p>Electrons are indistinguishable, in the sense that no measurement can determine which is which. Formally, the exchange operator <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -190,7 +229,7 @@
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
 </math></span>.</p>
-<section class="callout postulate" id="postulate-def-me-antisymmetry"><header><span class="callout-kind">Postulate 5.2.1</span><span class="callout-title">Antisymmetry</span></header><p> The state of a system of identical fermions changes sign under exchange of any two of them:</p>
+<section class="callout postulate" id="postulate-def-me-antisymmetry"><header><span class="callout-kind">Postulate 5.2.1</span> <span class="callout-title">Antisymmetry</span></header><p> The state of a system of identical fermions changes sign under exchange of any two of them:</p>
 <div class="math-block math-block--numbered" id="eq-eq-me-antisymmetry"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -268,7 +307,7 @@
     </mrow>
   </msub>
 </math></span> are allowed by the formalism, and the symmetric choice describes a perfectly consistent world — one made of bosons. We take the antisymmetric one for electrons because that is what the world does, and the periodic table is the evidence.</p>
-<section class="callout theorem" id="theorem-thm-me-pauli"><header><span class="callout-kind">Theorem 5.2.1</span><span class="callout-title">Pauli exclusion principle</span></header><p> No two identical fermions can occupy the same one-particle spin-orbital.</p></section>
+<section class="callout theorem" id="theorem-thm-me-pauli"><header><span class="callout-kind">Theorem 5.2.1</span> <span class="callout-title">Pauli exclusion principle</span></header><p> No two identical fermions can occupy the same one-particle spin-orbital.</p></section>
 <div class="proof" data-lead="Proof."><p>Setting <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ξ</mi>
@@ -290,7 +329,176 @@
   <mn>0</mn>
 </math></span>. A state with two electrons in the same spin-orbital does not exist.</p></div>
 <p>The exclusion principle is thus not an additional rule imposed on quantum mechanics; it is a two-line consequence of antisymmetry.</p>
-<section class="callout definition" id="definition-def-me-slater"><header><span class="callout-kind">Definition 5.2.1</span><span class="callout-title">Slater determinant</span></header><p> For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>How is an antisymmetric state built? Start with the smallest case.</p>
+<p class="case-head case-head-example">The simplest case: two electrons, two spin-orbitals.</p>
+<p>Put electron <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+</math></span> in the spin-orbital <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ϕ</mi>
+    <mi>a</mi>
+  </msub>
+</math></span> and electron <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+</math></span> in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ϕ</mi>
+    <mi>b</mi>
+  </msub>
+</math></span>: the product <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ϕ</mi>
+    <mi>a</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>1</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>b</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>2</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+</math></span>. Swapping the electrons gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ϕ</mi>
+    <mi>a</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>2</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>b</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>1</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+</math></span>, a different function and not minus the first, so the product is not allowed. The difference of the two,</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mi mathvariant="normal">Ψ</mi>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>,</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>2</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <mfrac>
+    <mn>1</mn>
+    <msqrt>
+      <mn>2</mn>
+    </msqrt>
+  </mfrac>
+  <mrow data-mjx-texclass="OPEN">
+    <mo minsize="1.2em" maxsize="1.2em" stretchy="true">[</mo>
+  </mrow>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>a</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>1</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>b</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>2</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <mo>−</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>a</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>2</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>b</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>ξ</mi>
+    <mn>1</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <mrow data-mjx-texclass="CLOSE">
+    <mo minsize="1.2em" maxsize="1.2em" stretchy="true">]</mo>
+  </mrow>
+</math></div>
+<p>changes sign when <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ξ</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ξ</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> are swapped, and it vanishes when <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ϕ</mi>
+    <mi>b</mi>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>a</mi>
+  </msub>
+</math></span>, which is Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-pauli">5.2.1</a> again. The factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <msqrt>
+    <mn>2</mn>
+  </msqrt>
+</math></span> normalizes it (Example <a class="xref" href="../chapter-05/index.html#example-ex-me-two-electron">5.2.1</a>). The two terms are the two ways of assigning two electrons to two places, with a minus sign on the swapped one: this is a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mo>×</mo>
+  <mn>2</mn>
+</math></span> determinant.</p>
+<p class="case-head case-head-theorem">In general: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>N</mi>
+</math></span> electrons.</p>
+<p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>N</mi>
+</math></span> electrons there are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>N</mi>
+  <mo>!</mo>
+</math></span> assignments, each with the sign of its permutation, and a determinant is exactly that sum.</p>
+<section class="callout definition" id="definition-def-me-slater"><header><span class="callout-kind">Definition 5.2.1</span> <span class="callout-title">Slater determinant</span></header><p> For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>N</mi>
 </math></span> electrons occupying spin-orbitals <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -486,7 +694,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ME-slater">(5.2)</span></div></section>
 <p>This construction works because a determinant changes sign when two rows are interchanged, which is Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-antisymmetry">(5.1)</a>, and vanishes when two columns are equal, which is Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-pauli">5.2.1</a>.</p>
-<section class="callout example" id="example-ex-me-two-electron"><header><span class="callout-kind">Example 5.2.1</span><span class="callout-title">The two-electron determinant</span></header><p> Write out Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-slater">(5.2)</a> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-me-two-electron"><header><span class="callout-kind">Example 5.2.1</span> <span class="callout-title">The two-electron determinant</span></header><p> Write out Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-slater">(5.2)</a> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>N</mi>
   <mo>=</mo>
   <mn>2</mn>
@@ -601,7 +809,7 @@
     <mn>2</mn>
   </msub>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <msub>
     <mi>ϕ</mi>
     <mi>b</mi>
@@ -668,7 +876,7 @@
     <mn>1</mn>
   </msub>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <msub>
     <mi>ϕ</mi>
     <mi>b</mi>
@@ -752,7 +960,7 @@
     <mn>2</mn>
   </msub>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <msub>
     <mi>ϕ</mi>
     <mi>a</mi>
@@ -800,7 +1008,7 @@
       <mn>2</mn>
     </mrow>
   </msup>
-</math></span> gives four terms: two of the form <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> gives four terms: two of the form <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo data-mjx-texclass="OP">∫</mo>
   <mo stretchy="false">|</mo>
   <msub>
@@ -827,7 +1035,7 @@
   </msup>
   <mo>=</mo>
   <mn>1</mn>
-</math></span>, each with prefactor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, each with prefactor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <mn>1</mn>
@@ -836,21 +1044,21 @@
   </mstyle>
 </math></span>, and two cross terms proportional to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ϕ</mi>
         <mi>a</mi>
       </msub>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ϕ</mi>
         <mi>b</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mn>0</mn>
@@ -884,15 +1092,7 @@
   <mi>Z</mi>
   <mo>=</mo>
   <mn>2</mn>
-</math></span>. Before writing a single symbol, it is worth drawing the object we are about to describe, because the drawing already contains the whole difficulty of the chapter. There are exactly three distances in this system. Two of them run from the nucleus to an electron. The third runs between the two electrons, and it is the one that will resist every method in this chapter.</p>
-<figure id="chapter-05-fig-1" class="figure"><img src="assets/img/ch05_fig00_helium_setup.png" class="diagram" alt="Helium, before any approximation is made. Every term of Eq. (5.3) is one of the distances marked in the drawing. The two blue terms each involve one electron and a fixed centre, which is what makes a product wavefunction thinkable at all; the red term is measured between two moving particles, which is what makes a product wavefunction wrong. Keep this picture in view: each successive approximation in this chapter is a different answer to the question of what to do about the red line." loading="lazy" style="--figure-width: 96%;"><figcaption>Figure 5.1. Helium, before any approximation is made. Every term of
-	Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-helium-hamiltonian">(5.3)</a> is one of the distances marked in the
-	drawing. The two blue terms each involve one electron and a fixed centre,
-	which is what makes a product wavefunction thinkable at all; the red term
-	is measured between two moving particles, which is what makes a product
-	wavefunction wrong. Keep this picture in view: each successive
-	approximation in this chapter is a different answer to the question of
-	what to do about the red line.</figcaption></figure>
+</math></span>. The inset of Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-1">5.1</a> already contains the whole difficulty of the chapter. There are exactly three distances in this system. Two of them run from the nucleus to an electron. The third runs between the two electrons, and it is the one that will resist every method in this chapter. Keep that picture in view.</p>
 <p>Working in atomic units (Chapter 4, Sec. <a class="xref" href="../chapter-04/index.html#sec-4-atomic-units">4.8</a>), the Hamiltonian is</p>
 <div class="math-block math-block--numbered" id="eq-eq-me-helium-hamiltonian"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -1087,7 +1287,7 @@
     </mrow>
   </msub>
 </math></span>.</p>
-<section class="callout remark" id="remark-rem-me-not-separable"><header><span class="callout-kind">Remark 5.3.1</span><span class="callout-title">Why this cannot be separated</span></header><p> The operators <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark" id="remark-rem-me-not-separable"><header><span class="callout-kind">Remark 5.3.1</span> <span class="callout-title">Why this cannot be separated</span></header><p> The operators <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -1148,7 +1348,7 @@
     <mn>1</mn>
   </msub>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mi>g</mi>
   <mo stretchy="false">(</mo>
   <msub>
@@ -1286,10 +1486,10 @@
       <mn>0</mn>
     </mrow>
   </msubsup>
-</math></span> from Chapter 4, Eqs. <a class="xref" href="../chapter-04/index.html#eq-eq-h-rnl-table">(4.52)</a> and <a class="xref" href="../chapter-04/index.html#eq-eq-h-ylm-table">(4.32)</a>, collected into a single expression.</p>
-<section class="callout example" id="example-ex-me-zeroth"><header><span class="callout-kind">Example 5.4.1</span><span class="callout-title">Zeroth-order energy of helium</span></header><p> Compute the ground-state energy of helium neglecting the electron–electron repulsion.</p>
+</math></span> from Eqs. <a class="xref" href="../chapter-04/index.html#eq-eq-h-rnl-table">(4.44)</a> and <a class="xref" href="../chapter-03/index.html#eq-eq-h-ylm-table">(3.44)</a>, collected into a single expression.</p>
+<section class="callout example" id="example-ex-me-zeroth"><header><span class="callout-kind">Example 5.4.1</span> <span class="callout-title">Zeroth-order energy of helium</span></header><p> Compute the ground-state energy of helium neglecting the electron–electron repulsion.</p>
 <p class="solution-head">Solution.</p>
-<p>Each electron has the hydrogenic energy of Eq. <a class="xref" href="../chapter-04/index.html#eq-eq-h-energies-si">(4.48)</a> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Each electron has the hydrogenic energy of Eq. <a class="xref" href="../chapter-04/index.html#eq-eq-h-energies-si">(4.40)</a> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mo>=</mo>
   <mn>1</mn>
@@ -1406,7 +1606,7 @@
         </msup>
         <mo>=</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
@@ -1423,7 +1623,7 @@
               </mrow>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
         </mrow>
         <mfrac>
           <mn>1</mn>
@@ -1435,7 +1635,7 @@
           </msub>
         </mfrac>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
@@ -1452,7 +1652,7 @@
               </mrow>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>=</mo>
         <mo data-mjx-texclass="OP">∫</mo>
@@ -1575,7 +1775,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ME-first-order-general">(5.6)</span></div>
 <p>This is a six-dimensional integral, but it can be evaluated exactly, and the method is worth following in detail because the same device is used again later.</p>
-<section class="callout theorem" id="theorem-thm-me-5z8"><header><span class="callout-kind">Theorem 5.5.1</span><span class="callout-title">The Coulomb integral for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem" id="theorem-thm-me-5z8"><header><span class="callout-kind">Theorem 5.5.1</span> <span class="callout-title">The Coulomb integral for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mi>s</mi>
 </math></span> orbitals</span></header><p> For the normalized hydrogenic <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -1629,7 +1829,7 @@
 </math><span class="eqn-number" id="mjx-eqn:eq:ME-5Z8">(5.7)</span></div></section>
 <div class="proof" data-lead="Proof."><p>The charge density of electron <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ρ</mi>
   <mo stretchy="false">(</mo>
   <mi>r</mi>
@@ -1679,7 +1879,7 @@
       <mi>r</mi>
     </mrow>
   </msup>
-</math></span>, is spherically symmetric. By the classical shell theorem, the potential it produces at radius <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, is spherically symmetric. By the classical shell theorem, the potential it produces at radius <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
 </math></span> separates into a contribution from the charge inside, which acts as if concentrated at the origin, and one from the shells outside, each of which contributes <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
@@ -1741,7 +1941,7 @@
   <mi>r</mi>
   <mo>.</mo>
 </math></div>
-<p><em>Inner integral.</em> With <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><em>Inner integral.</em> With <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ρ</mi>
   <mstyle scriptlevel="0">
     <mspace width="0.167em" />
@@ -1777,7 +1977,7 @@
       <mi>r</mi>
     </mrow>
   </msup>
-</math></span> and the standard result <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and the standard result <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mn>0</mn>
@@ -1856,7 +2056,7 @@
       <mi>R</mi>
     </mrow>
   </msup>
-</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <mo>=</mo>
   <mn>2</mn>
@@ -1923,7 +2123,7 @@
   </msup>
   <mo>.</mo>
 </math></div>
-<p><em>Outer integral.</em> With <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><em>Outer integral.</em> With <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mi>R</mi>
@@ -1969,7 +2169,7 @@
       <mi>R</mi>
     </mrow>
   </msup>
-</math></span>,</p>
+</math></span></span>,</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
@@ -2270,7 +2470,7 @@
   <mi>R</mi>
   <mo>.</mo>
 </math></div>
-<p>This splits into three elementary integrals, evaluated with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>This splits into three elementary integrals, evaluated with <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mn>0</mn>
@@ -2306,7 +2506,7 @@
       <mn>1</mn>
     </mrow>
   </msup>
-</math></span>:</p>
+</math></span></span>:</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
@@ -2564,7 +2764,7 @@
   </mfrac>
   <mo>.</mo>
 </math></div></div>
-<section class="callout example" id="example-ex-me-first-order"><header><span class="callout-kind">Example 5.5.1</span><span class="callout-title">First-order energy of helium</span></header><p> Use Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-5z8">5.5.1</a> to correct Example <a class="xref" href="../chapter-05/index.html#example-ex-me-zeroth">5.4.1</a>.</p>
+<section class="callout example" id="example-ex-me-first-order"><header><span class="callout-kind">Example 5.5.1</span> <span class="callout-title">First-order energy of helium</span></header><p> Apply Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-5z8">5.5.1</a> to correct Example <a class="xref" href="../chapter-05/index.html#example-ex-me-zeroth">5.4.1</a>.</p>
 <p class="solution-head">Solution.</p>
 <p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>Z</mi>
@@ -2653,16 +2853,16 @@
   <mi mathvariant="normal">%</mi>
 </math></span> too <em>high</em>. This overshoot is to be expected, since the orbitals were not allowed to respond to the repulsion. Each electron is therefore held closer to the nucleus than it actually is, and experiences more repulsion than it actually does. Allowing the orbitals to relax is the subject of the next approximation.</p></section>
 <h2 id="sec-5-third-approximation-the-variational-method"><span class="sec-number">5.6</span>Third Approximation: The Variational Method</h2>
-<section class="callout theorem" id="theorem-thm-me-variational"><header><span class="callout-kind">Theorem 5.6.1</span><span class="callout-title">Variational principle</span></header><p> For any normalized trial state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem" id="theorem-thm-me-variational"><header><span class="callout-kind">Theorem 5.6.1</span> <span class="callout-title">Variational principle</span></header><p> For any normalized trial state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi mathvariant="normal">Ψ</mi>
         <mi>t</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span> and any Hamiltonian <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
@@ -2682,14 +2882,14 @@
     <mtr>
       <mtd>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi mathvariant="normal">Ψ</mi>
               <mi>t</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
         </mrow>
         <mrow data-mjx-texclass="ORD">
           <mover accent="true">
@@ -2698,14 +2898,14 @@
           </mover>
         </mrow>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi mathvariant="normal">Ψ</mi>
               <mi>t</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>≥</mo>
         <msub>
@@ -2719,14 +2919,14 @@
 </math><span class="eqn-number" id="mjx-eqn:eq:ME-variational">(5.8)</span></div></section>
 <div class="proof" data-lead="Proof."><p>Expand <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi mathvariant="normal">Ψ</mi>
         <mi>t</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <munder>
@@ -2738,11 +2938,11 @@
     <mi>n</mi>
   </msub>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>n</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span> in the exact eigenstates, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
@@ -2752,11 +2952,11 @@
     </mover>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>n</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <msub>
@@ -2764,11 +2964,11 @@
     <mi>n</mi>
   </msub>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>n</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <munder>
@@ -2791,14 +2991,14 @@
 </math></span>. Then</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi mathvariant="normal">Ψ</mi>
         <mi>t</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -2807,14 +3007,14 @@
     </mover>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi mathvariant="normal">Ψ</mi>
         <mi>t</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <munder>
@@ -2876,7 +3076,7 @@
 </math></span>.</p></div>
 <p>The principle converts approximation into optimization: we choose a trial state containing adjustable parameters, compute <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mrow data-mjx-texclass="ORD">
         <mover accent="true">
@@ -2885,7 +3085,7 @@
         </mover>
       </mrow>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span>, and minimize the result. The answer obtained is guaranteed to be an upper bound, which is a useful property in practice, since a calculation that returns an energy below the exact value must contain an error.</p>
 <p>The physical shortcoming of Sec. <a class="xref" href="../chapter-05/index.html#sec-5-second-approximation-first-order-perturbation-theory">5.5</a> was that each electron still experienced the full nuclear charge <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -2895,7 +3095,7 @@
 </math></span>, although its partner partly shields it. We therefore allow the orbital exponent to be a free parameter <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span>:</p>
 <div class="math-block math-block--numbered" id="eq-eq-me-trial"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -2907,7 +3107,7 @@
           <mrow data-mjx-texclass="ORD">
             <msup>
               <mi>Z</mi>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msup>
           </mrow>
         </msub>
@@ -2925,7 +3125,7 @@
             <msup>
               <mi>Z</mi>
               <mrow>
-                <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 <mrow data-mjx-texclass="ORD">
                   <mn>3</mn>
                 </mrow>
@@ -2943,7 +3143,7 @@
             <mo form="prefix" lspace="0em" rspace="0em">−</mo>
             <msup>
               <mi>Z</mi>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msup>
             <mi>r</mi>
           </mrow>
@@ -2983,7 +3183,7 @@
           <mrow data-mjx-texclass="ORD">
             <msup>
               <mi>Z</mi>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msup>
           </mrow>
         </msub>
@@ -3003,7 +3203,7 @@
           <mrow data-mjx-texclass="ORD">
             <msup>
               <mi>Z</mi>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msup>
           </mrow>
         </msub>
@@ -3023,9 +3223,14 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ME-trial">(5.9)</span></div>
-<section class="callout example" id="example-ex-me-variational"><header><span class="callout-kind">Example 5.6.1</span><span class="callout-title">The variational energy of helium</span></header><p> Minimize <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-me-variational"><header><span class="callout-kind">Example 5.6.1</span> <span class="callout-title">The variational energy of helium</span></header><p> Find the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>Z</mi>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
+  </msup>
+</math></span> that minimizes <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mrow data-mjx-texclass="ORD">
         <mover accent="true">
@@ -3034,14 +3239,9 @@
         </mover>
       </mrow>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span> over <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <msup>
-    <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
-  </msup>
-</math></span> and evaluate the result for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, and evaluate the result for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>Z</mi>
   <mo>=</mo>
   <mn>2</mn>
@@ -3050,11 +3250,15 @@
 <p>Three expectation values are needed. For a hydrogenic orbital with exponent <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
-</math></span>, Chapter 4's results Eq. <a class="xref" href="../chapter-04/index.html#eq-eq-h-expectation-values">(4.59)</a> give <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, Chapter 4's results Eq. <a class="xref" href="../chapter-04/index.html#eq-eq-h-expectation-values">(4.51)</a> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mo>=</mo>
+  <mn>1</mn>
+</math></span> give <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mn>1</mn>
       <mrow data-mjx-texclass="ORD">
@@ -3062,14 +3266,39 @@
       </mrow>
       <mi>r</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
-</math></span>, and the virial relation for that orbital gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. The kinetic energy follows from the hydrogenic energy: this orbital is the exact ground state of the potential <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <msup>
+    <mi>Z</mi>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
+  </msup>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mi>r</mi>
+</math></span>, with energy <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <msup>
+    <mi>Z</mi>
+    <mrow>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
+      <mrow data-mjx-texclass="ORD">
+        <mn>2</mn>
+      </mrow>
+    </mrow>
+  </msup>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>2</mn>
+</math></span>, so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
     <mrow data-mjx-texclass="ORD">
@@ -3090,10 +3319,70 @@
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
   </mrow>
   <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
   <msup>
     <mi>Z</mi>
     <mrow>
-      <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
+      <mrow data-mjx-texclass="ORD">
+        <mn>2</mn>
+      </mrow>
+    </mrow>
+  </msup>
+  <mo>−</mo>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <msup>
+        <mi>Z</mi>
+        <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
+      </msup>
+      <mrow data-mjx-texclass="ORD">
+        <mo>/</mo>
+      </mrow>
+      <mi>r</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+  <msup>
+    <mi>Z</mi>
+    <mrow>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
+      <mrow data-mjx-texclass="ORD">
+        <mn>2</mn>
+      </mrow>
+    </mrow>
+  </msup>
+  <mo>+</mo>
+  <msup>
+    <mi>Z</mi>
+    <mrow>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
+      <mrow data-mjx-texclass="ORD">
+        <mn>2</mn>
+      </mrow>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>Z</mi>
+    <mrow>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       <mrow data-mjx-texclass="ORD">
         <mn>2</mn>
       </mrow>
@@ -3103,11 +3392,11 @@
     <mo>/</mo>
   </mrow>
   <mn>2</mn>
-</math></span>.</p>
+</math></span></span>.</p>
 <p><em>Kinetic energy</em>, two electrons:</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mrow data-mjx-texclass="ORD">
         <mover accent="true">
@@ -3116,7 +3405,7 @@
         </mover>
       </mrow>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mn>2</mn>
@@ -3125,7 +3414,7 @@
     <msup>
       <mi>Z</mi>
       <mrow>
-        <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+        <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         <mrow data-mjx-texclass="ORD">
           <mn>2</mn>
         </mrow>
@@ -3137,7 +3426,7 @@
   <msup>
     <mi>Z</mi>
     <mrow>
-      <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       <mrow data-mjx-texclass="ORD">
         <mn>2</mn>
       </mrow>
@@ -3150,12 +3439,12 @@
 </math></span> in the operator but the trial exponent <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> in the state:</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mrow data-mjx-texclass="ORD">
@@ -3170,7 +3459,7 @@
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mn>2</mn>
@@ -3197,7 +3486,7 @@
   <mi>Z</mi>
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>.</mo>
 </math></div>
@@ -3206,12 +3495,12 @@
 </math></span>; here the exponent is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span>, so that</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mrow data-mjx-texclass="ORD">
@@ -3226,7 +3515,7 @@
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mfrac>
@@ -3234,7 +3523,7 @@
       <mn>5</mn>
       <msup>
         <mi>Z</mi>
-        <mo data-mjx-alternate="1">′</mo>
+        <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       </msup>
     </mrow>
     <mn>8</mn>
@@ -3250,14 +3539,14 @@
         <mo stretchy="false">(</mo>
         <msup>
           <mi>Z</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">)</mo>
         <mo>=</mo>
         <msup>
           <mi>Z</mi>
           <mrow>
-            <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+            <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             <mrow data-mjx-texclass="ORD">
               <mn>2</mn>
             </mrow>
@@ -3268,7 +3557,7 @@
         <mi>Z</mi>
         <msup>
           <mi>Z</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mfrac>
@@ -3276,7 +3565,7 @@
             <mn>5</mn>
             <msup>
               <mi>Z</mi>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msup>
           </mrow>
           <mn>8</mn>
@@ -3297,7 +3586,7 @@
       <mi>d</mi>
       <msup>
         <mi>Z</mi>
-        <mo data-mjx-alternate="1">′</mo>
+        <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       </msup>
     </mrow>
   </mfrac>
@@ -3305,7 +3594,7 @@
   <mn>2</mn>
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>−</mo>
   <mn>2</mn>
@@ -3333,7 +3622,7 @@
           </mstyle>
           <msup>
             <mi>Z</mi>
-            <mo data-mjx-alternate="1">′</mo>
+            <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
           </msup>
           <mo>=</mo>
           <mi>Z</mi>
@@ -3364,7 +3653,7 @@
   <mn>2</mn>
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span>,</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -3378,7 +3667,7 @@
   <msup>
     <mi>Z</mi>
     <mrow>
-      <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       <mrow data-mjx-texclass="ORD">
         <mn>2</mn>
       </mrow>
@@ -3387,7 +3676,7 @@
   <mo>−</mo>
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -3404,7 +3693,7 @@
   <msup>
     <mi>Z</mi>
     <mrow>
-      <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       <mrow data-mjx-texclass="ORD">
         <mn>2</mn>
       </mrow>
@@ -3415,7 +3704,7 @@
   <msup>
     <mi>Z</mi>
     <mrow>
-      <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       <mrow data-mjx-texclass="ORD">
         <mn>2</mn>
       </mrow>
@@ -3426,7 +3715,7 @@
   <msup>
     <mi>Z</mi>
     <mrow>
-      <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       <mrow data-mjx-texclass="ORD">
         <mn>2</mn>
       </mrow>
@@ -3442,7 +3731,7 @@
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>2</mn>
@@ -3513,7 +3802,7 @@
 <p>The intermediate result <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>1.6875</mn>
@@ -3538,7 +3827,7 @@
 </math></span> eV, against the true value of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>79.0</mn>
-</math></span> eV. This pattern is characteristic. A crude model can be badly wrong; first-order perturbation theory usually overcorrects; and allowing the wave function itself to relax recovers most of the remaining discrepancy. Going further requires trial functions that depend on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV. This pattern is characteristic. A crude model can be badly wrong; first-order perturbation theory usually overcorrects; and allowing the wavefunction itself to relax recovers most of the remaining discrepancy. Going further requires trial functions that depend on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>r</mi>
     <mrow data-mjx-texclass="ORD">
@@ -3547,15 +3836,24 @@
   </msub>
 </math></span> explicitly, which is where quantum chemistry proper begins and where this course stops.</p></section>
 <h2 id="sec-5-exchange-singlet-and-triplet-helium"><span class="sec-number">5.7</span>Exchange: Singlet and Triplet Helium</h2>
-<figure id="chapter-05-fig-2" class="figure"><img src="assets/img/ch05_fig01_singlet_triplet.png" class="diagram" alt="Two integrals with different jobs. J moves both states together and is ordinary electrostatics; K has no classical counterpart and splits them, because the spatial function is symmetric for the singlet and antisymmetric for the triplet. The splitting is a spin effect produced entirely by a spin-independent Hamiltonian." loading="lazy" style="--figure-width: 94%;"><figcaption>Figure 5.2. Two integrals with different jobs. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-05-fig-2" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch05_fig01_singlet_triplet_dark.png"><img src="assets/img/ch05_fig01_singlet_triplet.png" class="diagram own-dark" alt="Two integrals with different jobs. J moves both states together and is ordinary electrostatics; K has no classical counterpart and splits them, because the spatial function is symmetric for the singlet and antisymmetric for the triplet. Since K&gt;0, the triplet lies lower, at J-K. The Hamiltonian contains no spin; the splitting is tied to spin only through antisymmetry." loading="lazy" style="--figure-width: 94%;"></picture><figcaption>Figure 5.2. Two integrals with different jobs. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>J</mi>
 </math></span> moves both states together
 	and is ordinary electrostatics; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>K</mi>
 </math></span> has no classical counterpart and
 	splits them, because the spatial function is symmetric for the singlet
-	and antisymmetric for the triplet. The splitting is a spin effect
-	produced entirely by a spin-independent Hamiltonian.</figcaption></figure>
+	and antisymmetric for the triplet. Since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>K</mi>
+  <mo>&gt;</mo>
+  <mn>0</mn>
+</math></span>, the triplet lies lower,
+	at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>J</mi>
+  <mo>−</mo>
+  <mi>K</mi>
+</math></span>. The Hamiltonian contains no spin; the
+	splitting is tied to spin only through antisymmetry.</figcaption></figure>
 <p>We now excite one electron, to the configuration <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mi>s</mi>
@@ -3587,7 +3885,7 @@
       <mi>s</mi>
     </mrow>
   </msub>
-</math></span>. Antisymmetry of the <em>total</em> state can be achieved in two ways, because the state factorizes into a spatial part and a spin part, and it is sufficient that one of the two be antisymmetric.</p>
+</math></span>. Antisymmetry of the <em>total</em> state can be achieved in two ways, because the state factorizes into a spatial part and a spin part, and it is sufficient that one of the two be antisymmetric. The spin parts were found in Sec. <a class="xref" href="../chapter-03/index.html#sec-3-two-spins-one-half">3.7.1</a>: the triplet is symmetric and the singlet is antisymmetric.</p>
 <div class="math-block math-block--numbered" id="eq-eq-me-singlet-triplet"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -3643,7 +3941,7 @@
                       <mo stretchy="false">(</mo>
                       <mn>2</mn>
                       <mo stretchy="false">)</mo>
-                      <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                      <mo>+</mo>
                       <msub>
                         <mi>ϕ</mi>
                         <mi>b</mi>
@@ -3686,19 +3984,19 @@
                         <mo minsize="1.2em" maxsize="1.2em" stretchy="true">[</mo>
                       </mrow>
                       <mrow data-mjx-texclass="INNER">
-                        <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+                        <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
                         <mrow data-mjx-texclass="ORD">
                           <mo stretchy="false">↑↓</mo>
                         </mrow>
-                        <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+                        <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
                       </mrow>
                       <mo>−</mo>
                       <mrow data-mjx-texclass="INNER">
-                        <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+                        <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
                         <mrow data-mjx-texclass="ORD">
                           <mo stretchy="false">↓↑</mo>
                         </mrow>
-                        <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+                        <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
                       </mrow>
                       <mrow data-mjx-texclass="CLOSE">
                         <mo minsize="1.2em" maxsize="1.2em" stretchy="true">]</mo>
@@ -3764,7 +4062,7 @@
                       <mo stretchy="false">(</mo>
                       <mn>2</mn>
                       <mo stretchy="false">)</mo>
-                      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+                      <mo>−</mo>
                       <msub>
                         <mi>ϕ</mi>
                         <mi>b</mi>
@@ -3796,11 +4094,11 @@
                   <munder>
                     <mrow>
                       <mrow data-mjx-texclass="INNER">
-                        <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+                        <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
                         <mrow data-mjx-texclass="ORD">
                           <mo stretchy="false">↑↑</mo>
                         </mrow>
-                        <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+                        <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
                       </mrow>
                       <mtext> </mtext>
                       <mtext>etc.</mtext>
@@ -3821,7 +4119,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ME-singlet-triplet">(5.11)</span></div>
 <p>Both possibilities are physically admissible, and their energies differ. The calculation below shows precisely why.</p>
-<section class="callout definition" id="definition-def-me-jk"><header><span class="callout-kind">Definition 5.7.1</span><span class="callout-title">Direct and exchange integrals</span></header><div class="math-block math-block--numbered" id="eq-eq-me-j"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout definition" id="definition-def-me-jk"><header><span class="callout-kind">Definition 5.7.1</span> <span class="callout-title">Direct and exchange integrals</span></header><div class="math-block math-block--numbered" id="eq-eq-me-j"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true" columnalign="right left right left" columnspacing="0em 2em 0em" rowspacing="3pt">
     <mtr>
       <mtd>
@@ -4085,8 +4383,8 @@
   </msup>
 </math></span>. The integral <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>K</mi>
-</math></span> admits none, since the orbitals are interchanged between the two factors and no classical charge distribution corresponds to such an expression. It arises only because the wave function must be antisymmetrized.</p>
-<section class="callout theorem" id="theorem-thm-me-splitting"><header><span class="callout-kind">Theorem 5.7.1</span><span class="callout-title">Singlet–triplet splitting</span></header><p> For the states of Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-singlet-triplet">(5.11)</a>,</p>
+</math></span> admits none, since the orbitals are interchanged between the two factors and no classical charge distribution corresponds to such an expression. It arises only because the wavefunction must be antisymmetrized.</p>
+<section class="callout theorem" id="theorem-thm-me-splitting"><header><span class="callout-kind">Theorem 5.7.1</span> <span class="callout-title">Singlet–triplet splitting</span></header><p> For the states of Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-singlet-triplet">(5.11)</a>,</p>
 <div class="math-block math-block--numbered" id="eq-eq-me-splitting"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -4125,6 +4423,14 @@
   <mo>&gt;</mo>
   <mn>0</mn>
 </math></span> for orbitals with overlapping densities, the triplet lies lower.</p></section>
+<p>Figure <a class="xref" href="../chapter-05/index.html#chapter-05-fig-2">5.2</a> draws the two steps: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>J</mi>
+</math></span> lifts both levels together, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>K</mi>
+</math></span> then moves them apart by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>K</mi>
+</math></span>.</p>
 <div class="proof" data-lead="Proof."><p>The one-electron parts give <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ε</mi>
@@ -4135,9 +4441,9 @@
     <mi>ε</mi>
     <mi>b</mi>
   </msub>
-</math></span> regardless of the symmetrization. For the repulsion, we insert Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-singlet-triplet">(5.11)</a> into <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> regardless of the symmetrization. For the repulsion, we insert Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-singlet-triplet">(5.11)</a> into <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi mathvariant="normal">Ψ</mi>
@@ -4146,7 +4452,7 @@
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mn>1</mn>
   <mrow data-mjx-texclass="ORD">
@@ -4159,7 +4465,7 @@
     </mrow>
   </msub>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi mathvariant="normal">Ψ</mi>
@@ -4168,9 +4474,9 @@
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span> and expand the product of the two brackets. Four terms result. Two of them have the form <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and expand the product of the two brackets. Four terms result. Two of them are <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo data-mjx-texclass="OP">∫</mo>
   <mstyle scriptlevel="0">
     <mspace width="-0.167em" />
@@ -4216,14 +4522,64 @@
       <mn>12</mn>
     </mrow>
   </msub>
-</math></span>, each with prefactor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo data-mjx-texclass="OP">∫</mo>
+  <mstyle scriptlevel="0">
+    <mspace width="-0.167em" />
+  </mstyle>
+  <mstyle scriptlevel="0">
+    <mspace width="-0.167em" />
+  </mstyle>
+  <mo data-mjx-texclass="OP">∫</mo>
+  <mo stretchy="false">|</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>b</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mn>1</mn>
+  <mo stretchy="false">)</mo>
+  <msup>
+    <mo stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo stretchy="false">|</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>a</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mn>2</mn>
+  <mo stretchy="false">)</mo>
+  <msup>
+    <mo stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <msub>
+    <mi>r</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>12</mn>
+    </mrow>
+  </msub>
+</math></span></span>, which are equal after renaming <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mo stretchy="false">↔</mo>
+  <mn>2</mn>
+</math></span>; each has prefactor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <mn>1</mn>
       <mn>2</mn>
     </mfrac>
   </mstyle>
-</math></span>, and together give <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, and together they give <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>J</mi>
 </math></span>. The remaining two are the exchange terms, each with prefactor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">±</mo>
@@ -4237,7 +4593,7 @@
   <mo form="prefix" lspace="0em" rspace="0em">±</mo>
   <mi>K</mi>
 </math></span>.</p></div>
-<section class="callout remark" id="remark-rem-me-exchange-mechanism"><header><span class="callout-kind">Remark 5.7.1</span><span class="callout-title">The origin of the splitting</span></header><p> The Hamiltonian <a class="xref" href="../chapter-05/index.html#eq-eq-me-helium-hamiltonian">(5.3)</a> contains no spin operator, yet the two states differ in energy by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark" id="remark-rem-me-exchange-mechanism"><header><span class="callout-kind">Remark 5.7.1</span> <span class="callout-title">The origin of the splitting</span></header><p> The Hamiltonian <a class="xref" href="../chapter-05/index.html#eq-eq-me-helium-hamiltonian">(5.3)</a> contains no spin operator, yet the two states differ in energy by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>K</mi>
 </math></span> and are distinguished only by their spin arrangement. The spin does not cause the splitting; antisymmetry does. The requirement that the total state change sign under exchange ties the spin arrangement to the spatial arrangement, and it is the spatial arrangement to which the Coulomb repulsion is sensitive.</p>
@@ -4261,8 +4617,36 @@
     </mrow>
     <mn>2</mn>
   </msub>
-</math></span> makes the antisymmetric spatial function vanish identically, so that the triplet electrons avoid one another, are further apart on average, and repel less strongly. This is the <em>exchange interaction</em>, and it has no classical counterpart.</p></section>
-<section class="callout example" id="example-ex-me-helium-splitting"><header><span class="callout-kind">Example 5.7.1</span><span class="callout-title">Helium's measured splitting</span></header><p> The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> makes the antisymmetric spatial function vanish identically, so that, with the same two orbitals in both states, the triplet electrons avoid one another, are further apart on average, and repel less strongly. This is the <em>exchange interaction</em>, and it has no classical counterpart.</p>
+<p>This picture holds the two orbitals fixed, and for helium it gives the right order for the wrong reason. In the exact states, computed with correlated wavefunctions, the triplet's electrons repel slightly <em>more</em> than the singlet's: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>1</mn>
+      <mrow data-mjx-texclass="ORD">
+        <mo>/</mo>
+      </mrow>
+      <msub>
+        <mi>r</mi>
+        <mrow data-mjx-texclass="ORD">
+          <mn>12</mn>
+        </mrow>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <mn>0.268</mn>
+</math></span> for the triplet against <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.250</mn>
+</math></span> for the singlet, in atomic units. The triplet is still the lower state because its electrons sit closer to the nucleus. Each electron keeps the other away (the exchange hole), so the other electron screens the nucleus less, the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>s</mi>
+</math></span> electron is drawn in, and the gain in nuclear attraction outweighs the extra repulsion and the extra kinetic energy. Remember the order and the reason separately. Antisymmetry sorts the states into a singlet and a triplet, and the fixed-orbital <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mi>K</mi>
+</math></span> predicts the right order; why the triplet is lower must be read from the whole energy, kinetic and nuclear attraction included, not from the repulsion term alone.</p></section>
+<section class="callout example" id="example-ex-me-helium-splitting"><header><span class="callout-kind">Example 5.7.1</span> <span class="callout-title">Helium's measured splitting</span></header><p> The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mi>s</mi>
   <mn>2</mn>
@@ -4287,7 +4671,7 @@
     </mrow>
   </msup>
   <mi>S</mi>
-</math></span>) above the ground state. Extract <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>) above the ground state. Find <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>K</mi>
 </math></span> and comment on its magnitude.</p>
 <p class="solution-head">Solution.</p>
@@ -4339,14 +4723,14 @@
     <mn>10</mn>
     <mrow data-mjx-texclass="ORD">
       <mo form="prefix" lspace="0em" rspace="0em">−</mo>
-      <mn>4</mn>
+      <mn>5</mn>
     </mrow>
   </msup>
-</math></span> eV, four orders of magnitude smaller. The splitting is therefore not magnetic in origin. It is electrostatic, acting through antisymmetry.</p>
-<p>The consequence is chemical as well as spectroscopic. The rule that electrons in different orbitals favor parallel spins, known as Hund's first rule, is this same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV, more than four orders of magnitude smaller. The splitting is therefore not magnetic in origin. It is electrostatic, acting through antisymmetry.</p>
+<p>The consequence is chemical as well as spectroscopic. The rule that electrons in different orbitals favor parallel spins, known as Hund's first rule, is in the fixed-orbital picture this same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mi>K</mi>
-</math></span>, and it is the reason that the ground state of oxygen is a triplet.</p></section>
+</math></span>, and it makes the ground state of the oxygen atom a triplet. The reason the high-spin level lies lower carries the same subtlety as in Remark <a class="xref" href="../chapter-05/index.html#remark-rem-me-exchange-mechanism">5.7.1</a>.</p></section>
 <section class="callout remark"><header>Remark</header><p>The two families were at one time thought to be different substances and were named <em>parahelium</em> (singlet) and <em>orthohelium</em> (triplet); the names have survived. We note also that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mi>s</mi>
@@ -4374,14 +4758,18 @@
     </mrow>
   </msup>
   <mi>S</mi>
-</math></span> ground state by emission of a single photon, since the transition would have to change <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> ground state by an electric-dipole photon, since the transition would have to change <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>S</mi>
-</math></span>, which the dipole operator of Chapter 3 cannot do. The state is therefore metastable, with a lifetime of about two hours. This may be compared with hydrogen's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, which the dipole operator of Chapter 3 cannot do (and both states are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>s</mi>
+</math></span> states, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>l</mi>
+</math></span> would not change either). Only a far weaker relativistic route remains. The state is therefore metastable, with a measured lifetime of about two hours. This may be compared with hydrogen's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>s</mi>
 </math></span> state in Example <a class="xref" href="../chapter-03/index.html#example-ex-am-integral">3.6.1</a>, which is a second instance of a forbidden route producing a long-lived state.</p></section>
 <h2 id="sec-5-heavier-atoms-screening-and-the-quantum-defect"><span class="sec-number">5.8</span>Heavier Atoms: Screening and the Quantum Defect</h2>
-<figure id="chapter-05-fig-3" class="figure"><img src="assets/img/ch05_fig02_screening.png" class="diagram" alt="The charge a valence electron feels is not a number but a function of where it is. The centrifugal barrier of Chapter 3 decides how far in each l can get, and therefore how much of the nucleus it sees — which is the entire mechanism behind the ordering s&amp;gt;p&amp;gt;d." loading="lazy" style="--figure-width: 88%;"><figcaption>Figure 5.3. The charge a valence electron feels is not a number but a
+<figure id="chapter-05-fig-3" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch05_fig02_screening_dark.png"><img src="assets/img/ch05_fig02_screening.png" class="diagram own-dark" alt="The charge a valence electron feels is not a number but a function of where it is. The centrifugal barrier of Chapter 3 decides how far in each l can get, and therefore how much of the nucleus it sees — which is the entire mechanism behind the ordering s&gt;p&gt;d. Each dot marks the classical closest approach of a sodium state in this model potential at its measured energy: the nucleus itself for 3s, which has no barrier, 0.135 a0 for 3p, and 3.8 a0 for 3d. The core is described by Slater&#x27;s orbitals for sodium." loading="lazy" style="--figure-width: 88%;"></picture><figcaption>Figure 5.3. The charge a valence electron feels is not a number but a
 	function of where it is. The centrifugal barrier of
 	Chapter 3 decides how far in each <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
@@ -4393,17 +4781,70 @@
   <mi>p</mi>
   <mo>&gt;</mo>
   <mi>d</mi>
-</math></span>.</figcaption></figure>
+</math></span>. Each dot marks the classical closest approach of a sodium state in
+	this model potential at its measured energy: the nucleus itself for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+  <mi>s</mi>
+</math></span>,
+	which has no barrier, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.135</mn>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mi>a</mi>
+    <mn>0</mn>
+  </msub>
+</math></span> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+  <mi>p</mi>
+</math></span>, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.8</mn>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mi>a</mi>
+    <mn>0</mn>
+  </msub>
+</math></span> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+  <mi>d</mi>
+</math></span>. The
+	core is described by Slater's orbitals for sodium.</figcaption></figure>
 <p>For atoms with more than two electrons, the practical approach is to retain the one-electron picture and to modify the potential. Each electron is taken to move in a central average field produced by the nucleus together with all the other electrons, so that the machinery of Chapter 3 applies unchanged: the states are labeled <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mi>l</mi>
   <mi>m</mi>
-</math></span>, and Eq. <a class="xref" href="../chapter-03/index.html#eq-eq-am-radial">(3.44)</a> is solved with a modified <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, and Eq. <a class="xref" href="../chapter-03/index.html#eq-eq-am-radial">(3.54)</a> is solved with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>V</mi>
   <mo stretchy="false">(</mo>
   <mi>r</mi>
   <mo stretchy="false">)</mo>
-</math></span>.</p>
+</math></span> replaced by a screened potential <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>V</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mrow data-mjx-texclass="ORD">
+        <mi data-mjx-auto-op="false">scr</mi>
+      </mrow>
+    </mrow>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mi>r</mi>
+  <mo stretchy="false">)</mo>
+</math></span>. (This is not Chapter 3's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>V</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mrow data-mjx-texclass="ORD">
+        <mi data-mjx-auto-op="false">eff</mi>
+      </mrow>
+    </mrow>
+  </msub>
+</math></span>, which adds the centrifugal barrier to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>V</mi>
+</math></span>.)</p>
 <p>The essential feature of this field is its behavior at the two extremes:</p>
 <div class="math-block math-block--numbered" id="eq-eq-me-screened"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -4413,7 +4854,7 @@
           <mi>V</mi>
           <mrow data-mjx-texclass="ORD">
             <mrow data-mjx-texclass="ORD">
-              <mi data-mjx-auto-op="false">eff</mi>
+              <mi data-mjx-auto-op="false">scr</mi>
             </mrow>
           </mrow>
         </msub>
@@ -4500,13 +4941,15 @@
       <mn>2</mn>
     </mrow>
   </msup>
-</math></span> in Eq. <a class="xref" href="../chapter-03/index.html#eq-eq-am-radial">(3.44)</a> excludes states of high <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> in Eq. <a class="xref" href="../chapter-03/index.html#eq-eq-am-radial">(3.54)</a> excludes states of high <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
 </math></span> from the core entirely, while <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> has no barrier at all. It follows that</p>
+</math></span> has no barrier at all. Figure <a class="xref" href="../chapter-05/index.html#chapter-05-fig-3">5.3</a> shows this for sodium: follow each dot to see how close to the nucleus each <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>l</mi>
+</math></span> can come. It follows that</p>
 <div class="math-block math-block--numbered" id="eq-eq-me-defect-ordering"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -4544,7 +4987,7 @@
 </math></span>-degeneracy of Chapter 4 is therefore broken, and in a definite order. The effect is described by a single number for each value of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
 </math></span>.</p>
-<section class="callout definition" id="definition-def-me-defect"><header><span class="callout-kind">Definition 5.8.1</span><span class="callout-title">Quantum defect and effective quantum number</span></header><p> The energies of a series of states of the same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition" id="definition-def-me-defect"><header><span class="callout-kind">Definition 5.8.1</span> <span class="callout-title">Quantum defect and effective quantum number</span></header><p> The energies of a series of states of the same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
 </math></span> converging to an ionization threshold <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -4643,7 +5086,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ME-rydberg-formula">(5.17)</span></div>
-<p>with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>with <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
@@ -4656,12 +5099,14 @@
   </msub>
   <mo>=</mo>
   <mn>13.606</mn>
-</math></span> eV. The number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> eV. The number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>δ</mi>
     <mi>l</mi>
   </msub>
-</math></span> is the <em>quantum defect</em> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> (read “delta <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>l</mi>
+</math></span>”) is the <em>quantum defect</em> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>n</mi>
     <mrow data-mjx-texclass="ORD">
@@ -4675,7 +5120,40 @@
     <mi>δ</mi>
     <mi>l</mi>
   </msub>
-</math></span> the <em>effective quantum number</em>.</p></section>
+</math></span> (read “<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span> star”) the <em>effective quantum number</em>.</p></section>
+<p>How to read it: this is Eq. <a class="xref" href="../chapter-04/index.html#eq-eq-h-energies-ev">(4.41)</a> of hydrogen, measured down from the threshold instead of from zero, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span> replaced by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+</math></span>. The number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+</math></span> is the principal quantum number that a hydrogen level with the same binding energy would have. The core pulls the level down, as if <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span> were reduced by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>δ</mi>
+    <mi>l</mi>
+  </msub>
+</math></span>. For hydrogen itself <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>δ</mi>
+    <mi>l</mi>
+  </msub>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>.</p>
 <p>Two properties make this description useful. First, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>δ</mi>
@@ -4754,7 +5232,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ME-nstar-from-energy">(5.18)</span></div>
-<section class="callout example" id="example-ex-me-sodium"><header><span class="callout-kind">Example 5.8.1</span><span class="callout-title">The quantum defects of sodium</span></header><p> Sodium has one electron outside a closed-shell neon-like core, so that it is hydrogen-like in structure and serves as the standard illustration. Its ionization energy is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-me-sodium"><header><span class="callout-kind">Example 5.8.1</span> <span class="callout-title">The quantum defects of sodium</span></header><p> Sodium has one electron outside a closed-shell neon-like core, so that it is hydrogen-like in structure and serves as the standard illustration. Its ionization energy is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -4765,7 +5243,7 @@
   </msub>
   <mo>=</mo>
   <mn>5.139</mn>
-</math></span> eV above the ground state. The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV above the ground state. Measured from the levels, the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3</mn>
   <mi>s</mi>
 </math></span> ground state is bound by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -4950,9 +5428,28 @@
     <mi>δ</mi>
     <mi>l</mi>
   </msub>
-</math></span>, together with a single mechanism, penetration, thus accounts for the structure of the alkali spectrum. The same description applies to every Rydberg series in this book, including the molecular series of Chapter 9.</p></section>
-<figure id="chapter-05-fig-4" class="figure"><img src="assets/img/ch05_fig03_quantum_defect.png" class="diagram" alt="The three defects of Example 5.8.1, drawn against the hydrogen they are measured from. One number per l, held constant along the whole series, reproduces every level — which is what makes the quantum defect a tool rather than a description." loading="lazy" style="--figure-width: 90%;"><figcaption>Figure 5.4. The three defects of Example <a class="xref" href="../chapter-05/index.html#example-ex-me-sodium">5.8.1</a>, drawn against
-	the hydrogen they are measured from. One number per <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, together with a single mechanism, penetration, thus accounts for the structure of the alkali spectrum (Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-4">5.4</a>: each sodium series stays a fixed step below hydrogen in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span>, largest for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>s</mi>
+</math></span>). The same description applies to every Rydberg series in this book, including the molecular series of Chapter 9.</p></section>
+<figure id="chapter-05-fig-4" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch05_fig03_quantum_defect_dark.png"><img src="assets/img/ch05_fig03_quantum_defect.png" class="diagram own-dark" alt="The three defects of Example 5.8.1, drawn against the hydrogen they are measured from: the energy E (eV) below the ionization threshold against n, for the sodium ns, np and nd levels (black marks) and hydrogen (gray discs). One number per l, held constant along the whole series, reproduces every level — which is what makes the quantum defect a tool rather than a description." loading="lazy" style="--figure-width: 90%;"></picture><figcaption>Figure 5.4. The three defects of Example <a class="xref" href="../chapter-05/index.html#example-ex-me-sodium">5.8.1</a>, drawn against
+	the hydrogen they are measured from: the energy <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>E</mi>
+</math></span> (eV) below the
+	ionization threshold against <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span>, for the sodium <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mi>s</mi>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mi>p</mi>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mi>d</mi>
+</math></span>
+	levels (black marks) and hydrogen (gray discs). One number per <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
 </math></span>, held constant
 	along the whole series, reproduces every level — which is what makes
@@ -4981,7 +5478,7 @@
     </mrow>
   </msup>
 </math></span>. A configuration is not a state, since the angular momenta of the electrons can couple in several ways, giving several energies. The resulting states are labeled by a term symbol.</p>
-<section class="callout definition" id="definition-def-me-term"><header><span class="callout-kind">Definition 5.9.1</span><span class="callout-title">Atomic term symbol</span></header><div class="math-block math-block--numbered" id="eq-eq-me-term"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout definition" id="definition-def-me-term"><header><span class="callout-kind">Definition 5.9.1</span> <span class="callout-title">Atomic term symbol</span></header><div class="math-block math-block--numbered" id="eq-eq-me-term"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -5042,7 +5539,7 @@
 </math></span> doublet, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3</mn>
 </math></span> triplet).</p></section>
-<section class="callout theorem" id="theorem-thm-me-closed-shell"><header><span class="callout-kind">Theorem 5.9.1</span><span class="callout-title">Closed shells and single holes</span></header><p> A filled subshell has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem" id="theorem-thm-me-closed-shell"><header><span class="callout-kind">Theorem 5.9.1</span> <span class="callout-title">Closed shells and single holes</span></header><p> A filled subshell has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>S</mi>
   <mo>=</mo>
   <mn>0</mn>
@@ -5153,7 +5650,7 @@
   <mo>=</mo>
   <mn>2</mn>
 </math></span>.</p>
-<section class="callout example" id="example-ex-me-read-terms"><header><span class="callout-kind">Example 5.9.1</span><span class="callout-title">Reading three term symbols</span></header><p> Assign term symbols to helium's ground state, sodium's ground state, and sodium's first excited state.</p>
+<section class="callout example" id="example-ex-me-read-terms"><header><span class="callout-kind">Example 5.9.1</span> <span class="callout-title">Reading three term symbols</span></header><p> Give the term symbols of helium's ground state, sodium's ground state, and sodium's first excited state.</p>
 <p class="solution-head">Solution.</p>
 <p><em>Helium, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
@@ -5377,9 +5874,9 @@
   <mi>s</mi>
   <mn>2</mn>
   <mi>p</mi>
-</math></span>. That state lies at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. That state is observed at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>60.15</mn>
-</math></span> eV, well above the threshold. It is a perfectly good bound state of the two-electron system, in that both electrons are attached and it has a definite energy, and it is at the same time degenerate with the continuum.</p>
+</math></span> eV, well above the threshold. If the two electrons did not repel, it would be a true bound state, with both electrons attached and a definite energy. It is at the same time degenerate with the continuum, which makes it only <em>quasi-bound</em>.</p>
 <p>Such a state cannot survive. The repulsion <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
@@ -5397,7 +5894,7 @@
   <mn>1</mn>
   <mi>s</mi>
 </math></span> while the other takes up the released energy and leaves. No photon is absorbed or emitted.</p>
-<section class="callout definition" id="definition-def-me-autoionization"><header><span class="callout-kind">Definition 5.10.1</span><span class="callout-title">Autoionization</span></header><p> <em>Autoionization</em> is the decay of a bound state that is degenerate with a continuum, driven by an interaction internal to the system rather than by absorption of radiation.</p></section>
+<section class="callout definition" id="definition-def-me-autoionization"><header><span class="callout-kind">Definition 5.10.1</span> <span class="callout-title">Autoionization</span></header><p> <em>Autoionization</em> is the decay of a bound state that is degenerate with a continuum, driven by an interaction internal to the system rather than by emission or absorption of radiation.</p></section>
 <p>Because the state decays, it is not sharp: it has a width <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Γ</mi>
 </math></span> related to its lifetime by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -5457,8 +5954,404 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ME-he-lifetime">(5.20)</span></div>
-<p>This configuration, a discrete state embedded in and coupled to a continuum, produces the asymmetric spectral profiles that Fano explained in 1961, using this same helium resonance as his example. We do not yet have the tools to treat it, since it requires the continuum normalization mentioned at the end of Chapter 3 and the time-dependent methods of Chapter 6. The treatment is given in full in Chapter 10.</p>
-<p>Two points should be carried forward from this section. A doubly excited atom is a bound state inside a continuum, and it lives for femtoseconds rather than nanoseconds. The cause is the same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>This configuration, a discrete state embedded in and coupled to a continuum, produces the asymmetric spectral profiles that Fano explained in 1961, using this same helium resonance as his example. We do not yet have the tools to treat it, since it requires the energy-normalized continuum of Chapter 2 (Sec. <a class="xref" href="../chapter-02/index.html#sec-2-count-the-box-then-forget-the-box">2.7</a>) and the time-dependent methods of Chapter 6. The treatment is given in full in Chapter 10.</p>
+<h3 id="sec-5-two-thresholds"><span class="sec-number">5.10.1</span>Two Thresholds</h3>
+<p>Where does a level at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>60.15</mn>
+</math></span> eV come from? It looks far away from everything. It is not, once the right threshold is drawn.</p>
+<p>Remove one electron from helium and the other is left in He<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi />
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+    </mrow>
+  </msup>
+</math></span>, which is a hydrogen-like ion with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>Z</mi>
+  <mo>=</mo>
+  <mn>2</mn>
+</math></span>. If the remaining electron is in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mi>s</mi>
+</math></span>, the cost is the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>24.59</mn>
+</math></span> eV above. But the ion may also be left excited. Its <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>s</mi>
+</math></span> level lies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>13.606</mn>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mi>Z</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo stretchy="false">(</mo>
+  <mn>1</mn>
+  <mo>−</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>4</mn>
+    </mfrac>
+  </mstyle>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <mn>40.8</mn>
+</math></span> eV above its <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mi>s</mi>
+</math></span> level. So helium has a <em>second</em> ionization threshold, at</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mn>24.59</mn>
+  <mo>+</mo>
+  <mn>40.8</mn>
+  <mo>=</mo>
+  <mn>65.4</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">eV</mi>
+  </mrow>
+  <mo>.</mo>
+</math></div>
+<p>There is one threshold for each state of the ion that stays behind.</p>
+<p>An electron far from the ion sees a charge of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mn>1</mn>
+</math></span>, whatever the state of the ion. Therefore a Rydberg series hangs below <em>each</em> threshold. The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mi>s</mi>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mi>n</mi>
+  <mi>l</mi>
+</math></span> states hang below <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>24.59</mn>
+</math></span> eV; these are the ordinary excited states of helium. The states with an excited ion hang below <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>65.4</mn>
+</math></span> eV, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>s</mi>
+  <mn>2</mn>
+  <mi>p</mi>
+</math></span> is the lowest member of such a series. It lies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5.25</mn>
+</math></span> eV below its own threshold, which gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <msqrt>
+    <mn>13.606</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mn>5.25</mn>
+  </msqrt>
+  <mo>=</mo>
+  <mn>1.61</mn>
+</math></span>. This is not far from the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+</math></span> of a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>p</mi>
+</math></span> electron around a charge of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mn>1</mn>
+</math></span>, although the two electrons are now so close together that the picture of one of them far away is only a rough one.</p>
+<p>So <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>s</mi>
+  <mn>2</mn>
+  <mi>p</mi>
+</math></span> is bound with respect to its own threshold, and free with respect to the lower one (Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-5">5.5</a>, left: the level sits below the orange threshold and inside the shaded continuum of the green one). This is what a state inside a continuum is:</p>
+<div class="centered"><p><em>a rung of a high ladder, at a height where a lower ladder has already ended.</em></p></div>
+<p>Molecules have many thresholds, and close together. In CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> the lowest one lies at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>13.78</mn>
+</math></span> eV, where the ion is left in its ground state, called <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span>. A higher one lies at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>18.08</mn>
+</math></span> eV, where the ion is left in an excited state called <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span>. Chapter 9 explains the names. The Rydberg series below <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> begins well above <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span>. Every one of its members can fall apart by returning the ion from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span> and giving the energy to the Rydberg electron. These are the states that Chapters 10 and 11 are about (Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-5">5.5</a>, right).</p>
+<figure id="chapter-05-fig-5" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch05_fig04_two_thresholds_dark.png"><img src="assets/img/ch05_fig04_two_thresholds.png" class="diagram own-dark" alt="A state inside a continuum is a level of a higher series. Left: helium (the 1snp levels are drawn with zero quantum defect). Right: CO2, with the measured levels of the two series of Example 5.10.1. The lowest threshold is green, the higher one orange. Shaded: the continuum above the lowest threshold. The short red arrow is the autoionization, the level emptying into that continuum; the vertical arrow is the energy that the electron takes with it. Both energy axes are broken below the lowest threshold, so the ground state (dot) is not to scale." loading="lazy" style="--figure-width: 96%;"></picture><figcaption>Figure 5.5. A state inside a continuum is a level of a higher series. Left:
+	helium (the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mi>s</mi>
+  <mi>n</mi>
+  <mi>p</mi>
+</math></span> levels are drawn with zero quantum defect). Right:
+	CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span>, with the measured levels of the two series of
+	Example <a class="xref" href="../chapter-05/index.html#example-ex-me-co2-defects">5.10.1</a>. The lowest threshold is green, the
+	higher one orange. Shaded: the continuum above the lowest threshold.
+	The short red arrow is the autoionization, the level emptying into
+	that continuum; the vertical arrow is the energy that the electron
+	takes with it. Both energy axes are broken below the lowest threshold,
+	so the ground state (dot) is not to scale.</figcaption></figure>
+<section class="callout example" id="example-ex-me-co2-defects"><header><span class="callout-kind">Example 5.10.1</span> <span class="callout-title">The quantum defects of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span></span></header><p> Six absorption lines of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span>, measured from the ground state of the molecule, belong to two Rydberg series below the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> threshold at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>18.08</mn>
+</math></span> eV:</p>
+<div class="centered"><div class="table-wrap"><table><tr><td>
+			series 1</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.5395</mn>
+</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.7018</mn>
+</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.8000</mn>
+</math></span> eV</td></tr><tr><td>series 2</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.4579</mn>
+</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.6572</mn>
+</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.7725</mn>
+</math></span> eV</td></tr></table></div></div>
+<p>One series has an <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>s</mi>
+</math></span> electron and the other a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>d</mi>
+</math></span> electron. Which is which?</p>
+<p class="solution-head">Solution.</p>
+<p>Apply Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-nstar-from-energy">(5.18)</a> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>E</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mrow data-mjx-texclass="ORD">
+        <mi data-mjx-auto-op="false">th</mi>
+      </mrow>
+    </mrow>
+  </msub>
+  <mo>=</mo>
+  <mn>18.08</mn>
+</math></span> eV. For the first line of each series,</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <msqrt>
+    <mfrac>
+      <mn>13.606</mn>
+      <mrow>
+        <mn>18.08</mn>
+        <mo>−</mo>
+        <mn>17.5395</mn>
+      </mrow>
+    </mfrac>
+  </msqrt>
+  <mo>=</mo>
+  <mn>5.02</mn>
+  <mo>,</mo>
+  <mstyle scriptlevel="0">
+    <mspace width="2em" />
+  </mstyle>
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <msqrt>
+    <mfrac>
+      <mn>13.606</mn>
+      <mrow>
+        <mn>18.08</mn>
+        <mo>−</mo>
+        <mn>17.4579</mn>
+      </mrow>
+    </mfrac>
+  </msqrt>
+  <mo>=</mo>
+  <mn>4.68</mn>
+  <mo>.</mo>
+</math></div>
+<p>The whole table becomes</p>
+<div class="centered"><div class="table-wrap"><table><tr><td>
+			series 1</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>5.02</mn>
+</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>6.00</mn>
+</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>6.97</mn>
+</math></span></td></tr><tr><td>series 2</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>4.68</mn>
+</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5.67</mn>
+</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>6.65</mn>
+</math></span></td></tr></table></div></div>
+<p>In both rows <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+</math></span> grows by one from line to line. That is the sign that the lines form a series and that the threshold is the right one.</p>
+<p>Series 1 has whole numbers: its quantum defect is zero to within <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.03</mn>
+</math></span>. The electron does not enter the core. It is the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>d</mi>
+</math></span> series: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5</mn>
+  <mi>d</mi>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>6</mn>
+  <mi>d</mi>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>7</mn>
+  <mi>d</mi>
+</math></span>. Series 2 does not have whole numbers. Its electron enters the core, and it is the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>s</mi>
+</math></span> series. But which <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span> is the first line? The value <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>4.68</mn>
+</math></span> gives the defect only up to a whole number: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5</mn>
+  <mo>−</mo>
+  <mn>0.32</mn>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>6</mn>
+  <mo>−</mo>
+  <mn>1.32</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>7</mn>
+  <mo>−</mo>
+  <mn>2.32</mn>
+</math></span> are all possible. We choose by comparison. The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>s</mi>
+</math></span> electron of sodium has the defect <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.37</mn>
+</math></span>, so we take <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.32</mn>
+</math></span> to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.35</mn>
+</math></span> and call the lines <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>6</mn>
+  <mi>s</mi>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>7</mn>
+  <mi>s</mi>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>8</mn>
+  <mi>s</mi>
+</math></span>. A molecule of three atoms, and a single sodium atom, are read with the same number. The same freedom exists in series 1, where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mo>=</mo>
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+</math></span> is the simplest choice.</p>
+<p>Two checks. The defect predicts the next line: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>9</mn>
+  <mi>s</mi>
+</math></span> should have <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>9</mn>
+  <mo>−</mo>
+  <mn>1.35</mn>
+  <mo>=</mo>
+  <mn>7.65</mn>
+</math></span> and lie at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>18.08</mn>
+  <mo>−</mo>
+  <mn>13.606</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <msup>
+    <mn>7.65</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>17.848</mn>
+</math></span> eV. It is measured at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.846</mn>
+</math></span> eV. And if the threshold <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span> at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>13.78</mn>
+</math></span> eV is used by mistake, the number under the root is negative. These levels are not bound to that ion at all.</p></section>
+<p>Two points should be carried forward from this section. A doubly excited level above the lowest threshold, like helium's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>s</mi>
+  <mn>2</mn>
+  <mi>p</mi>
+</math></span>, is a bound state inside a continuum, and it lives for femtoseconds rather than the nanoseconds or longer of a level that can only radiate. The cause is the same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -5472,8 +6365,8 @@
     </mrow>
   </msub>
 </math></span> that made the ground state of helium impossible to compute exactly. The term that could not be handled in Remark <a class="xref" href="../chapter-05/index.html#remark-rem-me-not-separable">5.3.1</a> thus turns out to drive the physics at which this course is aimed.</p>
-<h3 id="sec-5-first-pass-self-checks-counting-improving-and-missing"><span class="sec-number">5.10.1</span>First-Pass Self-Checks: Counting, Improving, and Missing</h3>
-<section class="callout example" id="example-ex-me-selfcheck-counting"><header><span class="callout-kind">Example 5.10.1</span><span class="callout-title">Self-check 1: count the states of two electrons in two orbitals</span></header><p> Two orthonormal spatial orbitals <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<h3 id="sec-5-first-pass-self-checks-counting-improving-and-missing"><span class="sec-number">5.10.2</span>First-Pass Self-Checks: Counting, Improving, and Missing</h3>
+<section class="callout example" id="example-ex-me-selfcheck-counting"><header><span class="callout-kind">Example 5.10.2</span> <span class="callout-title">Self-check 1: count the states of two electrons in two orbitals</span></header><p> Two orthonormal spatial orbitals <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ϕ</mi>
     <mi>a</mi>
@@ -5544,7 +6437,7 @@
   <mn>1</mn>
 </math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>a</mi>
       <mstyle scriptlevel="0">
@@ -5557,13 +6450,13 @@
       </mstyle>
       <mo stretchy="false">↑</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span></td><td>1</td></tr><tr><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0</mn>
 </math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>a</mi>
       <mstyle scriptlevel="0">
@@ -5576,12 +6469,12 @@
       </mstyle>
       <mo stretchy="false">↓</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span>,
 			<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>b</mi>
       <mstyle scriptlevel="0">
@@ -5594,12 +6487,12 @@
       </mstyle>
       <mo stretchy="false">↓</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span>,
 			<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>a</mi>
       <mstyle scriptlevel="0">
@@ -5612,12 +6505,12 @@
       </mstyle>
       <mo stretchy="false">↓</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span>,
 			<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>a</mi>
       <mstyle scriptlevel="0">
@@ -5630,14 +6523,14 @@
       </mstyle>
       <mo stretchy="false">↑</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span></td><td>4</td></tr><tr><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>a</mi>
       <mstyle scriptlevel="0">
@@ -5650,9 +6543,9 @@
       </mstyle>
       <mo stretchy="false">↓</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span></td><td>1</td></tr><tr><td></td></tr></table></div></div>
+</math></span></span></td><td>1</td></tr></table></div></div>
 <p>A triplet contributes one state to each of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>M</mi>
@@ -5730,7 +6623,7 @@
 </math></span> below its singlet partner by Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-splitting">5.7.1</a>.</p>
 <p>The three singlets are the two closed-shell determinants <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>a</mi>
       <mstyle scriptlevel="0">
@@ -5743,11 +6636,11 @@
       </mstyle>
       <mo stretchy="false">↓</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>b</mi>
       <mstyle scriptlevel="0">
@@ -5760,7 +6653,7 @@
       </mstyle>
       <mo stretchy="false">↓</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span> together with the open-shell combination, and in general the Hamiltonian mixes all three: the problem in this space is the diagonalization of one <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3</mn>
@@ -5801,12 +6694,12 @@
   <mn>1</mn>
 </math></span>. Chapter 7 earns those labels; the point here is that the block structure comes from symmetry and not from the counting.</p>
 <p>This is a calculation the reader will meet three more times under three different names: it is the full configuration interaction problem in a two-orbital active space in <em>Quantum Chemistry</em>, the Hubbard dimer at half filling in <em>Condensed Matter Physics</em>, and a two-qubit state space in <em>Quantum Computing</em>. Counting it once here is what makes those three recognizable as the same object.</p></section>
-<figure id="chapter-05-fig-5" class="figure"><img src="assets/img/learn_helium_variation.png" class="diagram" alt="What varying one number buys. Left: the trial energy Eq. (5.10) for helium, minimized here rather than quoted. First-order perturbation theory is the single point Z&amp;#x27;=Z=2; the variational calculation is free to slide down the curve to Z&amp;#x27;=27/16 and gains 0.0977 hartree by doing so. Both lie above the exact value in grey, as Theorem 5.6.1 requires. Right: the same gain expressed as a percentage of the binding energy along the isoelectronic series. The gain in hartree never changes — it is exactly (5/16)^2 — while the binding grows as Z^2, so screening matters less and less as the nucleus wins. This is why perturbation theory in 1/Z is a good idea for highly charged ions and a poor one for helium." loading="lazy" style="--figure-width: 99%;"><figcaption>Figure 5.5. What varying one number buys. Left: the trial energy
+<figure id="chapter-05-fig-6" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/learn_helium_variation_dark.png"><img src="assets/img/learn_helium_variation.png" class="diagram own-dark" alt="What varying one number buys. Left: the trial energy Eq. (5.10) for helium, minimized here rather than quoted. First-order perturbation theory is the single point Z&#x27;=Z=2; the variational calculation is free to slide down the curve to Z&#x27;=27/16 and gains 0.0977 hartree by doing so. Both lie above the exact value in gray, as Theorem 5.6.1 requires. Right: the same gain expressed as a percentage of the binding energy along the isoelectronic series. The gain in hartree never changes — it is exactly (5/16)^2 — while the binding grows as Z^2, so screening matters less and less as the nucleus wins. This is why perturbation theory in 1/Z is a good idea for highly charged ions and a poor one for helium." loading="lazy" style="--figure-width: 99%;"></picture><figcaption>Figure 5.6. What varying one number buys. Left: the trial energy
 	Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-ezprime">(5.10)</a> for helium, minimized here rather than quoted.
 	First-order perturbation theory is the single point <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mi>Z</mi>
@@ -5817,7 +6710,7 @@
 	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>27</mn>
@@ -5828,7 +6721,7 @@
 </math></span> and gains <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.0977</mn>
 </math></span> hartree by doing so. Both lie above the
-	exact value in grey, as Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-variational">5.6.1</a> requires. Right:
+	exact value in gray, as Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-variational">5.6.1</a> requires. Right:
 	the same gain expressed as a percentage of the binding energy along the
 	isoelectronic series. The gain in hartree never changes — it is exactly
 	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -5860,9 +6753,9 @@
   </mrow>
   <mi>Z</mi>
 </math></span> is a good idea for highly charged ions and a poor one for helium.</figcaption></figure>
-<section class="callout example" id="example-ex-me-selfcheck-gain"><header><span class="callout-kind">Example 5.10.2</span><span class="callout-title">Self-check 2: what did the variation actually buy?</span></header><p> Using Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-ezprime">(5.10)</a>, compare first-order perturbation theory with the variational result for general <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-me-selfcheck-gain"><header><span class="callout-kind">Example 5.10.3</span> <span class="callout-title">Self-check 2: what did the variation actually buy?</span></header><p> How much lower is the variational result than first-order perturbation theory, for general <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>Z</mi>
-</math></span>, and evaluate the difference for He and for Li<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>? Use Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-ezprime">(5.10)</a>, and evaluate the difference for He and for Li<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi />
     <mrow data-mjx-texclass="ORD">
@@ -5874,7 +6767,7 @@
 <p>First-order perturbation theory keeps the unperturbed orbitals, so it is Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-ezprime">(5.10)</a> evaluated at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mi>Z</mi>
@@ -6041,7 +6934,7 @@
   <mi>Z</mi>
 </math></span></em>. Every term that depends on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>Z</mi>
-</math></span> has cancelled.</p>
+</math></span> has canceled.</p>
 <p>For helium, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>Z</mi>
   <mo>=</mo>
@@ -6098,7 +6991,7 @@
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>7.125</mn>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -6120,12 +7013,12 @@
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>7.2227</mn>
-</math></span> a.u., the same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> a.u., the same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.0977</mn>
 </math></span> a.u. but now only <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1.35</mn>
   <mi mathvariant="normal">%</mi>
-</math></span>. Figure <a class="xref" href="../chapter-05/index.html#chapter-05-fig-5">5.5</a> carries this out to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. Figure <a class="xref" href="../chapter-05/index.html#chapter-05-fig-6">5.6</a> carries this out to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>Z</mi>
   <mo>=</mo>
   <mn>6</mn>
@@ -6140,7 +7033,7 @@
 </math></span>. Relaxing the orbital is therefore essential for neutral helium and increasingly irrelevant for highly charged ions — which is precisely the statement that the electron–electron term is a genuine perturbation only when <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>Z</mi>
 </math></span> is large.</p></section>
-<section class="callout example" id="example-ex-me-selfcheck-correlation"><header><span class="callout-kind">Example 5.10.3</span><span class="callout-title">Self-check 3: the ionization energy, and what the model misses</span></header><p> Predict helium's first ionization energy from the variational model, and account for the difference from the true value.</p>
+<section class="callout example" id="example-ex-me-selfcheck-correlation"><header><span class="callout-kind">Example 5.10.4</span> <span class="callout-title">Self-check 3: the ionization energy, and what the model misses</span></header><p> What first ionization energy of helium does the variational model predict, and what accounts for the difference from the true value?</p>
 <p class="solution-head">Solution.</p>
 <p>Ionizing helium leaves He<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
@@ -6191,7 +7084,7 @@
     </mrow>
   </msup>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -6340,15 +7233,15 @@
 </math></span> eV, which is a chemical bond's worth of energy out of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>79</mn>
 </math></span> eV of binding — small in relative terms and decisive in absolute ones.</p></section>
-<section class="callout misreading" id="misreading-mis-me-zeff"><header><span class="callout-kind">A common misreading 5.10.1</span><span class="callout-title">There is no such thing as <em>the</em> effective charge</span></header><p> Helium has now produced three different “effective nuclear charges”, and none of them is wrong:</p>
+<section class="callout misreading" id="misreading-mis-me-zeff"><header><span class="callout-kind">A common misreading 5.10.1</span> <span class="callout-title">There is no such thing as <em>the</em> effective charge</span></header><p> Helium has now produced three different “effective nuclear charges”, and none of them is wrong:</p>
 <ul><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>1.6875</mn>
-</math></span>, the exponent that minimizes the total energy of the <em>two-electron</em> atom (Example <a class="xref" href="../chapter-05/index.html#example-ex-me-variational">5.6.1</a>);</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, the exponent that minimizes the total energy of the <em>two-electron</em> atom (Example <a class="xref" href="../chapter-05/index.html#example-ex-me-variational">5.6.1</a>);</p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>Z</mi>
     <mrow data-mjx-texclass="ORD">
@@ -6371,7 +7264,7 @@
   </msqrt>
   <mo>=</mo>
   <mn>1.344</mn>
-</math></span>, the charge a hydrogenic orbital would need in order to be bound by helium's <em>measured ionization energy</em>;</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the charge a hydrogenic orbital would need in order to be bound by helium's <em>measured ionization energy</em>;</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>Z</mi>
     <mrow data-mjx-texclass="ORD">
@@ -6387,7 +7280,20 @@
   <mo>=</mo>
   <mn>1.70</mn>
 </math></span> from Slater's empirical screening rules, fitted to reproduce trends across the periodic table.</p></li></ul>
-<p>Each answers a different question, and the second differs from the first chiefly because removing one electron lets the other relax — an energy <em>difference</em> carries relaxation that an orbital exponent does not. Quoting one where another is meant is the most common way to be wrong by several eV while appearing to use the right idea. Whenever a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Each answers a different question. The second differs from the first chiefly in how the repulsion is counted: the total energy shares it between the two electrons, while the ionization energy charges all of it to the one that leaves. The relaxation of the electron left behind matters much less; in the variational model it moves <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>Z</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi mathvariant="normal">e</mi>
+      <mi mathvariant="normal">f</mi>
+      <mi mathvariant="normal">f</mi>
+    </mrow>
+  </msub>
+</math></span> only from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.34</mn>
+</math></span> to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.30</mn>
+</math></span>. Quoting one where another is meant is the most common way to be wrong by several eV while appearing to use the right idea. Whenever a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>Z</mi>
     <mrow data-mjx-texclass="ORD">
@@ -6414,7 +7320,7 @@
   <mn>108.8</mn>
 </math></span> eV; first-order perturbation theory, using <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mn>1</mn>
       <mrow data-mjx-texclass="ORD">
@@ -6427,7 +7333,7 @@
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mn>5</mn>
@@ -6442,7 +7348,7 @@
 </math></span> eV; the variational method with a screened exponent gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mi>Z</mi>
@@ -6462,7 +7368,7 @@
   <msup>
     <mi>Z</mi>
     <mrow>
-      <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       <mrow data-mjx-texclass="ORD">
         <mn>2</mn>
       </mrow>
@@ -6474,7 +7380,7 @@
 </math></span> eV, against the exact <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>79.0</mn>
-</math></span> eV.</p></li><li><p>The variational principle (Thm. <a class="xref" href="../chapter-05/index.html#theorem-thm-me-variational">5.6.1</a>) guarantees an upper bound, so a result below the exact energy indicates an error.</p></li><li><p>Antisymmetry ties spin to spatial symmetry, giving <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV.</p></li><li><p>The variational principle (Thm. <a class="xref" href="../chapter-05/index.html#theorem-thm-me-variational">5.6.1</a>) guarantees an upper bound, so a result below the exact energy indicates an error.</p></li><li><p>Antisymmetry ties spin to spatial symmetry, giving <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -6495,7 +7401,7 @@
   <mi>J</mi>
   <mo>±</mo>
   <mi>K</mi>
-</math></span> (Thm. <a class="xref" href="../chapter-05/index.html#theorem-thm-me-splitting">5.7.1</a>). The triplet lies lower by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> (Thm. <a class="xref" href="../chapter-05/index.html#theorem-thm-me-splitting">5.7.1</a>). The triplet lies lower by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>K</mi>
 </math></span>; for helium's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -6508,7 +7414,7 @@
   <mi>K</mi>
   <mo>=</mo>
   <mn>0.796</mn>
-</math></span> eV, four orders of magnitude larger than any magnetic spin interaction. This is exchange, and it has no classical analogue.</p></li><li><p>In heavier atoms each electron moves in a screened central field running from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV, more than four orders of magnitude larger than the magnetic interaction between the two spins. This is exchange, and it has no classical analogue.</p></li><li><p>In heavier atoms each electron moves in a screened central field running from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mi>Z</mi>
   <mrow data-mjx-texclass="ORD">
@@ -6532,7 +7438,7 @@
   <mi>d</mi>
   <mo>&gt;</mo>
   <mi>f</mi>
-</math></span>.</p></li><li><p>This is described by the quantum defect, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</p></li><li><p>This is described by the quantum defect, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mi>n</mi>
@@ -6573,7 +7479,7 @@
       <mn>2</mn>
     </mrow>
   </msup>
-</math></span>. For sodium: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. For sodium: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>δ</mi>
     <mi>s</mi>
@@ -6631,7 +7537,28 @@
   <mi>τ</mi>
   <mo>≈</mo>
   <mn>18</mn>
-</math></span> fs.</p></li><li><p>Two electrons in two orbitals have <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> fs.</p></li><li><p>There is one ionization threshold for each state of the ion left behind, and a Rydberg series below each. The series below a high threshold lies in the continuum of the lower one (Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-5">5.5</a>). In CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> below the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> threshold, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>δ</mi>
+    <mi>d</mi>
+  </msub>
+  <mo>≈</mo>
+  <mn>0</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>δ</mi>
+    <mi>s</mi>
+  </msub>
+  <mo>≈</mo>
+  <mn>1.3</mn>
+</math></span> (Example <a class="xref" href="../chapter-05/index.html#example-ex-me-co2-defects">5.10.1</a>).</p></li><li><p>Two electrons in two orbitals have <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mrow data-mjx-texclass="OPEN">
       <mo minsize="1.2em" maxsize="1.2em" stretchy="true">(</mo>
@@ -6646,7 +7573,7 @@
   </mrow>
   <mo>=</mo>
   <mn>6</mn>
-</math></span> antisymmetric states, sorting as one triplet and three singlets (Example <a class="xref" href="../chapter-05/index.html#example-ex-me-selfcheck-counting">5.10.1</a>). The same six states reappear as a two-orbital active space in quantum chemistry, as the Hubbard dimer at half filling, and as a two-qubit register.</p></li><li><p>Optimizing the orbital exponent gains exactly <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> antisymmetric states, sorting as one triplet and three singlets (Example <a class="xref" href="../chapter-05/index.html#example-ex-me-selfcheck-counting">5.10.2</a>). The same six states reappear as a two-orbital active space in quantum chemistry, as the Hubbard dimer at half filling, and as a two-qubit register.</p></li><li><p>Optimizing the orbital exponent gains exactly <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>5</mn>
   <mrow data-mjx-texclass="ORD">
@@ -6663,7 +7590,7 @@
   <mn>0.0977</mn>
 </math></span> a.u. over first-order perturbation theory, for every <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>Z</mi>
-</math></span> (Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-variational-gain">(5.21)</a> and Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-5">5.5</a>) — <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> (Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-variational-gain">(5.21)</a> and Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-6">5.6</a>) — <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3.4</mn>
   <mi mathvariant="normal">%</mi>
 </math></span> of the binding for helium and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -6683,13 +7610,30 @@
   <mn>0.38</mn>
 </math></span> eV is imperfect orbital <em>shape</em> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1.14</mn>
-</math></span> eV is <em>correlation</em>, which no product of one-electron functions can supply (Example <a class="xref" href="../chapter-05/index.html#example-ex-me-selfcheck-correlation">5.10.3</a>). That second number is what the companion course <em>Quantum Chemistry</em> spends most of its length recovering.</p></li><li><p>Helium has at least three defensible effective charges — <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV is <em>correlation</em>, which no product of one-electron functions can supply (Example <a class="xref" href="../chapter-05/index.html#example-ex-me-selfcheck-correlation">5.10.4</a>). That second number is what the companion course <em>Quantum Chemistry</em> spends most of its length recovering.</p></li><li><p>Helium has at least three defensible effective charges — <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1.6875</mn>
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1.344</mn>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1.70</mn>
 </math></span> — because each answers a different question (Misreading <a class="xref" href="../chapter-05/index.html#misreading-mis-me-zeff">5.10.1</a>).</p></li></ul>
+<p>In Chapters 4 and 5 the levels were found as if they stood still, though some do not: helium's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>s</mi>
+  <mn>2</mn>
+  <mi>p</mi>
+</math></span> empties itself in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>18</mn>
+</math></span> fs, and even the metastable <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <msup>
+    <mstyle scriptlevel="0">
+      <mspace width="0.167em" />
+    </mstyle>
+    <mn>3</mn>
+  </msup>
+  <mi>S</mi>
+</math></span> level decays in about two hours. Levels are filled by light and emptied by leaks, and both take time. Chapter 6 lets the Hamiltonian depend on time.</p>
 <h2 id="sec-5-exercises"><span class="sec-number">5.12</span>Exercises</h2>
 <ol><li><p><strong>The determinant.</strong> Write out the Slater determinant for three electrons in orbitals <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -6747,7 +7691,7 @@
 <ol><li><p>Derive Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-ezprime">(5.10)</a>, stating where each of the three terms comes from.</p></li><li><p>Minimize it to obtain <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mi>Z</mi>
@@ -6770,7 +7714,7 @@
   <msup>
     <mi>Z</mi>
     <mrow>
-      <mo data-mjx-alternate="1" data-mjx-pseudoscript="true">′</mo>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       <mrow data-mjx-texclass="ORD">
         <mn>2</mn>
       </mrow>
@@ -6790,7 +7734,7 @@
 </math></span>, two electrons). What <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>Z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> and what energy do you obtain? Compare with the energy of a hydrogen atom plus a free electron (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -6875,7 +7819,7 @@
   <mn>4</mn>
   <mi>d</mi>
 </math></span> state (bound by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mn>0.851</mn>
+  <mn>0.856</mn>
 </math></span> eV). Compare with the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3</mn>
   <mi>s</mi>
@@ -6922,7 +7866,22 @@
       <mn>5</mn>
     </mrow>
   </msup>
-</math></span>). For fluorine, use Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-closed-shell">5.9.1</a> rather than coupling five electrons.</p></li></ol>
+</math></span>). For fluorine, use Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-closed-shell">5.9.1</a> rather than coupling five electrons.</p></li><li><p><strong>Name the line.</strong> Two more lines of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> lie at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.8650</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.8968</mn>
+</math></span> eV. Both belong to the series of Example <a class="xref" href="../chapter-05/index.html#example-ex-me-co2-defects">5.10.1</a>. Give each its name (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>l</mi>
+</math></span>), and say how sure you are. Then find the kinetic energy with which the electron leaves when each state decays to the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span> state of the ion.</p></li></ol>
 <h2 id="sec-5-project-screening-and-the-quantum-defect"><span class="sec-number">5.13</span>Project: Screening and the Quantum Defect</h2>
 <p><strong>The problem.</strong> Take the numerical radial solver built in Chapter 4 and insert a screened potential into it. Show that screening breaks the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
@@ -6932,7 +7891,14 @@
   <mtable displaystyle="true">
     <mtr>
       <mtd>
-        <mi>V</mi>
+        <msub>
+          <mi>V</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mrow data-mjx-texclass="ORD">
+              <mi data-mjx-auto-op="false">scr</mi>
+            </mrow>
+          </mrow>
+        </msub>
         <mo stretchy="false">(</mo>
         <mi>r</mi>
         <mo stretchy="false">)</mo>
@@ -7003,7 +7969,7 @@
 </math></span>, and will <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3</mn>
   <mi>d</mi>
-</math></span> move more or less? Justify the prediction with the centrifugal barrier in two sentences, and record it.</p></li><li><p><strong>On the computer.</strong> Solve Eq. <a class="xref" href="../chapter-03/index.html#eq-eq-am-radial">(3.44)</a> with Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-model-potential">(5.22)</a> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> move more or less? Justify the prediction with the centrifugal barrier in two sentences, and record it.</p></li><li><p><strong>On the computer.</strong> Solve Eq. <a class="xref" href="../chapter-03/index.html#eq-eq-am-radial">(3.54)</a> with Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-model-potential">(5.22)</a> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
   <mo>=</mo>
   <mn>0</mn>
@@ -7159,16 +8125,30 @@
 <p><strong>Be ready to answer.</strong> The model has one adjustable parameter and three defects to reproduce. Suppose all three can be fitted by hand. What would that tell you, and what would it <em>not</em> tell you, about whether Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-model-potential">(5.22)</a> is a good description of the sodium core?</p>
     <nav class="chapter-nav" aria-label="Chapter navigation">
       <a href="../chapter-04/index.html">Previous: The Hydrogen Atom</a>
-      <a href="../../toc.html">Contents</a>
+      <a href="../../../../../courses/direct-method/index.html#course-contents">All chapters</a>
       <a href="../chapter-06/index.html">Next: Time-Dependent Potentials and Light–Matter Interaction</a>
     </nav>
   </article>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

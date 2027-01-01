@@ -3,51 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chapter 9: Electronic Spectroscopy | Quantum Mechanics and Spectroscopy</title>
+  <title>Chapter 9: Electronic Spectroscopy | Direct Method: Molecules</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=f2ba66fb">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=df99ee26">
   <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../assets/js/main.js?v=f2ba66fb"></script>
+  <script defer src="../../assets/js/main.js?v=df99ee26"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../index.html">
+  <a class="brand" href="../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Quantum Mechanics and Spectroscopy</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../index.html">Home</a>
-    <a href="../../toc.html">Contents</a>
-    <a href="../../projects.html">Projects</a>
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/direct-method/index.html">&larr; Direct Method: Molecules</a></nav>
 <main class="layout" id="main">
   <aside class="sidebar">
   <div class="sidebar-inner">
-    <p class="sidebar-kicker">Chapter 9</p>
-    <h2>Electronic Spectroscopy</h2>
+    <h2>In this chapter</h2>
     <nav class="chapter-toc" aria-label="Chapter contents">
       <a class="toc-level-2" href="#sec-9-introduction"><span>9.1 Introduction</span></a>
 <a class="toc-level-2" href="#sec-9-what-an-electronic-spectrum-measures"><span>9.2 What an Electronic Spectrum Measures</span></a>
@@ -72,12 +58,25 @@
       <h1>Electronic Spectroscopy</h1>
     </header>
     <h2 id="sec-9-introduction"><span class="sec-number">9.1</span>Introduction</h2>
-<p>Chapter 8 moved a molecule between rungs of one potential energy curve. This chapter moves it between <em>curves</em>: the electrons rearrange, and the nuclei find themselves on a surface with a different shape and a different minimum.</p>
-<p>Three results come out, and all three are used in the final two chapters:</p>
+<p>Chapter 8 moved a molecule between rungs of one potential energy curve and ended by asking what happens when the electrons change state as well. Then the molecule moves between <em>curves</em>: the electrons rearrange, and the nuclei find themselves on a surface with a different shape and a different minimum. Which vibrational levels of the new curve does the jump reach?</p>
+<p>The answer, and what follows from it, comes in this order, and the final two chapters use each part:</p>
 <ol><li><p>the <strong>Franck–Condon principle</strong>, which decides which vibrational levels of the upper state are populated and hence why a molecular absorption band is a band rather than a line;</p></li><li><p><strong>photoelectron spectroscopy</strong>, the measurement performed by the research this course prepares for;</p></li><li><p><strong>molecular Rydberg series</strong>, where the atomic physics of Chapters 4 and 5 returns with the molecule's several ionization thresholds each supporting a series of its own.</p></li></ol>
 <p>The last section shows that a series converging to a high threshold consists of states that are bound and simultaneously degenerate with a lower continuum. That is where the book has been going.</p>
-<p>The chapter logic is sequential: factorize intensity, interpret band shape, measure thresholds by photoelectrons, then connect thresholds to Rydberg series and autoionization.</p>
-<section class="callout definition" id="definition-def-elec-route"><header><span class="callout-kind">Definition 9.1.1</span><span class="callout-title">Core route and extension</span></header><p> The <em>first-pass core</em> is a pair of displaced harmonic potentials: define their vertical and adiabatic gaps, calculate Franck–Condon overlaps, and check that their probabilities sum to one. Photoelectron band heads and molecular Rydberg series are a <em>research extension</em>.</p></section>
+<figure id="chapter-09-opener" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/device_ch09_dark.png"><img src="assets/img/device_ch09.png" class="diagram own-dark" alt="Earned in this chapter: the names of the levels. Two Rydberg series run up to the threshold B, inside the continuum of X." loading="lazy" style="--figure-width: 60%;"></picture><figcaption>Earned in this chapter: the names of the levels. Two Rydberg series
+	run up to the threshold <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span>, inside the continuum of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span>.</figcaption></figure>
+<p>Figure <a class="xref" href="../chapter-09/index.html#chapter-09-fig-1">9.1</a> is the situation of the chapter: light from a lamp lifts an electron of a molecule to another orbital, or out of the molecule, and an electron spectrometer measures what comes out.</p>
+<figure id="chapter-09-fig-1" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch09_fig04_setup_dark.png"><img src="assets/img/ch09_fig04_setup.png" class="diagram own-dark" alt="The situation of this chapter. Left: an ultraviolet lamp shines on a gas, and an electron spectrometer collects the electrons that leave. Inset: two potential energy curves of the molecule, the lower one with its ground vibrational level, and a vertical arrow from it to the upper curve. The questions: which vibrational levels of the upper curve does the arrow reach, and how much energy does an electron take away when it leaves?" loading="lazy" style="--figure-width: 98%;"></picture><figcaption>Figure 9.1. The situation of this chapter. Left: an ultraviolet lamp shines on a
+	gas, and an electron spectrometer collects the electrons that leave. Inset:
+	two potential energy curves of the molecule, the lower one with its ground
+	vibrational level, and a vertical arrow from it to the upper curve. The
+	questions: which vibrational levels of the upper curve does the arrow
+	reach, and how much energy does an electron take away when it leaves?</figcaption></figure>
+<section class="callout remark" id="remark-def-elec-route"><header><span class="callout-kind">Remark 9.1.1</span> <span class="callout-title">First-pass route</span></header><p> The <em>first-pass core</em> is a pair of displaced harmonic potentials: define their vertical and adiabatic gaps, calculate Franck–Condon overlaps, and check that their probabilities sum to one. From here two routes go on.</p>
+<ul><li><p><em>The Rydberg route</em>: read photoelectron spectroscopy (Sec. <a class="xref" href="../chapter-09/index.html#sec-9-photoelectron-spectroscopy">9.6</a>) and molecular Rydberg series (Sec. <a class="xref" href="../chapter-09/index.html#sec-9-molecular-rydberg-series">9.7</a>) with care, ending with Example <a class="xref" href="../chapter-09/index.html#example-ex-elec-selfcheck-two-electrons">9.7.2</a>. Chapters 10 and 11 stand on these two sections. Band heads and relaxation can wait.</p></li><li><p><em>The chemistry route</em>: read band heads (Sec. <a class="xref" href="../chapter-09/index.html#sec-9-band-heads-and-shading">9.4.1</a>), relaxation (Sec. <a class="xref" href="../chapter-09/index.html#sec-9-excited-state-relaxation-pathways">9.5</a>) and photoelectron spectroscopy. The Rydberg series are optional.</p></li></ul></section>
 <h2 id="sec-9-what-an-electronic-spectrum-measures"><span class="sec-number">9.2</span>What an Electronic Spectrum Measures</h2>
 <p>Electronic spectroscopy is read from three linked observables: transition energy, transition intensity, and excited-state decay.</p>
 <p>The line position gives the energy gap,</p>
@@ -109,27 +108,37 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ELEC-gap">(9.1)</span></div>
-<section class="callout definition" id="definition-def-elec-gaps"><header><span class="callout-kind">Definition 9.2.1</span><span class="callout-title">Electronic, vertical, adiabatic, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition" id="definition-def-elec-gaps"><header><span class="callout-kind">Definition 9.2.1</span> <span class="callout-title">Electronic, vertical, adiabatic, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0</mn>
 </math></span>–<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0</mn>
 </math></span> gaps</span></header><p> Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>U</mi>
-    <mi>g</mi>
+    <mi>V</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <mi>R</mi>
   <mo stretchy="false">)</mo>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, with its minimum at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>U</mi>
-    <mi>e</mi>
+    <mi>R</mi>
+    <mi>a</mi>
+  </msub>
+</math></span>, be the potential energy curve of the lower electronic state, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>V</mi>
+    <mi>b</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <mi>R</mi>
   <mo stretchy="false">)</mo>
-</math></span> be nuclear-inclusive Born–Oppenheimer potentials, each containing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, with its minimum at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+</math></span>, the curve of the upper one. Both are the curves of Definition <a class="xref" href="../chapter-07/index.html#definition-def-mol-pes">7.3.1</a>, so each contains <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>V</mi>
     <mrow data-mjx-texclass="ORD">
@@ -137,12 +146,7 @@
       <mi>N</mi>
     </mrow>
   </msub>
-</math></span> once. The <em>vertical gap</em> from the ground minimum <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <msub>
-    <mi>R</mi>
-    <mi>g</mi>
-  </msub>
-</math></span> is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> once. The <em>vertical gap</em> from the lower minimum is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <msub>
     <mi>E</mi>
@@ -155,27 +159,27 @@
   </msub>
   <mo>=</mo>
   <msub>
-    <mi>U</mi>
-    <mi>e</mi>
+    <mi>V</mi>
+    <mi>b</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <msub>
     <mi>R</mi>
-    <mi>g</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <msub>
-    <mi>U</mi>
-    <mi>g</mi>
+    <mi>V</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <msub>
     <mi>R</mi>
-    <mi>g</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">)</mo>
-</math></span>. The <em>adiabatic electronic gap</em> is the difference of minima <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The <em>adiabatic electronic gap</em> is the difference of minima <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <msub>
     <mi>E</mi>
@@ -186,31 +190,31 @@
   </msub>
   <mo>=</mo>
   <msub>
-    <mi>U</mi>
-    <mi>e</mi>
+    <mi>V</mi>
+    <mi>b</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>b</mi>
   </msub>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <msub>
-    <mi>U</mi>
-    <mi>g</mi>
+    <mi>V</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <msub>
     <mi>R</mi>
-    <mi>g</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">)</mo>
-</math></span>. The spectroscopic <em><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The spectroscopic <em><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0</mn>
 </math></span>–<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0</mn>
-</math></span> gap</em> also includes the difference of vibrational zero-point energies: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> gap</em> also includes the difference of vibrational zero-point energies: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -231,20 +235,20 @@
   <mi data-mjx-alternate="1">ℏ</mi>
   <msub>
     <mi>ω</mi>
-    <mi>e</mi>
+    <mi>b</mi>
   </msub>
   <mo>−</mo>
   <mi data-mjx-alternate="1">ℏ</mi>
   <msub>
     <mi>ω</mi>
-    <mi>g</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">)</mo>
   <mrow data-mjx-texclass="ORD">
     <mo>/</mo>
   </mrow>
   <mn>2</mn>
-</math></span> in the harmonic model. Stating which gap is meant prevents an electronic energy from being confused with a nuclear-inclusive transition energy.</p></section>
+</math></span></span> in the harmonic model. Stating which gap is meant prevents an electronic energy from being confused with a nuclear-inclusive transition energy.</p></section>
 <p>In absorption experiments, intensity is reported through Beer–Lambert law,</p>
 <div class="math-block math-block--numbered" id="eq-eq-elec-beer-lambert"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -311,8 +315,11 @@
   <mi>c</mi>
 </math></span> concentration, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
-</math></span> path length.</p>
-<p>The integrated intensity is often expressed by the oscillator strength <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> path length. (Only in this law is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>c</mi>
+</math></span> a concentration; everywhere else in the chapter it is the speed of light.)</p>
+<p>The integrated intensity is often expressed by the oscillator strength</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <msub>
     <mi>f</mi>
     <mrow data-mjx-texclass="ORD">
@@ -320,7 +327,96 @@
       <mi>a</mi>
     </mrow>
   </msub>
-</math></span>: strong allowed transitions have <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo>=</mo>
+  <mfrac>
+    <mrow>
+      <mn>2</mn>
+      <msub>
+        <mi>m</mi>
+        <mi>e</mi>
+      </msub>
+      <msub>
+        <mi>ω</mi>
+        <mrow data-mjx-texclass="ORD">
+          <mi>b</mi>
+          <mi>a</mi>
+        </mrow>
+      </msub>
+    </mrow>
+    <mrow>
+      <mn>3</mn>
+      <mi data-mjx-alternate="1">ℏ</mi>
+      <msup>
+        <mi>e</mi>
+        <mrow data-mjx-texclass="ORD">
+          <mn>2</mn>
+        </mrow>
+      </msup>
+    </mrow>
+  </mfrac>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mrow data-mjx-texclass="OPEN">
+    <mo minsize="1.2em" maxsize="1.2em" stretchy="true">|</mo>
+  </mrow>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>b</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+  </mrow>
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi mathvariant="normal">𝒅</mi>
+      <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+    </mover>
+  </mrow>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>a</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <msup>
+    <mrow data-mjx-texclass="CLOSE">
+      <mo minsize="1.2em" maxsize="1.2em" stretchy="true">|</mo>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo>,</mo>
+  <mstyle scriptlevel="0">
+    <mspace width="2em" />
+  </mstyle>
+  <msub>
+    <mi>ω</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>b</mi>
+      <mi>a</mi>
+    </mrow>
+  </msub>
+  <mo>=</mo>
+  <mfrac>
+    <mrow>
+      <msub>
+        <mi>E</mi>
+        <mi>b</mi>
+      </msub>
+      <mo>−</mo>
+      <msub>
+        <mi>E</mi>
+        <mi>a</mi>
+      </msub>
+    </mrow>
+    <mi data-mjx-alternate="1">ℏ</mi>
+  </mfrac>
+  <mo>,</mo>
+</math></div>
+<p>the squared transition dipole of Chapter 6 made dimensionless by the transition frequency. Read it as a share: summed over all transitions out of one state, the oscillator strengths add up to the number of electrons (the Thomas–Reiche–Kuhn sum rule, which we quote). So strong allowed transitions have <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo>∼</mo>
   <mn>1</mn>
@@ -330,20 +426,20 @@
 <p>Under the Born–Oppenheimer factorization of Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-product">(7.11)</a>, a molecular state is written as</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>i</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>i</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>≡</mo>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ψ</mi>
@@ -358,10 +454,10 @@
       </mrow>
       <mo stretchy="false">)</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>χ</mi>
@@ -369,13 +465,13 @@
           <mi>i</mi>
           <mo>,</mo>
           <msub>
-            <mi>ν</mi>
+            <mi>v</mi>
             <mi>i</mi>
           </msub>
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>,</mo>
   <mstyle scriptlevel="0">
@@ -387,7 +483,7 @@
       <mi>i</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>i</mi>
       </msub>
     </mrow>
@@ -433,7 +529,7 @@
       <mi>i</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>i</mi>
       </msub>
     </mrow>
@@ -449,7 +545,7 @@
   <mo>.</mo>
 </math></div>
 <p>The transition dipole between two such states involves integration over both electronic and nuclear coordinates.</p>
-<section class="callout theorem" id="theorem-thm-elec-factorisation"><header><span class="callout-kind">Theorem 9.3.1</span><span class="callout-title">Franck–Condon factorization</span></header><p> If the electronic transition dipole varies slowly with geometry over the range sampled by the nuclear wave functions, then</p>
+<section class="callout theorem" id="theorem-thm-elec-factorisation"><header><span class="callout-kind">Theorem 9.3.1</span> <span class="callout-title">Franck–Condon factorization</span></header><p> If the electronic transition dipole varies slowly with geometry over the range sampled by the nuclear wavefunctions, then</p>
 <div class="math-block math-block--numbered" id="eq-eq-elec-factorisation"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -462,16 +558,16 @@
                   <mspace width="0.278em" />
                 </mstyle>
                 <mrow data-mjx-texclass="INNER">
-                  <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+                  <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
                   <mrow data-mjx-texclass="ORD">
                     <mi>j</mi>
                     <mo>,</mo>
                     <msub>
-                      <mi>ν</mi>
+                      <mi>v</mi>
                       <mi>j</mi>
                     </msub>
                   </mrow>
-                  <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+                  <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
                 </mrow>
                 <mrow data-mjx-texclass="ORD">
                   <mover accent="true">
@@ -480,16 +576,16 @@
                   </mover>
                 </mrow>
                 <mrow data-mjx-texclass="INNER">
-                  <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+                  <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
                   <mrow data-mjx-texclass="ORD">
                     <mi>i</mi>
                     <mo>,</mo>
                     <msub>
-                      <mi>ν</mi>
+                      <mi>v</mi>
                       <mi>i</mi>
                     </msub>
                   </mrow>
-                  <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+                  <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
                 </mrow>
                 <mo>≃</mo>
                 <msub>
@@ -507,14 +603,14 @@
                 <mo stretchy="false">(</mo>
                 <msub>
                   <mi>R</mi>
-                  <mi>e</mi>
+                  <mi>i</mi>
                 </msub>
                 <mo stretchy="false">)</mo>
                 <mstyle scriptlevel="0">
                   <mspace width="0.278em" />
                 </mstyle>
                 <mrow data-mjx-texclass="INNER">
-                  <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+                  <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
                   <mrow data-mjx-texclass="ORD">
                     <msub>
                       <mi>χ</mi>
@@ -522,13 +618,13 @@
                         <mi>j</mi>
                         <mo>,</mo>
                         <msub>
-                          <mi>ν</mi>
+                          <mi>v</mi>
                           <mi>j</mi>
                         </msub>
                       </mrow>
                     </msub>
                   </mrow>
-                  <mo lspace="0em" rspace="0em">|</mo>
+                  <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
                   <mrow data-mjx-texclass="ORD">
                     <msub>
                       <mi>χ</mi>
@@ -536,13 +632,13 @@
                         <mi>i</mi>
                         <mo>,</mo>
                         <msub>
-                          <mi>ν</mi>
+                          <mi>v</mi>
                           <mi>i</mi>
                         </msub>
                       </mrow>
                     </msub>
                   </mrow>
-                  <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+                  <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
                 </mrow>
                 <mstyle scriptlevel="0">
                   <mspace width="0.278em" />
@@ -555,8 +651,15 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ELEC-factorisation">(9.3)</span></div>
-<p>— an electronic factor times a nuclear overlap.</p></section>
-<div class="proof" data-lead="Proof."><p>Write the total dipole operator as the sum of an electronic and a nuclear part, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>— an electronic factor times a nuclear overlap. Here <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>R</mi>
+    <mi>i</mi>
+  </msub>
+</math></span> is the equilibrium geometry of the starting curve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>i</mi>
+</math></span>, where the nuclei are when the light comes.</p></section>
+<div class="proof" data-lead="Proof."><p>Write the total dipole operator as the sum of an electronic and a nuclear part, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi mathvariant="normal">𝒅</mi>
@@ -583,27 +686,27 @@
     </mrow>
     <mi>N</mi>
   </msub>
-</math></span>. For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>j</mi>
   <mo>≠</mo>
   <mi>i</mi>
 </math></span> the nuclear part contributes nothing, because it does not act on the electronic coordinates and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ψ</mi>
         <mi>j</mi>
       </msub>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ψ</mi>
         <mi>i</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mn>0</mn>
@@ -617,16 +720,16 @@
 </math></span>. So</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>j</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -635,16 +738,16 @@
     </mover>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>i</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>i</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mo data-mjx-texclass="OP">∫</mo>
@@ -664,7 +767,7 @@
       <mi>j</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
     </mrow>
@@ -752,7 +855,7 @@
       <mi>i</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>i</mi>
       </msub>
     </mrow>
@@ -767,7 +870,12 @@
   <mo stretchy="false">)</mo>
   <mo>.</mo>
 </math></div>
-<p>The inner integral defines the electronic transition dipole as a function of geometry. Taylor-expanding it about the equilibrium geometry, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The inner integral defines the electronic transition dipole as a function of geometry. Taylor-expanding it about the equilibrium geometry <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>R</mi>
+    <mi>i</mi>
+  </msub>
+</math></span> of the starting curve, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -804,12 +912,12 @@
   <mo stretchy="false">(</mo>
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>i</mi>
   </msub>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mo>…</mo>
-</math></span>, and keeping the leading term takes it outside the nuclear integral, leaving <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, and keeping the leading term takes it outside the nuclear integral, leaving <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -825,7 +933,7 @@
   <mo stretchy="false">(</mo>
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>i</mi>
   </msub>
   <mo stretchy="false">)</mo>
   <mo data-mjx-texclass="OP">∫</mo>
@@ -835,7 +943,7 @@
       <mi>j</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
     </mrow>
@@ -849,7 +957,7 @@
       <mi>i</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>i</mi>
       </msub>
     </mrow>
@@ -864,7 +972,7 @@
     </mrow>
   </msup>
   <mi>R</mi>
-</math></span>.</p></div>
+</math></span></span>.</p></div>
 <p>The two factors are governed by quite different rules, and it is worth being explicit about which is which.</p>
 <p><strong>The electronic factor</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -882,7 +990,7 @@
   <mo stretchy="false">(</mo>
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>i</mi>
   </msub>
   <mo stretchy="false">)</mo>
 </math></span> obeys the symmetry rules of Chapter 7: Laporte's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -904,9 +1012,9 @@
   <mn>1</mn>
 </math></span>.</p>
 <p>Spin-forbidden lines are not strictly impossible: spin–orbit coupling mixes states of different multiplicity and can make them weakly allowed. This is why phosphorescence exists at all.</p>
-<p><strong>The nuclear factor</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><strong>The nuclear factor</strong> <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>χ</mi>
@@ -914,13 +1022,13 @@
           <mi>j</mi>
           <mo>,</mo>
           <msub>
-            <mi>ν</mi>
+            <mi>v</mi>
             <mi>j</mi>
           </msub>
         </mrow>
       </msub>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>χ</mi>
@@ -928,15 +1036,15 @@
           <mi>i</mi>
           <mo>,</mo>
           <msub>
-            <mi>ν</mi>
+            <mi>v</mi>
             <mi>i</mi>
           </msub>
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span> is <em>not</em> governed by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is <em>not</em> governed by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>v</mi>
   <mo>=</mo>
@@ -944,14 +1052,14 @@
   <mn>1</mn>
 </math></span>. That rule came from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msup>
         <mi>v</mi>
-        <mo data-mjx-alternate="1">′</mo>
+        <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       </msup>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -960,27 +1068,27 @@
     </mover>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>v</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span> with both states on the <em>same</em> curve (Thm. <a class="xref" href="../chapter-08/index.html#theorem-thm-spec-vib">8.4.1</a>). Here the two vibrational wave functions belong to <em>different</em> potentials, so they are not members of one orthonormal set and no orthogonality forces the overlap to vanish. Any pair <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> with both states on the <em>same</em> curve (Thm. <a class="xref" href="../chapter-08/index.html#theorem-thm-spec-vib">8.4.1</a>). Here the two vibrational wavefunctions belong to <em>different</em> potentials, so they are not members of one orthonormal set and no orthogonality forces the overlap to vanish. Any pair <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <msub>
-    <mi>ν</mi>
+    <mi>v</mi>
     <mi>i</mi>
   </msub>
   <mo>,</mo>
   <msub>
-    <mi>ν</mi>
+    <mi>v</mi>
     <mi>j</mi>
   </msub>
   <mo stretchy="false">)</mo>
 </math></span> can contribute.</p>
 <p>This distinction is central: electronic selection rules decide whether the band exists, while Franck–Condon overlaps decide how the band intensity is distributed over vibrational lines.</p>
-<section class="callout definition" id="definition-def-elec-fc"><header><span class="callout-kind">Definition 9.3.1</span><span class="callout-title">Franck–Condon factor</span></header><div class="math-block math-block--numbered" id="eq-eq-elec-fc-factor"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout definition" id="definition-def-elec-fc"><header><span class="callout-kind">Definition 9.3.1</span> <span class="callout-title">Franck–Condon factor</span></header><div class="math-block math-block--numbered" id="eq-eq-elec-fc-factor"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -990,11 +1098,11 @@
           </mrow>
           <mrow data-mjx-texclass="ORD">
             <msub>
-              <mi>ν</mi>
+              <mi>v</mi>
               <mi>j</mi>
             </msub>
             <msub>
-              <mi>ν</mi>
+              <mi>v</mi>
               <mi>i</mi>
             </msub>
           </mrow>
@@ -1004,7 +1112,7 @@
           <mo minsize="1.2em" maxsize="1.2em" stretchy="true">|</mo>
         </mrow>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
@@ -1012,13 +1120,13 @@
                 <mi>j</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>j</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo lspace="0em" rspace="0em">|</mo>
+          <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
@@ -1026,13 +1134,13 @@
                 <mi>i</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>i</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <msup>
           <mrow data-mjx-texclass="CLOSE">
@@ -1047,8 +1155,8 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ELEC-FC-factor">(9.4)</span></div>
-<p>the squared overlap of the two vibrational wave functions. The intensity of the vibrational line is proportional to it.</p></section>
-<section class="callout remark" id="remark-rem-elec-sum-rule"><header><span class="callout-kind">Remark 9.3.1</span><span class="callout-title">Sum rule</span></header><p> Because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>the squared overlap of the two vibrational wavefunctions. The intensity of the vibrational line is proportional to it.</p></section>
+<section class="callout remark" id="remark-rem-elec-sum-rule"><header><span class="callout-kind">Remark 9.3.1</span> <span class="callout-title">Sum rule</span></header><p> Because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">{</mo>
   <msub>
     <mi>χ</mi>
@@ -1056,13 +1164,13 @@
       <mi>j</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
     </mrow>
   </msub>
   <mo fence="false" stretchy="false">}</mo>
-</math></span> is a complete set on the upper curve,</p>
+</math></span> is a complete set on the upper curve (including its dissociation continuum, if the curve can dissociate),</p>
 <div class="math-block math-block--numbered" id="eq-eq-elec-sum-rule"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1071,7 +1179,7 @@
           <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
-              <mi>ν</mi>
+              <mi>v</mi>
               <mi>j</mi>
             </msub>
           </mrow>
@@ -1082,11 +1190,11 @@
           </mrow>
           <mrow data-mjx-texclass="ORD">
             <msub>
-              <mi>ν</mi>
+              <mi>v</mi>
               <mi>j</mi>
             </msub>
             <msub>
-              <mi>ν</mi>
+              <mi>v</mi>
               <mi>i</mi>
             </msub>
           </mrow>
@@ -1096,13 +1204,13 @@
           <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
-              <mi>ν</mi>
+              <mi>v</mi>
               <mi>j</mi>
             </msub>
           </mrow>
         </munder>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
@@ -1110,13 +1218,13 @@
                 <mi>i</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>i</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo lspace="0em" rspace="0em">|</mo>
+          <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
@@ -1124,16 +1232,16 @@
                 <mi>j</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>j</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
@@ -1141,13 +1249,13 @@
                 <mi>j</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>j</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo lspace="0em" rspace="0em">|</mo>
+          <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
@@ -1155,17 +1263,17 @@
                 <mi>i</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>i</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>=</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
@@ -1173,13 +1281,13 @@
                 <mi>i</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>i</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo lspace="0em" rspace="0em">|</mo>
+          <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
@@ -1187,13 +1295,13 @@
                 <mi>i</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>i</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>=</mo>
         <mn>1</mn>
@@ -1209,14 +1317,32 @@
   <mo>=</mo>
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>b</mi>
   </msub>
   <mo>−</mo>
   <msub>
     <mi>R</mi>
-    <mi>g</mi>
+    <mi>a</mi>
   </msub>
-</math></span>, the overlap is analytic. Define the dimensionless displacement</p>
+</math></span>, the overlap is analytic. Both curves have the same frequency <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ω</mi>
+</math></span>, the same reduced mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>μ</mi>
+</math></span>, and so the same oscillator length <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>x</mi>
+    <mn>0</mn>
+  </msub>
+  <mo>=</mo>
+  <msqrt>
+    <mi data-mjx-alternate="1">ℏ</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi>μ</mi>
+    <mi>ω</mi>
+  </msqrt>
+</math></span>; only their minima differ (Fig. <a class="xref" href="../chapter-09/index.html#chapter-09-fig-3">9.3</a> draws such a pair). Define the dimensionless displacement, the <em>Huang–Rhys factor</em>,</p>
 <div class="math-block math-block--numbered" id="eq-eq-elec-huang-rhys"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1240,12 +1366,582 @@
             <mi data-mjx-alternate="1">ℏ</mi>
           </mrow>
         </mfrac>
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mo stretchy="false">(</mo>
+            <mi mathvariant="normal">Δ</mi>
+            <mi>R</mi>
+            <msup>
+              <mo stretchy="false">)</mo>
+              <mrow data-mjx-texclass="ORD">
+                <mn>2</mn>
+              </mrow>
+            </msup>
+          </mrow>
+          <mrow>
+            <mn>2</mn>
+            <msubsup>
+              <mi>x</mi>
+              <mn>0</mn>
+              <mrow data-mjx-texclass="ORD">
+                <mn>2</mn>
+              </mrow>
+            </msubsup>
+          </mrow>
+        </mfrac>
         <mo>.</mo>
       </mtd>
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ELEC-huang-rhys">(9.6)</span></div>
-<p>Acting with the translation operator on the upper oscillator vacuum gives the Poisson progression</p>
+<p>Start in the lowest level of the lower curve, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mn>0</mn>
+        <mi>a</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+</math></span>, and let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>n</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+</math></span> be the levels of the upper curve.</p>
+<p class="case-head case-head-example">The simplest case: the line to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>.</p>
+<p>Both lowest levels are Gaussians of width <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>x</mi>
+    <mn>0</mn>
+  </msub>
+</math></span>, one centered at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>R</mi>
+    <mi>a</mi>
+  </msub>
+</math></span> and one at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>R</mi>
+    <mi>b</mi>
+  </msub>
+</math></span>, each <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">(</mo>
+  <mi>π</mi>
+  <msubsup>
+    <mi>x</mi>
+    <mn>0</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msubsup>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+      <mrow data-mjx-texclass="ORD">
+        <mo>/</mo>
+      </mrow>
+      <mn>4</mn>
+    </mrow>
+  </msup>
+  <msup>
+    <mi>e</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <msup>
+        <mi>x</mi>
+        <mrow data-mjx-texclass="ORD">
+          <mn>2</mn>
+        </mrow>
+      </msup>
+      <mrow data-mjx-texclass="ORD">
+        <mo>/</mo>
+      </mrow>
+      <mn>2</mn>
+      <msubsup>
+        <mi>x</mi>
+        <mn>0</mn>
+        <mrow data-mjx-texclass="ORD">
+          <mn>2</mn>
+        </mrow>
+      </msubsup>
+    </mrow>
+  </msup>
+</math></span></span> about its own center. Their product is a Gaussian centered halfway, since <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>x</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo>+</mo>
+  <mo stretchy="false">(</mo>
+  <mi>x</mi>
+  <mo>−</mo>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>R</mi>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>2</mn>
+  <mo stretchy="false">(</mo>
+  <mi>x</mi>
+  <mo>−</mo>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>R</mi>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>2</mn>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo>+</mo>
+  <mo stretchy="false">(</mo>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>R</mi>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>2</mn>
+</math></span></span>, and the integral is</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>0</mn>
+    </mrow>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mn>0</mn>
+        <mi>a</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <msup>
+    <mi>e</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mo stretchy="false">(</mo>
+      <mi mathvariant="normal">Δ</mi>
+      <mi>R</mi>
+      <msup>
+        <mo stretchy="false">)</mo>
+        <mrow data-mjx-texclass="ORD">
+          <mn>2</mn>
+        </mrow>
+      </msup>
+      <mrow data-mjx-texclass="ORD">
+        <mo>/</mo>
+      </mrow>
+      <mn>4</mn>
+      <msubsup>
+        <mi>x</mi>
+        <mn>0</mn>
+        <mrow data-mjx-texclass="ORD">
+          <mn>2</mn>
+        </mrow>
+      </msubsup>
+    </mrow>
+  </msup>
+  <mo>,</mo>
+  <mstyle scriptlevel="0">
+    <mspace width="2em" />
+  </mstyle>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-auto-op="false">FC</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mn>00</mn>
+    </mrow>
+  </msub>
+  <mo>=</mo>
+  <msup>
+    <mi>e</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mo stretchy="false">(</mo>
+      <mi mathvariant="normal">Δ</mi>
+      <mi>R</mi>
+      <msup>
+        <mo stretchy="false">)</mo>
+        <mrow data-mjx-texclass="ORD">
+          <mn>2</mn>
+        </mrow>
+      </msup>
+      <mrow data-mjx-texclass="ORD">
+        <mo>/</mo>
+      </mrow>
+      <mn>2</mn>
+      <msubsup>
+        <mi>x</mi>
+        <mn>0</mn>
+        <mrow data-mjx-texclass="ORD">
+          <mn>2</mn>
+        </mrow>
+      </msubsup>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>e</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mi>S</mi>
+    </mrow>
+  </msup>
+  <mo>.</mo>
+</math></div>
+<p class="case-head case-head-theorem">In general: every <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span>, with the ladder of Chapter 2.</p>
+<p>The ladder operator of each curve is that of Def. <a class="xref" href="../chapter-02/index.html#definition-def-ms-ladder">2.9.1</a>, with the displacement measured from its own minimum. The two displacements differ by the constant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi mathvariant="normal">Δ</mi>
+  <mi>R</mi>
+</math></span>, so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>a</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>a</mi>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>a</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>b</mi>
+  </msub>
+  <mo>+</mo>
+  <msqrt>
+    <mi>μ</mi>
+    <mi>ω</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mn>2</mn>
+    <mi data-mjx-alternate="1">ℏ</mi>
+  </msqrt>
+  <mstyle scriptlevel="0">
+    <mspace width="0.278em" />
+  </mstyle>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>R</mi>
+  <mo>=</mo>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>a</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>b</mi>
+  </msub>
+  <mo>+</mo>
+  <msqrt>
+    <mi>S</mi>
+  </msqrt>
+</math></span></span>. The lower ground state is the one that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>a</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>a</mi>
+  </msub>
+</math></span> removes, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>a</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>a</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mn>0</mn>
+        <mi>a</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>, hence <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>a</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>b</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mn>0</mn>
+        <mi>a</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <msqrt>
+    <mi>S</mi>
+  </msqrt>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mn>0</mn>
+        <mi>a</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+</math></span></span>. Expand <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mn>0</mn>
+        <mi>a</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <munder>
+    <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
+    <mi>n</mi>
+  </munder>
+  <msub>
+    <mi>c</mi>
+    <mi>n</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>n</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>c</mi>
+    <mi>n</mi>
+  </msub>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>n</mi>
+    </mrow>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mn>0</mn>
+        <mi>a</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+</math></span> and act with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>a</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>b</mi>
+  </msub>
+</math></span>, using Eq. <a class="xref" href="../chapter-02/index.html#eq-eq-ms-ladder-action">(2.44)</a>:</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <munder>
+    <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
+    <mi>n</mi>
+  </munder>
+  <msub>
+    <mi>c</mi>
+    <mi>n</mi>
+  </msub>
+  <msqrt>
+    <mi>n</mi>
+  </msqrt>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>n</mi>
+      <mo>−</mo>
+      <mn>1</mn>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <msqrt>
+    <mi>S</mi>
+  </msqrt>
+  <munder>
+    <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
+    <mi>n</mi>
+  </munder>
+  <msub>
+    <mi>c</mi>
+    <mi>n</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>n</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="1em" />
+  </mstyle>
+  <mo stretchy="false">⟹</mo>
+  <mstyle scriptlevel="0">
+    <mspace width="1em" />
+  </mstyle>
+  <msub>
+    <mi>c</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>n</mi>
+      <mo>+</mo>
+      <mn>1</mn>
+    </mrow>
+  </msub>
+  <msqrt>
+    <mi>n</mi>
+    <mo>+</mo>
+    <mn>1</mn>
+  </msqrt>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <msqrt>
+    <mi>S</mi>
+  </msqrt>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mi>c</mi>
+    <mi>n</mi>
+  </msub>
+  <mo>.</mo>
+</math></div>
+<p>Each step up multiplies the amplitude by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <msqrt>
+    <mi>S</mi>
+  </msqrt>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <msqrt>
+    <mi>n</mi>
+    <mo>+</mo>
+    <mn>1</mn>
+  </msqrt>
+</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>c</mi>
+    <mi>n</mi>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mi>c</mi>
+    <mn>0</mn>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <msqrt>
+    <mi>S</mi>
+  </msqrt>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mi>n</mi>
+  </msup>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <msqrt>
+    <mi>n</mi>
+    <mo>!</mo>
+  </msqrt>
+</math></span>, and with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">|</mo>
+  <msub>
+    <mi>c</mi>
+    <mn>0</mn>
+  </msub>
+  <msup>
+    <mo stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mi>e</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mi>S</mi>
+    </mrow>
+  </msup>
+</math></span> from the simplest case this is the Poisson progression</p>
 <div class="math-block math-block--numbered" id="eq-eq-elec-displaced-poisson"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1309,7 +2005,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ELEC-displaced-poisson">(9.7)</span></div>
-<p>Its closure check is immediate: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Its closure check is immediate: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <munder>
     <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
     <mi>n</mi>
@@ -1346,28 +2042,92 @@
   <mo>!</mo>
   <mo>=</mo>
   <mn>1</mn>
-</math></span>. The mean excited vibrational quantum number is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The mean excited vibrational quantum number is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <munder>
+    <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
+    <mi>n</mi>
+  </munder>
+  <mi>n</mi>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-auto-op="false">FC</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mi>n</mi>
+      <mn>0</mn>
+    </mrow>
+  </msub>
+  <mo>=</mo>
   <mi>S</mi>
 </math></span>, so the distribution moves away from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> as the surfaces separate.</p>
+</math></span> as the surfaces separate. Read it at the two ends: with no displacement, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>, only <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-auto-op="false">FC</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mn>00</mn>
+    </mrow>
+  </msub>
+  <mo>=</mo>
+  <mn>1</mn>
+</math></span> survives and the band is one line; as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>S</mi>
+</math></span> grows, the brightest line climbs to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mo>≈</mo>
+  <mi>S</mi>
+</math></span> (Fig. <a class="xref" href="../chapter-09/index.html#chapter-09-fig-2">9.2</a> draws the bars for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mn>1</mn>
+</math></span>).</p>
+<figure id="chapter-09-fig-2" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/learn_fc_ladder_dark.png"><img src="assets/img/learn_fc_ladder.png" class="diagram own-dark" alt="One electronic transition, spread over a vibrational progression. The bars are the Franck–Condon factors for two harmonic wells of equal frequency displaced by a Huang–Rhys factor S=1; the filled bars are the three lines Self-check 2 sums by hand, and they come to 0.9197, leaving 0.0803 in n≥3. Nothing here creates intensity: the factors sum to one, so a larger displacement does not brighten the band but only moves the brightness up the ladder. Read the shape and you have read how far the equilibrium geometry moved when the electron was promoted." loading="lazy" style="--figure-width: 86%;"></picture><figcaption>Figure 9.2. One electronic transition, spread over a vibrational
+	progression. The bars are the Franck–Condon factors for two harmonic
+	wells of equal frequency displaced by a Huang–Rhys factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mn>1</mn>
+</math></span>; the
+	filled bars are the three lines Self-check 2 sums by hand, and they come to
+	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.9197</mn>
+</math></span>, leaving <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.0803</mn>
+</math></span> in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mo>≥</mo>
+  <mn>3</mn>
+</math></span>. Nothing here creates intensity:
+	the factors sum to one, so a larger displacement does not brighten the
+	band but only moves the brightness up the ladder. Read the shape and you
+	have read how far the equilibrium geometry moved when the electron was
+	promoted.</figcaption></figure>
 <h2 id="sec-9-the-franck-condon-principle"><span class="sec-number">9.4</span>The Franck–Condon Principle</h2>
-<figure id="chapter-09-fig-1" class="figure"><img src="assets/img/ch09_fig01_franck_condon.png" class="diagram" alt="The principle and its consequence. Because the electronic jump is fast compared with nuclear motion it is vertical, and the molecule arrives on the upper curve at a geometry that is not its equilibrium — so the brightest line is not the one to v&amp;#x27;=0 but the one whose turning point lies under the arrow." loading="lazy" style="--figure-width: 98%;"><figcaption>Figure 9.1. The principle and its consequence. Because the electronic jump
+<figure id="chapter-09-fig-3" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch09_fig01_franck_condon_dark.png"><img src="assets/img/ch09_fig01_franck_condon.png" class="diagram own-dark" alt="The principle and its consequence. Because the electronic jump is fast compared with nuclear motion it is vertical, and the molecule arrives on the upper curve at a geometry that is not its equilibrium — so the brightest line is not the one to v&#x27;=0 but the one whose turning point lies under the arrow." loading="lazy" style="--figure-width: 98%;"></picture><figcaption>Figure 9.3. The principle and its consequence. Because the electronic jump
 	is fast compared with nuclear motion it is vertical, and the molecule
 	arrives on the upper curve at a geometry that is not its equilibrium —
 	so the brightest line is not the one to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
 </math></span> but the one whose
 	turning point lies under the arrow.</figcaption></figure>
 <p>The physical content of Theorem <a class="xref" href="../chapter-09/index.html#theorem-thm-elec-factorisation">9.3.1</a> is the timescale hierarchy of Sec. <a class="xref" href="../chapter-07/index.html#sec-7-the-three-energy-scales">7.10</a>. An electronic transition is driven in attoseconds to femtoseconds; nuclear motion takes tens of femtoseconds. The nuclei therefore do not move during the transition, and on a diagram of potential curves the transition is a <em>vertical arrow</em>: the molecule arrives on the upper curve at the bond length it had on the lower one.</p>
-<p>Mathematically that is exactly what Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-fc-factor">(9.4)</a> says. The overlap <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Mathematically that is exactly what Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-fc-factor">(9.4)</a> says. The overlap <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo data-mjx-texclass="OP">∫</mo>
   <msubsup>
     <mi>χ</mi>
@@ -1375,7 +2135,7 @@
       <mi>j</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
     </mrow>
@@ -1389,7 +2149,7 @@
       <mi>i</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>i</mi>
       </msub>
     </mrow>
@@ -1399,14 +2159,19 @@
   </mstyle>
   <mi>d</mi>
   <mi>R</mi>
-</math></span> is largest when the two functions have amplitude at the <em>same</em> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is largest when the two functions have amplitude at the <em>same</em> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
 </math></span>.</p>
 <p>What follows depends on the geometry of the two curves.</p>
-<p><strong>Same minimum.</strong> If the upper curve has the same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><strong>Same minimum.</strong> If the two minima lie at the same bond length, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>b</mi>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mi>R</mi>
+    <mi>a</mi>
   </msub>
 </math></span>, then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -1426,9 +2191,9 @@
       <mn>0</mn>
     </mrow>
   </msub>
-</math></span> are nearly the same function, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> are nearly the same function, so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>χ</mi>
@@ -1439,7 +2204,7 @@
         </mrow>
       </msub>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>χ</mi>
@@ -1450,44 +2215,44 @@
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>≃</mo>
   <mn>1</mn>
-</math></span> and, by Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-sum-rule">(9.5)</a>, everything else is nearly zero. The band is a single strong line.</p>
+</math></span></span> and, by Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-sum-rule">(9.5)</a>, everything else is nearly zero. The band is a single strong line.</p>
 <p><strong>Displaced minimum.</strong> The usual case: promoting or removing a bonding electron weakens the bond, so the upper curve sits at larger <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
 </math></span>. The vertical arrow from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>a</mi>
   </msub>
-</math></span> of the lower state now lands on the <em>wall</em> of the upper well, well above its minimum. The upper vibrational functions with large <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> now lands on the <em>wall</em> of the upper well, well above its minimum. The upper vibrational functions with large <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> have their greatest amplitude near their classical turning points, which is precisely where the arrow lands — so those are the ones with good overlap. The band shows a long progression peaking at some <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>&gt;</mo>
   <mn>0</mn>
 </math></span>.</p>
 <p><strong>Displaced beyond dissociation.</strong> If the arrow lands above the upper curve's dissociation limit there are no discrete levels to reach, and the absorption is continuous rather than a set of lines. The molecule falls apart.</p>
 <p>These three cases are a practical guide for reading unknown electronic bands.</p>
-<section class="callout example" id="example-ex-elec-band-shape"><header><span class="callout-kind">Example 9.4.1</span><span class="callout-title">Reading a band shape</span></header><p> An electronic absorption band shows a long vibrational progression peaking at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-elec-band-shape"><header><span class="callout-kind">Example 9.4.1</span> <span class="callout-title">Reading a band shape</span></header><p> An electronic absorption band shows a long vibrational progression peaking at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>4</mn>
 </math></span>. A second band, in the same molecule, shows a single strong line at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
@@ -1496,23 +2261,32 @@
 <p>The first: a peak away from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> means the vertical transition lands high on the upper well, so the two curves have appreciably different equilibrium bond lengths. The longer the progression and the higher its peak, the larger the displacement. If the upper state was reached by removing an electron, that electron came from a <em>bonding</em> orbital — weaken a bond and it lengthens.</p>
+</math></span> means the vertical transition lands high on the upper well, so the two curves have appreciably different equilibrium bond lengths. The longer the progression and the higher its peak, the larger the displacement. If the upper state was reached by removing an electron, that electron came from an orbital that mattered to the bond. Usually it is a <em>bonding</em> orbital — weaken a bond and it lengthens — but removing an <em>antibonding</em> electron gives a progression too: NO <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo accent="false" stretchy="false">→</mo>
+</math></span> NO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi />
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+    </mrow>
+  </msup>
+</math></span> shortens the bond. The envelope gives the size of the change, not its sign. The sign comes from the vibrational spacing of the ion: smaller than in the neutral molecule if the bond weakened, larger if it strengthened.</p>
 <p>The second: a single line at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
 </math></span> means the geometry barely changed, so the electron came from a <em>nonbonding</em> orbital — a lone pair, say, that was not holding the molecule together.</p>
-<p>A band shape is therefore a measurement of how bonding an orbital was. This is the standard way photoelectron spectra are assigned, and it is worth knowing before looking at one.</p></section>
+<p>A band shape is therefore a measurement of how much an orbital mattered to the bond. This is the standard way photoelectron spectra are assigned, and it is worth knowing before looking at one.</p></section>
 <h3 id="sec-9-band-heads-and-shading"><span class="sec-number">9.4.1</span>Band Heads and Shading</h3>
 <p>The Franck–Condon argument said that an electronic transition changes the bond length. That change has a second consequence, visible in the rotational structure rather than the vibrational envelope, and it is the feature by which electronic bands are usually recognized at a glance.</p>
-<p>Each vibrational line of Sec. <a class="xref" href="../chapter-09/index.html#sec-9-the-franck-condon-principle">9.4</a> is really a band of rotational lines, at wavenumbers given by Eq. <a class="xref" href="../chapter-08/index.html#eq-eq-spec-real-branches">(8.15)</a>. Both branches collapse into one formula if we introduce a single running number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Each vibrational line of Sec. <a class="xref" href="../chapter-09/index.html#sec-9-the-franck-condon-principle">9.4</a> is really a band of rotational lines, at wavenumbers given by Eq. <a class="xref" href="../chapter-08/index.html#eq-eq-spec-real-branches">(8.16)</a>. Both branches collapse into one formula if we introduce a single running number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>m</mi>
 </math></span>,</p>
 <div class="math-block math-block--numbered" id="eq-eq-elec-fortrat"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -1539,12 +2313,12 @@
         <mo stretchy="false">(</mo>
         <msup>
           <mi>B</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <msup>
           <mi>B</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo stretchy="false">)</mo>
         <mi>m</mi>
@@ -1552,12 +2326,12 @@
         <mo stretchy="false">(</mo>
         <msup>
           <mi>B</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>−</mo>
         <msup>
           <mi>B</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo stretchy="false">)</mo>
         <msup>
@@ -1633,12 +2407,12 @@
           <mrow>
             <msup>
               <mi>B</mi>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msup>
             <mo>+</mo>
             <msup>
               <mi>B</mi>
-              <mo data-mjx-alternate="1">″</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
             </msup>
           </mrow>
           <mrow>
@@ -1646,12 +2420,12 @@
             <mo stretchy="false">(</mo>
             <msup>
               <mi>B</mi>
-              <mo data-mjx-alternate="1">″</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
             </msup>
             <mo>−</mo>
             <msup>
               <mi>B</mi>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msup>
             <mo stretchy="false">)</mo>
           </mrow>
@@ -1670,8 +2444,8 @@
       </mrow>
     </mrow>
   </msub>
-</math></span> consecutive lines fall almost on top of one another. They crowd together, stop, and turn back — so the band has a sharp edge with nothing beyond it, and fades away in the other direction. The edge is the <em>band head</em>, and the direction of fading is the band's <em>shading</em>.</p>
-<figure id="chapter-09-fig-2" class="figure"><img src="assets/img/ch09_fig03_band_head.png" class="diagram" alt="A band head, for a bond that lengthens by 5\% on excitation. Upper panel: Eq. (9.8) plotted against the running number m — the Fortrat parabola. Lower panel: the same lines laid out as a spectrum. The turning point of the parabola is where consecutive lines stop separating, which in the spectrum is a wall on one side and a thinning comb on the other. Nothing has been added between the panels; they are the same numbers read two ways." loading="lazy" style="--figure-width: 94%;"><figcaption>Figure 9.2. A band head, for a bond that lengthens by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> consecutive lines fall almost on top of one another. They crowd together, stop, and turn back — so the band has a sharp edge with nothing beyond it, and fades away in the other direction. The edge is the <em>band head</em>, and the direction of fading is the band's <em>shading</em> (Fig. <a class="xref" href="../chapter-09/index.html#chapter-09-fig-4">9.4</a>).</p>
+<figure id="chapter-09-fig-4" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch09_fig03_band_head_dark.png"><img src="assets/img/ch09_fig03_band_head.png" class="diagram own-dark" alt="A band head, for a bond that lengthens by 5% on excitation. Upper panel: Eq. (9.8) plotted against the running number m — the Fortrat parabola. Lower panel: the same lines laid out as a spectrum. The turning point of the parabola is where consecutive lines stop separating, which in the spectrum is a wall on one side and a thinning comb on the other. Nothing has been added between the panels; they are the same numbers read two ways." loading="lazy" style="--figure-width: 94%;"></picture><figcaption>Figure 9.4. A band head, for a bond that lengthens by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>5</mn>
   <mi mathvariant="normal">%</mi>
 </math></span> on excitation.
@@ -1686,12 +2460,12 @@
 <p>Which branch turns is decided by the sign of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>−</mo>
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
 </math></span>, and since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
@@ -1712,41 +2486,41 @@
 		upper state</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> vs <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
 </math></span></td><td>branch that turns</td><td>shading</td></tr><tr><td>
 		longer bond</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>&lt;</mo>
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
 </math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
 </math></span></td><td>degraded to the red</td></tr><tr><td>shorter bond</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>&gt;</mo>
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
 </math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>P</mi>
-</math></span></td><td>degraded to the violet</td></tr><tr><td></td></tr></table></div></div>
+</math></span></td><td>degraded to the violet</td></tr></table></div></div>
 <p> Most excited states are reached by promoting an electron into an antibonding orbital, which lengthens and weakens the bond, so most electronic bands are degraded to the red. When one is not, that is worth noticing: it says the electron came out of an orbital that was antibonding in the <em>lower</em> state.</p>
-<p>This is also the answer to a question Chapter 8 left open. There the same formula gave <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>This is also the answer to a question Chapter 8 left open. There the same formula gave <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>m</mi>
     <mrow data-mjx-texclass="ORD">
@@ -1769,19 +2543,19 @@
   </msub>
   <mo>≈</mo>
   <mn>108</mn>
-</math></span> for CO, far beyond any thermally populated <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> for CO, far beyond any thermally populated <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>J</mi>
 </math></span>, so a vibrational band inside one electronic state has a head that is never reached. Here <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>B</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
-</math></span> differ by percent rather than by tenths of a percent, because the bond length itself has changed, and Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-head-position">(9.9)</a> brings the head down to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> differ by nine percent rather than by one, because the bond length itself has changed, and Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-head-position">(9.9)</a> brings the head down to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>m</mi>
     <mrow data-mjx-texclass="ORD">
@@ -1934,7 +2708,7 @@
     <mi>q</mi>
   </msub>
 </math></span> collecting external quenching processes.</p>
-<section class="callout remark" id="remark-rem-elec-kasha"><header><span class="callout-kind">Remark 9.5.1</span><span class="callout-title">Kasha's rule (working form)</span></header><p> For most molecules in condensed phase, fluorescence is emitted mainly from the lowest excited singlet state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark" id="remark-rem-elec-kasha"><header><span class="callout-kind">Remark 9.5.1</span> <span class="callout-title">Kasha's rule (working form)</span></header><p> For most molecules in condensed phase, fluorescence is emitted mainly from the lowest excited singlet state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>S</mi>
     <mn>1</mn>
@@ -1942,7 +2716,7 @@
 </math></span>, even if absorption initially populates higher singlets. Fast internal conversion funnels population down before emission occurs.</p></section>
 <p>Absorption therefore selects where population is created, but kinetics selects from where emission is observed.</p>
 <h2 id="sec-9-photoelectron-spectroscopy"><span class="sec-number">9.6</span>Photoelectron Spectroscopy</h2>
-<p>Raise the photon energy above an ionization threshold and the electron does not move to another bound orbital — it leaves. What remains is a molecular ion in one of the states catalogued in Example <a class="xref" href="../chapter-07/index.html#example-ex-mol-co2-ions">7.5.2</a>, plus a free electron.</p>
+<p>Raise the photon energy above an ionization threshold and the electron does not move to another bound orbital — it leaves. What remains is a molecular ion in one of the states cataloged in Example <a class="xref" href="../chapter-07/index.html#example-ex-mol-co2-ions">7.5.2</a>, plus a free electron.</p>
 <p>Energy conservation is the whole of the technique:</p>
 <div class="math-block math-block--numbered" id="eq-eq-elec-pes"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -2005,19 +2779,19 @@
     </mrow>
   </msub>
 </math></span>.</p>
-<p>Because a molecule has one threshold per orbital, a spectrum taken at a single photon energy shows one <em>band</em> per accessible orbital, each at its own electron energy and each carrying the Franck–Condon vibrational structure of the corresponding ionic state. One measurement gives the orbital energies and, from the band shapes, how bonding each orbital was.</p>
+<p>Because a molecule has one threshold per orbital, a spectrum taken at a single photon energy shows one <em>band</em> per accessible orbital, each at its own electron energy and each carrying the Franck–Condon vibrational structure of the corresponding ionic state. One measurement gives the orbital energies and, from the band shapes, how much each orbital mattered to the bonds.</p>
 <p>This is why PES is so information-rich: energies identify ionic states and band envelopes report geometry change.</p>
-<section class="callout example" id="example-ex-elec-read-pes"><header><span class="callout-kind">Example 9.6.1</span><span class="callout-title">Reading a photoelectron spectrum</span></header><p> A molecule is ionized with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-elec-read-pes"><header><span class="callout-kind">Example 9.6.1</span> <span class="callout-title">Reading a photoelectron spectrum</span></header><p> A molecule is ionized with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>21.2</mn>
-</math></span> eV photons. Bands appear at electron kinetic energies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV photons. The three fastest bands begin at electron kinetic energies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>7.4</mn>
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3.9</mn>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3.1</mn>
-</math></span> eV; the first is a single sharp line and the second a long progression. Interpret.</p>
+</math></span> eV; the first is a single sharp line and the second a long progression. Which thresholds do the bands mark, and what do their shapes say about the orbitals?</p>
 <p class="solution-head">Solution.</p>
-<p>From Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-pes">(9.11)</a>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>From Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-pes">(9.11)</a>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -2031,7 +2805,7 @@
   <mi>ω</mi>
   <mo>−</mo>
   <mi>ε</mi>
-</math></span>:</p>
+</math></span></span>:</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mn>21.2</mn>
   <mo>−</mo>
@@ -2077,7 +2851,7 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>18.1</mn>
 </math></span> eV. Note that the <em>fastest</em> electron corresponds to the <em>lowest</em> threshold: the spectrum is energy-reversed relative to the orbital diagram, which is a standard source of confusion.</p>
-<p>The band shapes assign the orbitals. The sharp first band means removing that electron barely changed the geometry — a nonbonding orbital. The long progression in the second means a substantial geometry change — a bonding orbital.</p>
+<p>The band shapes assign the orbitals. The sharp first band means removing that electron barely changed the geometry — a nonbonding orbital. The long progression in the second means a substantial geometry change — an orbital that mattered to the bond. The progression alone does not say whether that orbital was bonding or antibonding; that it is bonding is known from the assignment below.</p>
 <p>These three numbers are, in fact, CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi />
@@ -2122,7 +2896,11 @@
     <mi>π</mi>
     <mi>u</mi>
   </msub>
-</math></span>, hence a progression) and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, hence a progression; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.3</mn>
+</math></span> eV is where the band begins, and its maximum lies at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.59</mn>
+</math></span> eV) and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>18.08</mn>
 </math></span> eV for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
@@ -2139,24 +2917,24 @@
     </mrow>
   </msubsup>
 </math></span>.</p></section>
-<section class="callout remark" id="remark-rem-elec-continuum"><header><span class="callout-kind">Remark 9.6.1</span><span class="callout-title">The continuum and its normalization</span></header><p> The final state here is not bound: the electron may leave with any <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark" id="remark-rem-elec-continuum"><header><span class="callout-kind">Remark 9.6.1</span> <span class="callout-title">The continuum and its normalization</span></header><p> The final state here is not bound: the electron may leave with any <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ε</mi>
   <mo>&gt;</mo>
   <mn>0</mn>
-</math></span>, so the final states form a continuum and must be normalized as flagged at the end of Chapter 3, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so the final states form a continuum and must be normalized as flagged at the end of Chapter 3, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ε</mi>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msup>
         <mi>ε</mi>
-        <mo data-mjx-alternate="1">′</mo>
+        <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       </msup>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mi>δ</mi>
@@ -2165,21 +2943,26 @@
   <mo>−</mo>
   <msup>
     <mi>ε</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">)</mo>
-</math></span>. The transition rate into them is Fermi's golden rule (Thm. <a class="xref" href="../chapter-06/index.html#theorem-thm-td-golden-rule">6.6.1</a>), which with this normalization reduces to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The transition rate <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>γ</mi>
+</math></span> into them is Fermi's golden rule (Thm. <a class="xref" href="../chapter-06/index.html#theorem-thm-td-golden-rule">6.6.1</a>). With this normalization the corresponding energy width is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Γ</mi>
+  <mo>=</mo>
+  <mi data-mjx-alternate="1">ℏ</mi>
+  <mi>γ</mi>
   <mo>=</mo>
   <mn>2</mn>
   <mi>π</mi>
   <mo stretchy="false">|</mo>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ε</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -2188,11 +2971,11 @@
     </mover>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>i</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <msup>
     <mo stretchy="false">|</mo>
@@ -2200,7 +2983,7 @@
       <mn>2</mn>
     </mrow>
   </msup>
-</math></span> (Remark <a class="xref" href="../chapter-06/index.html#remark-rem-td-energy-norm">6.6.1</a>). Chapter 10 makes this quantitative.</p></section>
+</math></span></span> (Remark <a class="xref" href="../chapter-06/index.html#remark-rem-td-energy-norm">6.6.1</a>). Chapter 10 makes this quantitative.</p></section>
 <p>Two further pieces of vocabulary, because the literature uses them without explanation. The departing electron is described by <em>partial waves</em> — the angular momentum components <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ε</mi>
   <mi>s</mi>
@@ -2210,7 +2993,7 @@
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ε</mi>
   <mi>d</mi>
-</math></span> of its wave function — and in a linear molecule these carry an axial projection too, so a channel is written <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> of its wavefunction — and in a linear molecule these carry an axial projection too, so a channel is written <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ε</mi>
   <mi>p</mi>
   <msub>
@@ -2234,8 +3017,18 @@
   <mn>1</mn>
 </math></span>, odd under inversion. These are Chapter 3's atomic labels plus Chapter 7's molecular ones, and the selection rules apply to them unchanged.</p>
 <h2 id="sec-9-molecular-rydberg-series"><span class="sec-number">9.7</span>Molecular Rydberg Series</h2>
-<figure id="chapter-09-fig-3" class="figure"><img src="assets/img/ch09_fig02_rydberg_series.png" class="diagram" alt="A Rydberg series is an infinite number of lines in a finite interval. They crowd onto the threshold as n^-3, so a spectrometer of any given resolution stops resolving them at some n — and everything above that point is the continuum of Chapter 10." loading="lazy" style="--figure-width: 92%;"><figcaption>Figure 9.3. A Rydberg series is an infinite number of lines in a finite
-	interval. They crowd onto the threshold as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-09-fig-5" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch09_fig02_rydberg_series_dark.png"><img src="assets/img/ch09_fig02_rydberg_series.png" class="diagram own-dark" alt="The two Rydberg series of CO2 that lead to the B threshold, at their measured energies. Left: the whole scale. Right: the last electron volt, enlarged. The levels crowd together below 18.08 eV as n^-3, but they stay separate bound states up to the threshold; the gray numbers are n^* from Eq. (9.12), about n for the nd series and smaller than n by 1.3 to 1.5 for the ns series. All of these levels lie in the continuum of X (green), so each of them can lose its electron: Chapter 10." loading="lazy" style="--figure-width: 98%;"></picture><figcaption>Figure 9.5. The two Rydberg series of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> that lead to the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> threshold, at
+	their measured energies. Left: the whole scale. Right: the last electron volt,
+	enlarged. The levels crowd together below <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>18.08</mn>
+</math></span> eV as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>n</mi>
     <mrow data-mjx-texclass="ORD">
@@ -2243,11 +3036,35 @@
       <mn>3</mn>
     </mrow>
   </msup>
-</math></span>, so a spectrometer of
-	any given resolution stops resolving them at some <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, but they
+	stay separate bound states up to the threshold; the
+	gray numbers are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>n</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msup>
+</math></span> from Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-rydberg-formula">(9.12)</a>, about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
-</math></span> — and everything
-	above that point is the continuum of Chapter 10.</figcaption></figure>
+</math></span> for
+	the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mi>d</mi>
+</math></span> series and smaller than <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span> by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.3</mn>
+</math></span> to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.5</mn>
+</math></span> for the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+  <mi>s</mi>
+</math></span> series. All
+	of these levels lie in the continuum of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span> (green), so each of them can lose
+	its electron: Chapter 10.</figcaption></figure>
 <p>The pieces now come together.</p>
 <p>Excite one electron to an orbital of high principal quantum number, short of ionizing it. That electron is far outside everything else, and what it sees — by Eq. <a class="xref" href="../chapter-05/index.html#eq-eq-me-screened">(5.15)</a> of Chapter 5, which knew nothing about molecules — is a net charge of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">+</mo>
@@ -2338,7 +3155,7 @@
   </msub>
 </math></span>.</p>
 <p>One feature of the molecular case is genuinely new.</p>
-<section class="callout theorem" id="theorem-thm-elec-series"><header><span class="callout-kind">Theorem 9.7.1</span><span class="callout-title">One series per threshold</span></header><p> A molecule with several ionization thresholds supports a separate Rydberg series converging to each. The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem" id="theorem-thm-elec-series"><header><span class="callout-kind">Theorem 9.7.1</span> <span class="callout-title">One series per threshold</span></header><p> A molecule with several ionization thresholds supports a separate Rydberg series converging to each. The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -2349,7 +3166,7 @@
   </msub>
 </math></span> appearing in Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-rydberg-formula">(9.12)</a> is the energy of the <em>specific ionic state</em> the series converges to.</p></section>
 <p>The reason is immediate from the construction: the Rydberg electron is bound to a particular ionic core, and removing it entirely leaves that core in that state. Which core is specified by the notation:</p>
-<section class="callout definition" id="definition-def-elec-rydberg-label"><header><span class="callout-kind">Definition 9.7.1</span><span class="callout-title">Molecular Rydberg label</span></header><div class="math-block math-block--numbered" id="eq-eq-elec-rydberg-label"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout definition" id="definition-def-elec-rydberg-label"><header><span class="callout-kind">Definition 9.7.1</span> <span class="callout-title">Molecular Rydberg label</span></header><div class="math-block math-block--numbered" id="eq-eq-elec-rydberg-label"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -2403,7 +3220,7 @@
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
 </math></span> character, axial projection zero, even parity.</p></section>
-<p>That series converges to the ionic state produced by emptying <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>That series converges to the ionic state produced by taking one electron from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3</mn>
   <msub>
     <mi>σ</mi>
@@ -2430,7 +3247,7 @@
   </msubsup>
 </math></span> at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>18.08</mn>
-</math></span> eV, <em>not</em> the lowest threshold at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV (Fig. <a class="xref" href="../chapter-09/index.html#chapter-09-fig-5">9.5</a>), <em>not</em> the lowest threshold at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>13.78</mn>
 </math></span> eV. Using the wrong threshold is the most common error in this arithmetic, and it produces an <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
@@ -2540,7 +3357,7 @@
   </msub>
 </math></span> electron takes up the released energy and departs. No photon is involved, so no dipole selection rule applies; what constrains it is conservation of energy, parity and angular momentum.</p>
 <p>This gives the conceptual bridge to Chapter 10: discrete and continuum states are coupled channels of one interacting electronic Hamiltonian.</p>
-<section class="callout example" id="example-ex-elec-parity"><header><span class="callout-kind">Example 9.7.1</span><span class="callout-title">Parity of a molecular Rydberg state</span></header><p> Show that the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-elec-parity"><header><span class="callout-kind">Example 9.7.1</span> <span class="callout-title">Parity of a molecular Rydberg state</span></header><p> Show that the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>3</mn>
   <msub>
@@ -2635,32 +3452,84 @@
   <mi>l</mi>
 </math></span>.</p>
 <p>That second result removes an entire block of the Hamiltonian in Chapter 11, and it costs nothing — no fitting, no parameter, no error. It is a symmetry argument, made in Chapter 3, applied to labels earned in Chapter 7.</p></section>
-<h3 id="sec-9-first-pass-self-checks">First-pass self-checks</h3>
-<figure id="chapter-09-fig-4" class="figure"><img src="assets/img/learn_fc_ladder.png" class="diagram" alt="One electronic transition, spread over a vibrational progression. The bars are the Franck–Condon factors for two harmonic wells of equal frequency displaced by a Huang–Rhys factor S=1; the blue bars are the three lines Self-check 2 sums by hand, and they come to 0.9197, leaving 0.0803 in n3. Nothing here creates intensity: the factors sum to one, so a larger displacement does not brighten the band but only moves the brightness up the ladder. Read the shape and you have read how far the equilibrium geometry moved when the electron was promoted." loading="lazy" style="--figure-width: 86%;"><figcaption>Figure 9.4. One electronic transition, spread over a vibrational
-	progression. The bars are the Franck–Condon factors for two harmonic
-	wells of equal frequency displaced by a Huang–Rhys factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mi>S</mi>
-  <mo>=</mo>
-  <mn>1</mn>
-</math></span>; the
-	blue bars are the three lines Self-check 2 sums by hand, and they come to
-	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mn>0.9197</mn>
-</math></span>, leaving <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mn>0.0803</mn>
-</math></span> in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mi>n</mi>
-  <mo>≥</mo>
-  <mn>3</mn>
-</math></span>. Nothing here creates intensity:
-	the factors sum to one, so a larger displacement does not brighten the
-	band but only moves the brightness up the ladder. Read the shape and you
-	have read how far the equilibrium geometry moved when the electron was
-	promoted.</figcaption></figure>
-<section class="callout example" id="example-ex-elec-selfcheck-gaps"><header><span class="callout-kind">Example 9.7.2</span><span class="callout-title">Self-check 1: three different gaps</span></header><p> Take <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-elec-selfcheck-two-electrons"><header><span class="callout-kind">Example 9.7.2</span> <span class="callout-title">One state, two electrons</span></header><p> The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5</mn>
+  <mi>d</mi>
+</math></span> state of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>U</mi>
-    <mi>g</mi>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> lies at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.5395</mn>
+</math></span> eV. It can give away its electron in two ways. Left alone, it autoionizes and leaves the ion in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span>. Or an infrared photon of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.59</mn>
+</math></span> eV lifts the Rydberg electron out and leaves the ion in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span>. What kinetic energy does the electron carry in each case, and what are the two energies for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>7</mn>
+  <mi>d</mi>
+</math></span> at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.8000</mn>
+</math></span> eV?</p>
+<p class="solution-head">Solution.</p>
+<p>What the electron takes with it is the total energy minus the energy of the ion that stays behind. Without a photon,</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <msub>
+    <mi>ε</mi>
+    <mi>X</mi>
+  </msub>
+  <mo>=</mo>
+  <mn>17.5395</mn>
+  <mo>−</mo>
+  <mn>13.78</mn>
+  <mo>=</mo>
+  <mn>3.76</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">eV</mi>
+  </mrow>
+  <mo>,</mo>
+</math></div>
+<p>and with the photon,</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <msub>
+    <mi>ε</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
+  <mn>17.5395</mn>
+  <mo>+</mo>
+  <mn>1.59</mn>
+  <mo>−</mo>
+  <mn>18.08</mn>
+  <mo>=</mo>
+  <mn>1.05</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">eV</mi>
+  </mrow>
+  <mo>.</mo>
+</math></div>
+<p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>7</mn>
+  <mi>d</mi>
+</math></span> the two energies are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4.02</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.31</mn>
+</math></span> eV. A detector that measures kinetic energies tells the two kinds of electrons apart at once. In a measurement they are called the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span> channel and the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> channel, and Chapter 11 is about nothing else.</p></section>
+<h3 id="sec-9-first-pass-self-checks">First-pass self-checks</h3>
+<section class="callout example" id="example-ex-elec-selfcheck-gaps"><header><span class="callout-kind">Example 9.7.3</span> <span class="callout-title">Self-check 1: three different gaps</span></header><p> Take <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>V</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <mi>R</mi>
@@ -2672,8 +3541,8 @@
   </msup>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>U</mi>
-    <mi>e</mi>
+    <mi>V</mi>
+    <mi>b</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <mi>R</mi>
@@ -2698,18 +3567,18 @@
 <p>The minima are at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
-    <mi>g</mi>
+    <mi>a</mi>
   </msub>
   <mo>=</mo>
   <mn>0</mn>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>b</mi>
   </msub>
   <mo>=</mo>
   <mn>0.5</mn>
-</math></span>. Therefore <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. Therefore <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <msub>
     <mi>E</mi>
@@ -2722,23 +3591,23 @@
   </msub>
   <mo>=</mo>
   <msub>
-    <mi>U</mi>
-    <mi>e</mi>
+    <mi>V</mi>
+    <mi>b</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <mn>0</mn>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <msub>
-    <mi>U</mi>
-    <mi>g</mi>
+    <mi>V</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <mn>0</mn>
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <mn>3.25</mn>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <msub>
     <mi>E</mi>
@@ -2749,23 +3618,23 @@
   </msub>
   <mo>=</mo>
   <msub>
-    <mi>U</mi>
-    <mi>e</mi>
+    <mi>V</mi>
+    <mi>b</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <mn>0.5</mn>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <msub>
-    <mi>U</mi>
-    <mi>g</mi>
+    <mi>V</mi>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <mn>0</mn>
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <mn>3.00</mn>
-</math></span>. Equal frequencies make the zero-point difference vanish, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Equal frequencies make the zero-point difference vanish, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -2775,11 +3644,11 @@
   <mo>=</mo>
   <mn>3.00</mn>
 </math></span>. The vertical gap includes the upper-surface distortion energy; the adiabatic gap does not.</p></section>
-<section class="callout example" id="example-ex-elec-selfcheck-poisson"><header><span class="callout-kind">Example 9.7.3</span><span class="callout-title">Self-check 2: a displaced-oscillator progression</span></header><p> For a teaching displacement with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-elec-selfcheck-poisson"><header><span class="callout-kind">Example 9.7.4</span> <span class="callout-title">Self-check 2: a displaced-oscillator progression</span></header><p> For a teaching displacement with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>S</mi>
   <mo>=</mo>
   <mn>1</mn>
-</math></span>, calculate the first three Franck–Condon factors and compare their partial sum with closure.</p>
+</math></span>, what are the first three Franck–Condon factors, and how much of the band do they leave out?</p>
 <p class="solution-head">Solution.</p>
 <p>Equation <a class="xref" href="../chapter-09/index.html#eq-eq-elec-displaced-poisson">(9.7)</a> gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -2819,7 +3688,7 @@
   </msup>
   <mo>=</mo>
   <mn>0.367879</mn>
-</math></span>, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mi data-mjx-auto-op="false">FC</mi>
@@ -2842,22 +3711,22 @@
   <mn>2</mn>
   <mo>=</mo>
   <mn>0.183940</mn>
-</math></span>. Their sum is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mn>0.919698</mn>
+</math></span></span>. Their sum is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.919699</mn>
 </math></span>; the remaining <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mn>0.080302</mn>
+  <mn>0.080301</mn>
 </math></span> lies in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mo>≥</mo>
   <mn>3</mn>
 </math></span>. The exact infinite sum is one, so the partial sum also quantifies truncation error.</p></section>
-<section class="callout example" id="example-ex-elec-selfcheck-maximum"><header><span class="callout-kind">Example 9.7.4</span><span class="callout-title">Self-check 3: locate the brightest line</span></header><p> For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-elec-selfcheck-maximum"><header><span class="callout-kind">Example 9.7.5</span> <span class="callout-title">Self-check 3: locate the brightest line</span></header><p> For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>S</mi>
   <mo>=</mo>
   <mn>2</mn>
 </math></span>, which low-lying displaced-oscillator lines are brightest?</p>
 <p class="solution-head">Solution.</p>
-<p>From the Poisson formula, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>From the Poisson formula, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mi data-mjx-auto-op="false">FC</mi>
@@ -2892,7 +3761,7 @@
   <mo>+</mo>
   <mn>1</mn>
   <mo stretchy="false">)</mo>
-</math></span>. The ratio is greater than one before <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The ratio is greater than one before <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mo>=</mo>
   <mn>1</mn>
@@ -2937,7 +3806,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">˜</mo>
     </mover>
   </mrow>
-</math></span> and intensities in absorption follow Beer–Lambert law, Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-beer-lambert">(9.2)</a>. Strong transitions have large oscillator strength; forbidden ones are weak.</p></li><li><p>The transition dipole factorizes (Thm. <a class="xref" href="../chapter-09/index.html#theorem-thm-elec-factorisation">9.3.1</a>) into an electronic part, governed by the symmetry rules of Chapter 7, and a nuclear overlap — the Franck–Condon factor, Def. <a class="xref" href="../chapter-09/index.html#definition-def-elec-fc">9.3.1</a>. The factors sum to one (Rem. <a class="xref" href="../chapter-09/index.html#remark-rem-elec-sum-rule">9.3.1</a>), so they redistribute intensity rather than create it.</p></li><li><p>Electronic transitions are vertical: the nuclei cannot move during them. The band shape therefore reports the change in equilibrium geometry, and hence how bonding the orbital was. Same minimum gives one line; displaced gives a progression; displaced past dissociation gives a continuum.</p></li><li><p>Photoelectron spectroscopy uses <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and intensities in absorption follow Beer–Lambert law, Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-beer-lambert">(9.2)</a>. Strong transitions have large oscillator strength; forbidden ones are weak.</p></li><li><p>The transition dipole factorizes (Thm. <a class="xref" href="../chapter-09/index.html#theorem-thm-elec-factorisation">9.3.1</a>) into an electronic part, governed by the symmetry rules of Chapter 7, and a nuclear overlap — the Franck–Condon factor, Def. <a class="xref" href="../chapter-09/index.html#definition-def-elec-fc">9.3.1</a>. The factors sum to one (Rem. <a class="xref" href="../chapter-09/index.html#remark-rem-elec-sum-rule">9.3.1</a>), so they redistribute intensity rather than create it.</p></li><li><p>Electronic transitions are vertical: the nuclei cannot move during them. The band shape therefore reports the change in equilibrium geometry, and hence how much the orbital mattered to the bond. Same minimum gives one line; displaced gives a progression; displaced past dissociation gives a continuum.</p></li><li><p>Photoelectron spectroscopy uses <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi data-mjx-alternate="1">ℏ</mi>
   <mi>ω</mi>
   <mo>=</mo>
@@ -2951,7 +3820,7 @@
   </msub>
   <mo>+</mo>
   <mi>ε</mi>
-</math></span>: one band per orbital, each with its own vibrational structure, and the fastest electron corresponds to the lowest threshold.</p></li><li><p>Excited-state pathways compete: fluorescence, internal conversion, intersystem crossing, and phosphorescence. Fluorescence yield and lifetime are set by rate competition, Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-fluorescence-yield">(9.10)</a>.</p></li><li><p>The free electron is described by partial waves labeled <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: one band per orbital, each with its own vibrational structure, and the fastest electron corresponds to the lowest threshold.</p></li><li><p>Excited-state pathways compete: fluorescence, internal conversion, intersystem crossing, and phosphorescence. Fluorescence yield and lifetime are set by rate competition, Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-fluorescence-yield">(9.10)</a>.</p></li><li><p>The free electron is described by partial waves labeled <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ε</mi>
   <mi>s</mi>
   <msub>
@@ -3043,6 +3912,13 @@
 </math></span> eV, and all its members have total parity <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>u</mi>
 </math></span>.</p></li></ul>
+<p>A Rydberg level near <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.5</mn>
+</math></span> eV is a bound state of the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> core, yet at that energy the molecule could already lose an electron and be left as the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span> ion. What does the absorption line of a level that lies inside a continuum look like?</p>
 <h2 id="sec-9-exercises"><span class="sec-number">9.9</span>Exercises</h2>
 <ol><li><p><strong>The factorization.</strong> Reproduce the proof of Theorem <a class="xref" href="../chapter-09/index.html#theorem-thm-elec-factorisation">9.3.1</a>, stating clearly why the nuclear part of the dipole operator drops out for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>j</mi>
@@ -3054,9 +3930,9 @@
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">±</mo>
   <mn>1</mn>
-</math></span>?</strong> Explain in three or four sentences why <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>?</strong> Explain in three or four sentences why <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>χ</mi>
@@ -3064,13 +3940,13 @@
           <mi>j</mi>
           <mo>,</mo>
           <msub>
-            <mi>ν</mi>
+            <mi>v</mi>
             <mi>j</mi>
           </msub>
         </mrow>
       </msub>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>χ</mi>
@@ -3078,32 +3954,32 @@
           <mi>i</mi>
           <mo>,</mo>
           <msub>
-            <mi>ν</mi>
+            <mi>v</mi>
             <mi>i</mi>
           </msub>
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span> can be nonzero for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> can be nonzero for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>ν</mi>
+    <mi>v</mi>
     <mi>j</mi>
   </msub>
   <mo>≠</mo>
   <msub>
-    <mi>ν</mi>
+    <mi>v</mi>
     <mi>i</mi>
   </msub>
 </math></span>, when vibrational states of the <em>same</em> curve are orthogonal. What property of the two sets is different?</p></li><li><p><strong>Reading a spectrum.</strong> Repeat Example <a class="xref" href="../chapter-09/index.html#example-ex-elec-read-pes">9.6.1</a> for a measurement made with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>40.8</mn>
 </math></span> eV photons on the same molecule.</p>
-<ol><li><p>What kinetic energies would the same three bands appear at?</p></li><li><p>A fourth band now appears at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ol><li><p>What kinetic energies would the same three bands appear at?</p></li><li><p>A fourth band is recorded at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>21.4</mn>
-</math></span> eV kinetic energy. What threshold does it correspond to, and why was it invisible at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV kinetic energy. What threshold does it correspond to? At what kinetic energy does it lie when the photon energy is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>21.2</mn>
-</math></span> eV?</p></li></ol></li><li><p><strong>Which threshold?</strong> The CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> eV, and can it be seen there?</p></li></ol></li><li><p><strong>Which threshold?</strong> The CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi />
     <mn>2</mn>
@@ -3154,7 +4030,7 @@
 </math></span>.</p></li><li><p>Compute it wrongly with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>13.78</mn>
 </math></span> eV and report the result.</p></li><li><p>Explain in two sentences why the lowest threshold is wrong here, in terms of which ion the Rydberg electron is bound to.</p></li></ol></li><li><p><strong>Parity, end to end.</strong> Reproduce Example <a class="xref" href="../chapter-09/index.html#example-ex-elec-parity">9.7.1</a>, then determine whether each of the following one-photon processes is allowed, with a one-line reason:</p>
-<ol><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ol><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>X</mi>
     <mrow data-mjx-texclass="ORD">
@@ -3188,7 +4064,7 @@
     <mi>σ</mi>
     <mi>g</mi>
   </msub>
-</math></span>;</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>;</p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>3</mn>
   <msub>
@@ -3228,7 +4104,7 @@
     <mi>σ</mi>
     <mi>g</mi>
   </msub>
-</math></span>;</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>;</p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>3</mn>
   <msub>
@@ -3269,7 +4145,7 @@
     <mi>π</mi>
     <mi>u</mi>
   </msub>
-</math></span>;</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>;</p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>X</mi>
     <mrow data-mjx-texclass="ORD">
@@ -3301,7 +4177,7 @@
     <mi>σ</mi>
     <mi>g</mi>
   </msub>
-</math></span>.</p></li></ol></li><li><p><strong>Autoionization is not a photon process.</strong></p>
+</math></span></span>.</p></li></ol></li><li><p><strong>Autoionization is not a photon process.</strong></p>
 <ol><li><p>Which term in the electronic Hamiltonian Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-h-parts">(7.2)</a> drives autoionization?</p></li><li><p>Describe in terms of orbitals which electron goes where when <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>3</mn>
@@ -3588,12 +4464,17 @@
 <p>Use two Morse curves as in Chapter 7: a lower state with minimum at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>a</mi>
   </msub>
 </math></span>, and an upper state with minimum at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
-    <mi>e</mi>
+    <mi>b</mi>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mi>R</mi>
+    <mi>a</mi>
   </msub>
   <mo>+</mo>
   <mi mathvariant="normal">Δ</mi>
@@ -3602,9 +4483,9 @@
   <mi mathvariant="normal">Δ</mi>
   <mi>R</mi>
 </math></span> under your control.</p>
-<ol><li><p><strong>On paper.</strong> Explain why <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ol><li><p><strong>On paper.</strong> Explain why <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>χ</mi>
@@ -3612,13 +4493,13 @@
           <mi>j</mi>
           <mo>,</mo>
           <msub>
-            <mi>ν</mi>
+            <mi>v</mi>
             <mi>j</mi>
           </msub>
         </mrow>
       </msub>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>χ</mi>
@@ -3626,28 +4507,28 @@
           <mi>i</mi>
           <mo>,</mo>
           <msub>
-            <mi>ν</mi>
+            <mi>v</mi>
             <mi>i</mi>
           </msub>
         </mrow>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span> is not zero for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is not zero for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>ν</mi>
+    <mi>v</mi>
     <mi>j</mi>
   </msub>
   <mo>≠</mo>
   <msub>
-    <mi>ν</mi>
+    <mi>v</mi>
     <mi>i</mi>
   </msub>
 </math></span> when the two curves differ. Then derive the sum rule Eq. <a class="xref" href="../chapter-09/index.html#eq-eq-elec-sum-rule">(9.5)</a> and say what it will let you check.</p></li><li><p><strong>On paper.</strong> Predict, without computing, which <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> carries the strongest line when <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
@@ -3668,14 +4549,14 @@
       <mi>j</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
     </mrow>
   </msub>
 </math></span> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>ν</mi>
+    <mi>v</mi>
     <mi>j</mi>
   </msub>
   <mo>=</mo>
@@ -3691,19 +4572,19 @@
     </mrow>
     <mrow data-mjx-texclass="ORD">
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
       <mo>,</mo>
       <mn>0</mn>
     </mrow>
   </msub>
-</math></span>.</p></li><li><p><strong>On the computer.</strong> Verify <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</p></li><li><p><strong>On the computer.</strong> Verify <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <munder>
     <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
     </mrow>
@@ -3714,7 +4595,7 @@
     </mrow>
     <mrow data-mjx-texclass="ORD">
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
       <mo>,</mo>
@@ -3723,14 +4604,30 @@
   </msub>
   <mo>≈</mo>
   <mn>1</mn>
-</math></span> and report how close you get. Falling short means the upper-state basis is truncated or the grid is too small — diagnose which, and fix it.</p></li><li><p><strong>On the computer.</strong> Plot the simulated band — a stick spectrum of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and report how close you get. Falling short means the upper-state basis is truncated, the grid is too small, or part of the probability went into the <em>dissociation continuum</em> of the upper curve — diagnose which. The first two can be fixed. The third is physics: with the H<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> parameters the bound states alone sum to about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.98</mn>
+</math></span> at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi mathvariant="normal">Δ</mi>
+  <mi>R</mi>
+  <mo>=</mo>
+  <mn>0.2</mn>
+</math></span> Å and to about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.4</mn>
+</math></span> at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.4</mn>
+</math></span> Å.</p></li><li><p><strong>On the computer.</strong> Plot the simulated band — a stick spectrum of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mi data-mjx-auto-op="false">FC</mi>
     </mrow>
     <mrow data-mjx-texclass="ORD">
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>j</mi>
       </msub>
       <mo>,</mo>
@@ -3748,18 +4645,23 @@
   <mn>0.2</mn>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.4</mn>
-</math></span> Å. Confirm the progression lengthens and its peak moves to higher <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> Å. Confirm the progression lengthens and, once <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi mathvariant="normal">Δ</mi>
+  <mi>R</mi>
+</math></span> is large enough, its peak leaves <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
-</math></span>, and find the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>. Find the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>R</mi>
 </math></span> that peaks at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>4</mn>
@@ -3780,7 +4682,7 @@
     <mrow data-mjx-texclass="ORD">
       <msup>
         <mi>v</mi>
-        <mo data-mjx-alternate="1">′</mo>
+        <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
       </msup>
       <mn>0</mn>
     </mrow>
@@ -3790,27 +4692,41 @@
 </math></span> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> and zero otherwise. If it is not, the grids are misaligned or the wave functions are not normalized. Fix that before trusting any displaced case.</p>
+</math></span> and zero otherwise. If it is not, the grids are misaligned or the wavefunctions are not normalized. Fix that before trusting any displaced case.</p>
 <p><strong>Be ready to answer.</strong> Your simulated band gives the geometry change of the excited state. Suppose an experiment hands you a measured band and asks for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>R</mi>
 </math></span>. Describe how you would extract it, say what else about the upper curve you would need to know, and identify what could go wrong if you simply assumed it.</p>
     <nav class="chapter-nav" aria-label="Chapter navigation">
       <a href="../chapter-08/index.html">Previous: Rotational and Vibrational Spectroscopy</a>
-      <a href="../../toc.html">Contents</a>
+      <a href="../../../../../courses/direct-method/index.html#course-contents">All chapters</a>
       <a href="../chapter-10/index.html">Next: Rydberg and Continuum States; Fano Resonances</a>
     </nav>
   </article>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

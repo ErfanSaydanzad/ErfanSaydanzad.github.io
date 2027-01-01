@@ -3,48 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quantum Tunnelling of a Wave Packet through a Rectangular Barrier (Analytical) | Quantum Mechanics and Spectroscopy</title>
+  <title>Quantum Tunnelling of a Wave Packet through a Rectangular Barrier (Analytical) | Direct Method: Molecules</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../../assets/css/site.css?v=f2ba66fb">
+  <link rel="preload" href="../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../assets/css/site.css?v=df99ee26">
   <link rel="preload" href="../../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../../assets/js/main.js?v=f2ba66fb"></script>
+  <script defer src="../../../assets/js/main.js?v=df99ee26"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../../index.html">
+  <a class="brand" href="../../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Quantum Mechanics and Spectroscopy</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../../index.html">Home</a>
-    <a href="../../../toc.html">Contents</a>
-    <a href="../../../projects.html">Projects</a>
+    <a href="../../../../../../index.html">Home</a>
+    <a href="../../../../../../research.html">Research</a>
+    <a href="../../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../../group.html">Group</a>
+    <a href="../../../../../../publications.html">Publications</a>
+    <a href="../../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../../courses/direct-method/index.html">&larr; Direct Method: Molecules</a></nav>
 <main class="content project" id="main">
-<header class="project-head"><p class="project-kicker">Worked example · solved on paper</p><h1>Quantum Tunnelling of a Wave Packet through a Rectangular Barrier (Analytical)</h1><p class="project-author">Worked example — Quantum Mechanics</p></header>
+<header class="project-head"><p class="project-kicker">Extra to Chapter 2: Simple Model Systems: Solving the Schrödinger Equation</p><h1>Quantum Tunnelling of a Wave Packet through a Rectangular Barrier (Analytical)</h1></header>
 <section class="project-problem" aria-label="The problem"><p class="project-problem-kicker">The problem</p><p>A particle of mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>m</mi>
 </math></span> moves in one dimension and meets a rectangular barrier of height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -180,7 +167,7 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>φ</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> at both walls and obtain the reflection and transmission amplitudes <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>r</mi>
@@ -233,7 +220,7 @@
   <mi>T</mi>
   <mo>=</mo>
   <mn>1</mn>
-</math></span> exactly.</p></li><li class="labeled"><span class="item-label">(c)</span><p>Send a Gaussian wave packet <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> exactly.</p></li><li class="labeled"><span class="item-label">(c)</span><p>Send a Gaussian wave packet <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -308,7 +295,7 @@
       <mo stretchy="false">)</mo>
     </mrow>
   </msup>
-</math></span> at the barrier, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> at the barrier, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>x</mi>
     <mn>0</mn>
@@ -344,7 +331,7 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>φ</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> to be continuous at the two walls gives four
    equations, which are assembled into a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -411,7 +398,7 @@
    (Ch. 2), matrices (Ch. 3), the Fourier transform (Ch. 7), linear ordinary
    differential equations (Ch. 8) and separation of variables (Ch. 10).</p>
 <h2 id="sec-900-separating-the-variables-chapter-2"><span class="sec-number">1</span>Separating the variables (Chapter 2)</h2>
-<p>The potential does not depend on time, so the equation admits solutions of the product form <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The potential does not depend on time, so the equation admits solutions of the product form <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -439,7 +426,7 @@
       <mi data-mjx-alternate="1">ℏ</mi>
     </mrow>
   </msup>
-</math></span>. Substituting this into the Schrödinger equation gives</p>
+</math></span></span>. Substituting this into the Schrödinger equation gives</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -494,12 +481,12 @@
           </mfrac>
           <msup>
             <mi>φ</mi>
-            <mo data-mjx-alternate="1">″</mo>
+            <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
           </msup>
           <mo stretchy="false">(</mo>
           <mi>x</mi>
           <mo stretchy="false">)</mo>
-          <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+          <mo>+</mo>
           <mi>V</mi>
           <mo stretchy="false">(</mo>
           <mi>x</mi>
@@ -528,7 +515,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1">(1)</span></div>
-<p>and since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>and since <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>i</mi>
   <mi data-mjx-alternate="1">ℏ</mi>
   <mstyle scriptlevel="0">
@@ -572,7 +559,7 @@
       <mi data-mjx-alternate="1">ℏ</mi>
     </mrow>
   </msup>
-</math></span>, the exponential cancels from both sides. What is left is an ordinary differential equation for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the exponential cancels from both sides. What is left is an ordinary differential equation for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>φ</mi>
 </math></span> alone,</p>
 <div class="math-block math-block--numbered" id="eq-eq-ode"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -1011,12 +998,12 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>φ</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> must be continuous. The reason is <a class="xref" href="#eq-eq-ode">(2)</a> itself: it expresses <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>φ</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
 </math></span> in terms of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>φ</mi>
@@ -1027,12 +1014,12 @@
 </math></span> are bounded then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>φ</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
 </math></span> is bounded, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>φ</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> cannot jump and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>φ</mi>
@@ -1334,7 +1321,7 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>φ</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span> at a point into a single matrix acting on the pair of amplitudes,</p>
 <div class="math-block math-block--numbered" id="eq-eq-mmatrix"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -1428,7 +1415,7 @@
               <mtd>
                 <msup>
                   <mi>φ</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msup>
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
@@ -1851,7 +1838,7 @@
 </math><span class="eqn-number" id="mjx-eqn:eq:tamp">(15)</span></div>
 <p>The structure of <a class="xref" href="#eq-eq-transfer">(13)</a> is worth noting. A second barrier would insert two more factors into the same product and change nothing else in the derivation, which is what makes the transfer matrix the standard tool for layered structures.</p>
 <h2 id="sec-900-the-transmission-coefficient"><span class="sec-number">5</span>The transmission coefficient</h2>
-<p>Taking the squared modulus of <a class="xref" href="#eq-eq-tamp">(15)</a>, and simplifying with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Taking the squared modulus of <a class="xref" href="#eq-eq-tamp">(15)</a>, and simplifying with <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>k</mi>
     <mrow data-mjx-texclass="ORD">
@@ -1881,7 +1868,7 @@
       <mn>2</mn>
     </mrow>
   </msup>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>k</mi>
     <mrow data-mjx-texclass="ORD">
@@ -1920,7 +1907,7 @@
       <mn>4</mn>
     </mrow>
   </msup>
-</math></span>, gives</p>
+</math></span></span>, gives</p>
 <div class="math-block math-block--numbered" id="eq-eq-t"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -2128,7 +2115,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:R">(17)</span></div>
-<p>Writing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Writing <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>u</mi>
   <mo>=</mo>
   <msubsup>
@@ -2162,7 +2149,7 @@
   <mo>−</mo>
   <mi>E</mi>
   <mo stretchy="false">)</mo>
-</math></span>, equations <a class="xref" href="#eq-eq-t">(16)</a> and <a class="xref" href="#eq-eq-r">(17)</a> are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, equations <a class="xref" href="#eq-eq-t">(16)</a> and <a class="xref" href="#eq-eq-r">(17)</a> are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>T</mi>
   <mo>=</mo>
   <mn>1</mn>
@@ -2494,7 +2481,7 @@
   <mi>n</mi>
   <mi>π</mi>
 </math></span> — a barrier whose width is a whole number of half-wavelengths is perfectly transparent, the same interference condition that makes an anti-reflection coating work.</p>
-<figure id="fig-2" class="figure"><img src="assets/img/fig_transmission.png" class="diagram" alt="Equations (16) and (19), plotted with R = 1-T. Transmission is non-zero throughout the classically forbidden region E&amp;lt;V0, and reaches exactly 1 at the resonances above the barrier. The marked point is the mean energy of the wave packet used in Step 6." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 2. Equations <a class="xref" href="#eq-eq-t">(16)</a> and <a class="xref" href="#eq-eq-tabove">(19)</a>, plotted with
+<figure id="fig-2" class="figure"><img src="assets/img/fig_transmission.png" class="diagram" alt="Equations (16) and (19), plotted with R = 1-T. Transmission is non-zero throughout the classically forbidden region E&lt;V0, and reaches exactly 1 at the resonances above the barrier. The marked point is the mean energy of the wave packet used in Step 6." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 2. Equations <a class="xref" href="#eq-eq-t">(16)</a> and <a class="xref" href="#eq-eq-tabove">(19)</a>, plotted with
     <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
   <mo>=</mo>
@@ -3061,7 +3048,7 @@
     the barrier; the two parts then separate, leaving a large reflected packet
     moving left and a smaller transmitted packet moving right. All four panels
     share one vertical scale.</figcaption></figure>
-<figure id="fig-4" class="figure animation"><img class="diagram" src="assets/img/anim.gif" alt="The collision in full. Above, the probability density |(x,t)|^2 with the barrier marked; below, the probability on each side of the barrier as it accumulates, so that R and T are watched forming rather than quoted at the end. Nothing crosses until the packet arrives near t=20, the transfer is complete by t35, and both curves are flat afterwards because the two parts have separated for good." loading="lazy"><figcaption>Figure 4. The collision in full. Above, the probability density <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="fig-4" class="figure animation"><img class="diagram" src="assets/img/anim.gif" alt="The collision in full. Above, the probability density |ψ(x,t)|^2 with the barrier marked; below, the probability on each side of the barrier as it accumulates, so that R and T are watched forming rather than quoted at the end. Nothing crosses until the packet arrives near t=20, the transfer is complete by t≈35, and both curves are flat afterwards because the two parts have separated for good." loading="lazy"><figcaption>Figure 4. The collision in full. Above, the probability density <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
@@ -3162,7 +3149,7 @@
 </math><span class="eqn-number" id="mjx-eqn:eq:filter">(25)</span></div>
 <p>weighting it towards larger <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>k</mi>
-</math></span>. Two consequences follow. First, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. Two consequences follow. First, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">⟨</mo>
   <mi>T</mi>
   <mo stretchy="false">(</mo>
@@ -3176,14 +3163,14 @@
   <mi>E</mi>
   <mo fence="false" stretchy="false">⟩</mo>
   <mo stretchy="false">)</mo>
-</math></span>, because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>T</mi>
 </math></span> is convex across the packet: the fast half of the packet gains more than the slow half loses. Second, the transmitted packet is measurably faster than the incident one, its mean wavenumber rising from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1.600</mn>
 </math></span> to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1.616</mn>
 </math></span>. Nothing accelerated; the barrier simply passed the fast components preferentially and reflected the slow ones.</p>
-<figure id="fig-5" class="figure"><img src="assets/img/fig_filter.png" class="diagram" alt="Above: the transmission of each plane wave present in the packet, which rises by a factor of 11 across the packet&#x27;s own width. Below: the packet&#x27;s spectrum before and after the barrier, the second being the first multiplied by that curve and renormalised, with the shift in k marked." loading="lazy" style="--figure-width: 98%;"><figcaption>Figure 5. Above: the transmission of each plane wave present in the packet,
+<figure id="fig-5" class="figure"><img src="assets/img/fig_filter.png" class="diagram" alt="Above: the transmission of each plane wave present in the packet, which rises by a factor of 11 across the packet&#x27;s own width. Below: the packet&#x27;s spectrum before and after the barrier, the second being the first multiplied by that curve and renormalised, with the shift in ⟨ k⟩ marked." loading="lazy" style="--figure-width: 98%;"><figcaption>Figure 5. Above: the transmission of each plane wave present in the packet,
     which rises by a factor of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>11</mn>
 </math></span> across the packet's own width. Below: the
@@ -3247,13 +3234,27 @@
 <p>The method generalises directly. Any potential that is piecewise constant can be solved the same way, with one factor in the transfer-matrix product per layer, and a smoothly varying potential can be approximated to any accuracy by enough layers.</p>
 <h2 id="sec-900-references">References</h2>
 <ul><li><p>M. L. Boas, <em>Mathematical Methods in the Physical Sciences</em>, Wiley, 3rd ed., 2006 (Chapters 3, 7, 8 and 13).</p></li><li><p>D. J. Griffiths, <em>Introduction to Quantum Mechanics</em>, Cambridge, 3rd ed., 2018 (the rectangular barrier and the transfer matrix).</p></li><li><p>E. Merzbacher, <em>Quantum Mechanics</em>, Wiley, 3rd ed., 1998 (wave-packet scattering and the spectral decomposition of transmission).</p></li></ul>
-<p class="project-back"><a href="../../../projects.html">← All projects</a></p>
+<p class="project-back"><a href="../../../chapters/chapter-02/index.html#extra-tunnelling-exact">&larr; Back to Chapter 2: Simple Model Systems: Solving the Schrödinger Equation</a></p>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

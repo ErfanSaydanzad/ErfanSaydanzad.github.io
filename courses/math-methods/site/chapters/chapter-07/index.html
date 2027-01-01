@@ -5,49 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chapter 7: Fourier Series and Transforms | Mathematical Methods in the Physical Sciences</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=a59c8a17">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=9838cff9">
   <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../assets/js/main.js?v=a59c8a17"></script>
+  <script defer src="../../assets/js/main.js?v=9838cff9"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../index.html">
+  <a class="brand" href="../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Mathematical Methods in the Physical Sciences</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../index.html">Home</a>
-    <a href="../../toc.html">Contents</a>
-    <a href="../../projects.html">Projects</a>
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/math-methods/index.html">&larr; Mathematical Methods</a></nav>
 <main class="layout" id="main">
   <aside class="sidebar">
   <div class="sidebar-inner">
-    <p class="sidebar-kicker">Chapter 7</p>
-    <h2>Fourier Series and Transforms</h2>
+    <h2>In this chapter</h2>
     <nav class="chapter-toc" aria-label="Chapter contents">
       <a class="toc-level-2" href="#sec-7-even-and-odd-functions"><span>7.1 Even and Odd Functions</span></a>
 <a class="toc-level-2" href="#sec-7-periodic-functions-and-fourier-series"><span>7.2 Periodic Functions and Fourier Series</span></a>
@@ -89,7 +75,7 @@
     <p class="lecture-video"><a href="https://www.youtube.com/watch?v=euzXkTLRLvw&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 20, Part 1: One Note, Two Instruments (0:00)</span></a></p>
 <h2 id="sec-7-even-and-odd-functions"><span class="sec-number">7.1</span>Even and Odd Functions</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=euzXkTLRLvw&amp;t=279s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 20, Part 2: Even and Odd Functions (4:39)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Even and Odd Functions</span></header><ul><li><p>A function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Even and Odd Functions</span></header><ul><li><p>A function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -301,7 +287,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mi>f</mi>
                 <mo stretchy="false">(</mo>
                 <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -322,7 +308,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+                <mo>−</mo>
                 <mi>f</mi>
                 <mo stretchy="false">(</mo>
                 <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -348,7 +334,7 @@
 </math></span>, and the second term is the odd part.</p></section>
 <h2 id="sec-7-periodic-functions-and-fourier-series"><span class="sec-number">7.2</span>Periodic Functions and Fourier Series</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=euzXkTLRLvw&amp;t=553s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 20, Part 3: Periodic Functions and the Waves That Fit (9:13)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Periodic Function</span></header><p>A function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Periodic Function</span></header><p>A function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -478,7 +464,7 @@
 <p>all sharing the same fundamental period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
 </math></span>.</p></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Average Value of a Function</span></header><p>For a periodic function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Average Value of a Function</span></header><p>For a periodic function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -702,7 +688,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.10">(7.10)</span></div>
 <p>form a complete orthogonal set over one period.</p>
-<figure id="chapter-07-fig-4" class="figure"><img src="assets/img/ch07_fig05_turning_arrow.png" class="diagram" alt="A wave e^ikx is an arrow turning in the complex plane; its shadow on the real axis is (kx)." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.4. A wave <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-07-fig-4" class="figure"><img src="assets/img/ch07_fig05_turning_arrow.png" class="diagram" alt="A wave e^ikx is an arrow turning in the complex plane; its shadow on the real axis is cos (kx)." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.4. A wave <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -721,7 +707,7 @@
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
 </math></span>.</figcaption></figure>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Orthogonality</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Orthogonality</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -828,7 +814,7 @@
 </math></span> (right).</figcaption></figure>
 <h3 id="sec-7-complex-fourier-series"><span class="sec-number">7.2.2</span>Complex Fourier Series</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=euzXkTLRLvw&amp;t=837s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 20, Part 4: The Complex Fourier Series (13:57)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Complex Fourier Series</span></header><p>A periodic function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Complex Fourier Series</span></header><p>A periodic function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -1241,7 +1227,7 @@
 </math><span class="eqn-number" id="mjx-eqn:7.16">(7.16)</span></div></section>
 <h3 id="sec-7-real-form-of-the-fourier-series"><span class="sec-number">7.2.3</span>Real Form of the Fourier Series</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=euzXkTLRLvw&amp;t=1157s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 20, Part 5: The Real Form and Its Coefficients (19:17)</span></a></p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Real Form of the Fourier Series</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Real Form of the Fourier Series</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -1728,7 +1714,7 @@
               </msub>
               <mi>x</mi>
               <mo stretchy="false">)</mo>
-              <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+              <mo>+</mo>
               <mo stretchy="false">(</mo>
               <msub>
                 <mi>a</mi>
@@ -1987,7 +1973,7 @@
   </mstyle>
   <mo>.</mo>
 </math></span></p></li></ul></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Fourier Coefficients</span></header><p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Fourier Coefficients</span></header><p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -2188,7 +2174,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.25">(7.25)</span></div></section>
-<div class="proof" data-lead="Proof."><p>Multiply both sides of the Fourier expansion by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="proof" data-lead="Proof."><p>Multiply both sides of the Fourier expansion by <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>cos</mi>
   <mstyle scriptlevel="0">
     <mspace width="-0.167em" />
@@ -2206,7 +2192,7 @@
     </mfrac>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span> and integrate over one period:</p>
+</math></span></span> and integrate over one period:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -2711,7 +2697,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.29">(7.29)</span></div>
-<p>Similarly, multiplying the Fourier series by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Similarly, multiplying the Fourier series by <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sin</mi>
   <mstyle scriptlevel="0">
     <mspace width="-0.167em" />
@@ -2729,7 +2715,7 @@
     </mfrac>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span> and integrating gives</p>
+</math></span></span> and integrating gives</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -2983,7 +2969,7 @@
       <mn>2</mn>
     </mfrac>
   </mstyle>
-</math></span> is precisely what lets the single formula <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is precisely what lets the single formula <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>a</mi>
     <mi>n</mi>
@@ -3016,21 +3002,21 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span> cover the case <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> cover the case <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mo>=</mo>
   <mn>0</mn>
 </math></span>.</p></div>
 <h3 id="sec-7-dirichlet-conditions-and-convergence-of-fourier-series"><span class="sec-number">7.2.4</span>Dirichlet Conditions and Convergence of Fourier Series</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=euzXkTLRLvw&amp;t=1511s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 20, Part 6: When It Works: Dirichlet (25:11)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Dirichlet Conditions</span></header><p>A periodic function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Dirichlet Conditions</span></header><p>A periodic function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
   <mo stretchy="false">)</mo>
 </math></span> of period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
-</math></span> can be represented by a Fourier series (without modification) on the interval <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> can be represented by a Fourier series (without modification) on the interval <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">[</mo>
   </mrow>
@@ -3051,7 +3037,7 @@
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span> if it satisfies the following conditions:</p>
+</math></span></span> if it satisfies the following conditions:</p>
 <ol><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
@@ -3108,7 +3094,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.33">(7.33)</span></div></li></ol></section>
-<figure id="chapter-07-fig-6" class="figure"><img src="assets/img/ch07_fig16_dirichlet.png" class="diagram" alt="A function that satisfies the Dirichlet conditions on one period [-,]: a finite number of finite jumps and a finite number of maxima and minima." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.6. A function that satisfies the Dirichlet conditions on one period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-07-fig-6" class="figure"><img src="assets/img/ch07_fig16_dirichlet.png" class="diagram" alt="A function that satisfies the Dirichlet conditions on one period [-π,π]: a finite number of finite jumps and a finite number of maxima and minima." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.6. A function that satisfies the Dirichlet conditions on one period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">[</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mi>π</mi>
@@ -3116,7 +3102,7 @@
   <mi>π</mi>
   <mo stretchy="false">]</mo>
 </math></span>: a finite number of finite jumps and a finite number of maxima and minima.</figcaption></figure>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Convergence of the Fourier Series</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Convergence of the Fourier Series</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -3258,7 +3244,7 @@
           <mo>+</mo>
         </msubsup>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>f</mi>
         <mo stretchy="false">(</mo>
         <msubsup>
@@ -3382,7 +3368,7 @@
 </math><span class="eqn-number" id="mjx-eqn:7.36">(7.36)</span></div>
 <p>Each term in the sum represents a <strong>harmonic component</strong> (or mode) of the signal.</p>
 <figure id="chapter-07-fig-7" class="figure"><img src="assets/img/ch07_fig01_two_shapes.png" class="diagram" alt="The same note, A at 440 Hz, equally loud, on a violin and a flute: the same period, a different shape that repeats." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 7.7. The same note, A at 440 Hz, equally loud, on a violin and a flute: the same period, a different shape that repeats.</figcaption></figure>
-<figure id="chapter-07-fig-8" class="figure"><img src="assets/img/ch07_fig02_flute_recipe.png" class="diagram" alt="Six harmonics, at 1,2,,6 times 440 Hz, add up to the flute&#x27;s recording. The violin has the same harmonics with different coefficients, which is the difference we hear." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 7.8. Six harmonics, at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-07-fig-8" class="figure"><img src="assets/img/ch07_fig02_flute_recipe.png" class="diagram" alt="Six harmonics, at 1,2,…,6 times 440 Hz, add up to the flute&#x27;s recording. The violin has the same harmonics with different coefficients, which is the difference we hear." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 7.8. Six harmonics, at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mo>,</mo>
   <mn>2</mn>
@@ -3392,7 +3378,7 @@
   <mn>6</mn>
 </math></span> times 440 Hz, add up to the flute's recording. The violin has the same harmonics
 	with different coefficients, which is the difference we hear.</figcaption></figure>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Harmonic Component</span></header><p>The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Harmonic Component</span></header><p>The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span>-th term in the Fourier series,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -3777,7 +3763,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <msub>
                   <mi>u</mi>
                   <mn>1</mn>
@@ -3785,7 +3771,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <msub>
                   <mi>u</mi>
                   <mn>2</mn>
@@ -3793,7 +3779,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo>⋯</mo>
                 <mo>=</mo>
                 <munderover>
@@ -3838,7 +3824,7 @@
   <mn>2</mn>
 </math></span>) describe the overall shape, while higher harmonics capture finer details and sharp transitions.</p>
 <h3 id="sec-7-applications-in-signal-processing">Applications in Signal Processing</h3>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Low-Pass Filter</span></header><p>A <em>low-pass filter</em> removes high-frequency (large <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Low-Pass Filter</span></header><p>A <em>low-pass filter</em> removes high-frequency (large <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span>) components from a signal, keeping only low-frequency terms:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -3881,9 +3867,9 @@
 <p>where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>N</mi>
 </math></span> sets the cutoff frequency.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Applications</span></header><ul><li><p><strong>Signal processing:</strong> Decompose and reconstruct signals by frequency content.</p></li><li><p><strong>Noise reduction:</strong> Remove unwanted high-frequency components using low-pass filtering.</p></li><li><p><strong>Data compression:</strong> Approximate a signal using only the dominant harmonics.</p></li><li><p><strong>Physics:</strong> Analyze normal modes in vibrating strings, membranes, and quantum systems.</p></li></ul></section>
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Applications</span></header><ul><li><p><strong>Signal processing:</strong> Decompose and reconstruct signals by frequency content.</p></li><li><p><strong>Noise reduction:</strong> Remove unwanted high-frequency components using low-pass filtering.</p></li><li><p><strong>Data compression:</strong> Approximate a signal using only the dominant harmonics.</p></li><li><p><strong>Physics:</strong> Analyze normal modes in vibrating strings, membranes, and quantum systems.</p></li></ul></section>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=euzXkTLRLvw&amp;t=1837s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 20, Part 8: The Square Step: the Verdict (30:37)</span></a></p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Square step on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Square step on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">[</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mi>π</mi>
@@ -3947,7 +3933,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.43">(7.43)</span></div>
-<div class="centered"><figure id="chapter-07-fig-9" class="figure"><img src="assets/img/ch07_fig17_square_step.png" class="diagram" alt="The square step of period 2 with the partial sums S1, S3 and S9 of its Fourier series. Each added term follows the step more closely, except near the jumps, where the overshoot persists." loading="lazy" style="--figure-width: 88%;"><figcaption>Figure 7.9. The square step of period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-07-fig-9" class="figure"><img src="assets/img/ch07_fig17_square_step.png" class="diagram" alt="The square step of period 2π with the partial sums S1, S3 and S9 of its Fourier series. Each added term follows the step more closely, except near the jumps, where the overshoot persists." loading="lazy" style="--figure-width: 88%;"><figcaption>Figure 7.9. The square step of period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>π</mi>
 </math></span> with the partial sums <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -4663,7 +4649,7 @@
 </math><span class="eqn-number" id="mjx-eqn:7.50">(7.50)</span></div>
 <p>(i.e., the sum runs over odd <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
-</math></span>). At the jump points <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>). At the jump points <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mo>≡</mo>
   <mn>0</mn>
@@ -4678,7 +4664,7 @@
   <mn>2</mn>
   <mi>π</mi>
   <mo stretchy="false">)</mo>
-</math></span>, the series converges to the average <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the series converges to the average <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <mn>1</mn>
@@ -4687,7 +4673,7 @@
   </mstyle>
 </math></span> (Dirichlet’s theorem).</p></section>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=euzXkTLRLvw&amp;t=2128s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 20, Part 9: Two Ramps (35:28)</span></a></p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Periodic ramp on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Periodic ramp on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>0</mn>
   <mo>,</mo>
@@ -4696,7 +4682,7 @@
 </math></span> (period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>π</mi>
-</math></span>)</span></header><div class="centered"><figure id="chapter-07-fig-10" class="figure"><img src="assets/img/ch07_fig18_periodic_ramp.png" class="diagram" alt="The periodic ramp of period 2 with the partial sums S0, S1, S2 and S8 of its Fourier series." loading="lazy" style="--figure-width: 88%;"><figcaption>Figure 7.10. The periodic ramp of period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>)</span></header><div class="centered"><figure id="chapter-07-fig-10" class="figure"><img src="assets/img/ch07_fig18_periodic_ramp.png" class="diagram" alt="The periodic ramp of period 2π with the partial sums S0, S1, S2 and S8 of its Fourier series." loading="lazy" style="--figure-width: 88%;"><figcaption>Figure 7.10. The periodic ramp of period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>π</mi>
 </math></span> with the partial sums <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -5693,7 +5679,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.58">(7.58)</span></div>
-<p>At the jump points <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>At the jump points <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mo>≡</mo>
   <mn>0</mn>
@@ -5708,7 +5694,7 @@
   <mn>2</mn>
   <mi>π</mi>
   <mo stretchy="false">)</mo>
-</math></span>, the series converges to the midpoint value <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the series converges to the midpoint value <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <mn>1</mn>
@@ -5727,8 +5713,8 @@
       <mn>2</mn>
     </mfrac>
   </mstyle>
-</math></span>.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Periodic half-ramp</span></header><p>Let</p>
+</math></span></span>.</p></section>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Periodic half-ramp</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -6442,7 +6428,7 @@
   </mrow>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>cos</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -6475,7 +6461,7 @@
     <mo stretchy="false">)</mo>
     <mi>n</mi>
   </msup>
-</math></span>,</p>
+</math></span></span>,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -7182,7 +7168,7 @@
   <mn>8</mn>
 </math></span>.</p></li></ul></section>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=euzXkTLRLvw&amp;t=2533s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 20, Part 10: The Sawtooth Is the Violin (42:13)</span></a></p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Complex Fourier Series of a Periodic Ramp Function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Complex Fourier Series of a Periodic Ramp Function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -7251,7 +7237,7 @@
 </math></span>, repeated with period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
 </math></span>.</figcaption></figure></div>
-<p>We want its series in complex form, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>We want its series in complex form, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -7287,7 +7273,7 @@
       <mi>x</mi>
     </mrow>
   </msup>
-</math></span>; the unknowns are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>; the unknowns are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mn>0</mn>
@@ -8436,7 +8422,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.83">(7.83)</span></div>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Fourier Coefficient in Continuous Limit</span></header><p>Let</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Fourier Coefficient in Continuous Limit</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -8497,7 +8483,7 @@
   <mi>x</mi>
   <mo stretchy="false">)</mo>
 </math></span>.</p></section>
-<p>Substituting <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Substituting <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mi>n</mi>
@@ -8533,7 +8519,7 @@
   </mstyle>
   <mi mathvariant="normal">Δ</mi>
   <mi>k</mi>
-</math></span> into the series and taking the limit <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> into the series and taking the limit <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
   <mo accent="false" stretchy="false">→</mo>
   <mi mathvariant="normal">∞</mi>
@@ -8675,7 +8661,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.85">(7.85)</span></div>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Fourier Transform (F.T.) and Inverse Transform</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Fourier Transform (F.T.) and Inverse Transform</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -8813,7 +8799,7 @@
   <mn>2</mn>
   <mi>π</mi>
 </math></span>.</p></li></ul></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Fourier Transform (F.T.) and Inverse Transform in the Time Domain</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Fourier Transform (F.T.) and Inverse Transform in the Time Domain</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -8934,7 +8920,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.87">(7.87)</span></div></section>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=lPvsPIPbMl0&amp;t=272s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 21, Part 2: The Pulse and the Sinc (4:32)</span></a></p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Rectangular pulse of width <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Rectangular pulse of width <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>a</mi>
 </math></span></span></header><p>Let</p>
@@ -9362,7 +9348,7 @@
   <mi>k</mi>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>, we take the limit <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, we take the limit <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <mi>g</mi>
     <mo stretchy="false">(</mo>
@@ -9398,7 +9384,7 @@
     </mfrac>
     <mo>.</mo>
   </mstyle>
-</math></span></p>
+</math></span></span></p>
 <p><strong>Key features.</strong></p>
 <ul><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
@@ -9442,7 +9428,7 @@
 </math></span>-space corresponds to a wide function in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span>-space and vice versa.</p></li></ul>
-<div class="centered"><figure id="chapter-07-fig-14" class="figure"><img src="assets/img/ch07_fig22_sinc.png" class="diagram" alt="The transform of the rectangular pulse, g(k)=(ak)/( k): height a/ at k=0 and zeros at k=/a,\ 2/a,\ A wider pulse (larger a) gives a narrower main peak." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.14. The transform of the rectangular pulse, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-07-fig-14" class="figure"><img src="assets/img/ch07_fig22_sinc.png" class="diagram" alt="The transform of the rectangular pulse, g(k)= sin (ak)/(π k): height a/π at k=0 and zeros at k=±π/a, ± 2π/a, … A wider pulse (larger a) gives a narrower main peak." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.14. The transform of the rectangular pulse, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
   <mo stretchy="false">(</mo>
   <mi>k</mi>
@@ -9498,7 +9484,7 @@
   <mi>a</mi>
 </math></span>) gives a narrower main peak.</figcaption></figure></div></section>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=lPvsPIPbMl0&amp;t=517s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 21, Part 3: The Fading Note (8:37)</span></a></p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Fourier Transform of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Fourier Transform of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>t</mi>
@@ -9989,7 +9975,7 @@
   <mi>ω</mi>
   <mo stretchy="false">)</mo>
 </math></span>:</strong></p>
-<div class="centered"><figure id="chapter-07-fig-16" class="figure"><img src="assets/img/ch07_fig24_lorentzian.png" class="diagram" alt="The Lorentzian g()=1\,aa^2+^2, the Fourier transform of the two-sided exponential: height 1/( a) at =0, half that height at = a." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.16. The Lorentzian <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-07-fig-16" class="figure"><img src="assets/img/ch07_fig24_lorentzian.png" class="diagram" alt="The Lorentzian g(ω)=1/π a/(a^2+ω^2), the Fourier transform of the two-sided exponential: height 1/(π a) at ω=0, half that height at ω=± a." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.16. The Lorentzian <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
   <mo stretchy="false">(</mo>
   <mi>ω</mi>
@@ -10020,7 +10006,7 @@
       </msup>
     </mrow>
   </mfrac>
-</math></span>, the Fourier transform of the two-sided exponential: height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the Fourier transform of the two-sided exponential: height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mrow data-mjx-texclass="ORD">
     <mo>/</mo>
@@ -10093,7 +10079,7 @@
   <mo>=</mo>
   <mi data-mjx-alternate="1">ℏ</mi>
   <mi>k</mi>
-</math></span>, where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, where <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi data-mjx-alternate="1">ℏ</mi>
   <mo>=</mo>
   <mi>h</mi>
@@ -10112,7 +10098,7 @@
       <mn>34</mn>
     </mrow>
   </msup>
-</math></span> J s. Expanding <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> J s. Expanding <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
 </math></span> in plane waves,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -10239,7 +10225,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.100">(7.100)</span></div>
-<p>Its position probability density, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Its position probability density, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
@@ -10275,12 +10261,12 @@
       </msup>
     </mrow>
   </msup>
-</math></span>, is a normal distribution centred at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, is a normal distribution centred at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mo>=</mo>
   <mn>0</mn>
 </math></span>.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Momentum-space wave function of a Gaussian wave packet</span></header><p>Find the momentum-space wave function of the Gaussian wave packet</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Momentum-space wave function of a Gaussian wave packet</span></header><p>Find the momentum-space wave function of the Gaussian wave packet</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -10645,7 +10631,7 @@
       <mtd>
         <msup>
           <mi>G</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>k</mi>
@@ -10702,7 +10688,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.105">(7.105)</span></div>
-<p>Since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Since <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mi>d</mi>
     <mrow>
@@ -10761,7 +10747,7 @@
       </msup>
     </mrow>
   </msup>
-</math></span>, we may write <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, we may write <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mstyle scriptlevel="0">
     <mspace width="0.167em" />
@@ -10819,7 +10805,7 @@
       </msup>
     </mrow>
   </msup>
-</math></span> and integrate by parts:</p>
+</math></span></span> and integrate by parts:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -10829,7 +10815,7 @@
             <mtd>
               <msup>
                 <mi>G</mi>
-                <mo data-mjx-alternate="1">′</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
               </msup>
               <mo stretchy="false">(</mo>
               <mi>k</mi>
@@ -11021,7 +11007,7 @@
       <mtd>
         <msup>
           <mi>G</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>k</mi>
@@ -11168,7 +11154,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>u</mi>
-</math></span>, and use the Gaussian integral <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, and use the Gaussian integral <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mrow data-mjx-texclass="ORD">
@@ -11198,7 +11184,7 @@
   <msqrt>
     <mi>π</mi>
   </msqrt>
-</math></span>:</p>
+</math></span></span>:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -11388,7 +11374,7 @@
 </math></span>: a packet that is narrower in position (smaller <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>σ</mi>
 </math></span>) has a broader distribution of momenta (Figure <a class="xref" href="../chapter-07/index.html#chapter-07-fig-17">7.17</a>).</p></li></ul>
-<div class="centered"><figure id="chapter-07-fig-17" class="figure"><img src="assets/img/ch07_fig09_gaussian_pair.png" class="diagram" alt="The Gaussian wave function (left) and its Fourier transform (right) for two values of : a packet that is narrow in x is broad in k." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 7.17. The Gaussian wave function (left) and its Fourier transform (right) for two values of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-07-fig-17" class="figure"><img src="assets/img/ch07_fig09_gaussian_pair.png" class="diagram" alt="The Gaussian wave function (left) and its Fourier transform (right) for two values of σ: a packet that is narrow in x is broad in k." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 7.17. The Gaussian wave function (left) and its Fourier transform (right) for two values of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>σ</mi>
 </math></span>: a packet that is
 		narrow in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -11469,7 +11455,7 @@
           <mn>2</mn>
         </msup>
         <mo fence="false" stretchy="false">⟩</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo fence="false" stretchy="false">⟨</mo>
         <mi>x</mi>
         <msup>
@@ -11511,7 +11497,7 @@
   <mo fence="false" stretchy="false">⟩</mo>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> by symmetry, and integration by parts gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> by symmetry, and integration by parts gives <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo data-mjx-texclass="OP">∫</mo>
   <msup>
     <mi>x</mi>
@@ -11569,7 +11555,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">⟨</mo>
   <msup>
     <mi>x</mi>
@@ -11672,7 +11658,7 @@
     <mo data-mjx-texclass="NONE" lspace="0em" rspace="0.167em">⁡</mo>
     <mn>2</mn>
   </msqrt>
-</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mtext>FWHM</mtext>
   <mo>=</mo>
   <mn>2</mn>
@@ -11692,7 +11678,7 @@
     <mspace width="0.167em" />
   </mstyle>
   <mi>s</mi>
-</math></span>.</p>
+</math></span></span>.</p>
 <p>In quantum mechanics, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>x</mi>
@@ -11744,7 +11730,7 @@
   </mrow>
   <mn>2</mn>
 </math></span> for every wave function.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Uncertainty relation for the Gaussian wave packet</span></header><p>Find <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Uncertainty relation for the Gaussian wave packet</span></header><p>Find <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>x</mi>
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -11831,7 +11817,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.113">(7.113)</span></div>
-<p>We use <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>We use <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>P</mi>
   <mo>∝</mo>
   <msup>
@@ -11857,7 +11843,7 @@
   <mi>x</mi>
   <mo>=</mo>
   <mi>s</mi>
-</math></span>. The unknowns are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The unknowns are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>x</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -12045,7 +12031,7 @@
   </mrow>
   <mn>2</mn>
   <mi>σ</mi>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>p</mi>
   <mo>=</mo>
@@ -12062,7 +12048,7 @@
   </mrow>
   <mn>2</mn>
   <mi>σ</mi>
-</math></span>.</p>
+</math></span></span>.</p>
 <p><strong>Step 3. Product.</strong></p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -12219,9 +12205,9 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.118">(7.118)</span></div>
 <p>The equation is linear, so any superposition of solutions is again a solution.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Spreading of a free wave packet</span></header><p>A free particle of mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Spreading of a free wave packet</span></header><p>A free particle of mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>m</mi>
-</math></span> is the Gaussian wave packet <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is the Gaussian wave packet <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -12251,7 +12237,7 @@
       </msup>
     </mrow>
   </msup>
-</math></span> at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>t</mi>
   <mo>=</mo>
   <mn>0</mn>
@@ -12324,7 +12310,7 @@
   <mo>=</mo>
   <mn>1</mn>
 </math></span> Å. When has its width doubled?</p></li></ol>
-<p>We use the momentum-space wave function of the packet, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>We use the momentum-space wave function of the packet, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
   <mo stretchy="false">(</mo>
   <mi>k</mi>
@@ -12357,7 +12343,7 @@
       </msup>
     </mrow>
   </msup>
-</math></span>. The unknowns are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The unknowns are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -12451,7 +12437,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.119">(7.119)</span></div>
-<p><strong>(a) Step 2. Substitute.</strong> The left side is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><strong>(a) Step 2. Substitute.</strong> The left side is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>i</mi>
   <mi data-mjx-alternate="1">ℏ</mi>
   <mo stretchy="false">(</mo>
@@ -12467,7 +12453,7 @@
     <mspace width="0.167em" />
   </mstyle>
   <mi>ψ</mi>
-</math></span>, and the right side is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, and the right side is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <msup>
@@ -12542,7 +12528,7 @@
   <mi>t</mi>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -12571,7 +12557,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>k</mi>
-</math></span>. By (a), each plane wave evolves by acquiring the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. By (a), each plane wave evolves by acquiring the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -12779,7 +12765,7 @@
   <mi>s</mi>
   <mo>&gt;</mo>
   <mn>0</mn>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo data-mjx-texclass="OP">∫</mo>
   <msup>
     <mi>e</mi>
@@ -12836,7 +12822,7 @@
       </msup>
     </mrow>
   </msup>
-</math></span>. Rename <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Rename <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mo stretchy="false">↔</mo>
   <mi>k</mi>
@@ -13013,7 +12999,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.124">(7.124)</span></div>
-<p><strong>(b) Step 4. Square the magnitude.</strong> With <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><strong>(b) Step 4. Square the magnitude.</strong> With <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
   <msup>
     <mi>e</mi>
@@ -13046,7 +13032,7 @@
       <mi>z</mi>
     </mrow>
   </msup>
-</math></span>,</p>
+</math></span></span>,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -13546,7 +13532,7 @@
     </mrow>
   </msup>
 </math></span> s.</p></li></ul>
-<div class="centered"><figure id="chapter-07-fig-18" class="figure"><img src="assets/img/ch07_fig10_packet_spreads.png" class="diagram" alt="A free Gaussian wave packet at t=0, and 3. The packet spreads, while its momentum distribution stays the same." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.18. A free Gaussian wave packet at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-07-fig-18" class="figure"><img src="assets/img/ch07_fig10_packet_spreads.png" class="diagram" alt="A free Gaussian wave packet at t=0, τ and 3τ. The packet spreads, while its momentum distribution stays the same." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.18. A free Gaussian wave packet at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>t</mi>
   <mo>=</mo>
   <mn>0</mn>
@@ -13746,7 +13732,7 @@
     <mi>z</mi>
   </msub>
   <mo stretchy="false">)</mo>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>k</mi>
@@ -13778,7 +13764,7 @@
     <mi>z</mi>
   </msub>
   <mi>z</mi>
-</math></span>. The wavefronts are planes perpendicular to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The wavefronts are planes perpendicular to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>k</mi>
@@ -13786,7 +13772,7 @@
     </mover>
   </mrow>
 </math></span>, hence the name <strong>plane wave</strong>.</p></li></ul>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Fourier Transform in Two and Three Dimensions</span></header><p>The one-dimensional transform is applied along each axis, with a factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Fourier Transform in Two and Three Dimensions</span></header><p>The one-dimensional transform is applied along each axis, with a factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <mn>1</mn>
@@ -14319,7 +14305,7 @@
     <mn>0</mn>
   </msub>
   <mo stretchy="false">)</mo>
-</math></span> is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo data-mjx-texclass="OP">∫</mo>
   <mi>δ</mi>
   <mo stretchy="false">(</mo>
@@ -14358,7 +14344,7 @@
       <mi>x</mi>
     </mrow>
   </msup>
-</math></span>, so the transform of a single plane wave is a delta function:</p>
+</math></span></span>, so the transform of a single plane wave is a delta function:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -14431,7 +14417,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.133">(7.133)</span></div>
-<p>An image of parallel stripes has brightness <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>An image of parallel stripes has brightness <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -14461,7 +14447,7 @@
     </mrow>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span>, where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -14520,7 +14506,7 @@
     <mn>0</mn>
   </msub>
 </math></span>.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Transform of a stripe pattern</span></header><p>Find the two-dimensional Fourier transform of the stripe pattern</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Transform of a stripe pattern</span></header><p>Find the two-dimensional Fourier transform of the stripe pattern</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -14817,7 +14803,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.136">(7.136)</span></div>
-<p><strong>Step 2. Write the cosine in exponential form.</strong> With <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><strong>Step 2. Write the cosine in exponential form.</strong> With <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>cos</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0.167em">⁡</mo>
   <mi>θ</mi>
@@ -14846,7 +14832,7 @@
     </mrow>
   </msup>
   <mo stretchy="false">)</mo>
-</math></span>,</p>
+</math></span></span>,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -15309,7 +15295,7 @@
                   </mrow>
                 </msub>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mstyle displaystyle="false" scriptlevel="0">
                   <mfrac>
                     <mn>1</mn>
@@ -15418,7 +15404,7 @@
   </msub>
   <mo stretchy="false">|</mo>
 </math></span>) move the two points farther from the origin.</p></li></ul>
-<div class="centered"><figure id="chapter-07-fig-19" class="figure"><img src="assets/img/ch07_fig07_stripes_two_dots.png" class="diagram" alt="A stripe pattern (k0r) with its wave vector k0 (left), and its two-dimensional transform: two points, at k0 (right)." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 7.19. A stripe pattern <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-07-fig-19" class="figure"><img src="assets/img/ch07_fig07_stripes_two_dots.png" class="diagram" alt="A stripe pattern cos (k0·r) with its wave vector k0 (left), and its two-dimensional transform: two points, at ±k0 (right)." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 7.19. A stripe pattern <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>cos</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -15465,7 +15451,7 @@
   </msub>
 </math></span> (right).</figcaption></figure></div></section>
 <p>Scanners and electrical interference can superimpose a periodic stripe pattern on an image. Figure <a class="xref" href="../chapter-07/index.html#chapter-07-fig-20">7.20</a> (left) shows a portrait of Fourier corrupted in this way. Its brightness is the face plus one stripe pattern; the face varies slowly across the image.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Removing periodic noise from an image</span></header><p>The brightness of a corrupted portrait is</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Removing periodic noise from an image</span></header><p>The brightness of a corrupted portrait is</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -15488,7 +15474,7 @@
         <mo>,</mo>
         <mi>y</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>c</mi>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -15560,7 +15546,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mfrac>
           <mi>c</mi>
           <mn>2</mn>
@@ -15587,7 +15573,7 @@
           <mn>0</mn>
         </msub>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mfrac>
           <mi>c</mi>
           <mn>2</mn>
@@ -15619,7 +15605,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.141">(7.141)</span></div>
-<p>where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>where <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>δ</mi>
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
@@ -15673,7 +15659,7 @@
     </mrow>
   </msub>
   <mo stretchy="false">)</mo>
-</math></span>.</p>
+</math></span></span>.</p>
 <p><strong>Step 2. Locate the two contributions.</strong> The face varies slowly, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>g</mi>
@@ -16013,7 +15999,7 @@
     <mi>y</mi>
   </msub>
 </math></span> are the horizontal and vertical angles. The amplitude is therefore the two-dimensional Fourier transform of the aperture; the observed intensity is its squared magnitude.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Diffraction by a square aperture</span></header><p>Find the diffraction pattern of a square aperture of side <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Diffraction by a square aperture</span></header><p>Find the diffraction pattern of a square aperture of side <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>w</mi>
 </math></span> centred at the origin,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -16543,7 +16529,7 @@
   <mn>2</mn>
   <mo>,</mo>
   <mo>…</mo>
-</math></span> With <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> With <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>k</mi>
     <mi>x</mi>
@@ -16567,7 +16553,7 @@
     </msub>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span>, this gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, this gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sin</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -16763,7 +16749,7 @@
 </math></span>.</p>
 <h3 id="sec-7-three-dimensions">Three dimensions</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=lPvsPIPbMl0&amp;t=2193s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 21, Part 8: The Fourier Transform in 3D (36:33)</span></a></p>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Separable functions</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Separable functions</span></header><p>If <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
@@ -16801,7 +16787,7 @@
   <mo stretchy="false">(</mo>
   <mi>z</mi>
   <mo stretchy="false">)</mo>
-</math></span>, the exponential factors in the same way, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the exponential factors in the same way, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -16865,7 +16851,7 @@
       <mi>z</mi>
     </mrow>
   </msup>
-</math></span>, and the triple integral reduces to a product of three one-dimensional transforms:</p>
+</math></span></span>, and the triple integral reduces to a product of three one-dimensional transforms:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -16921,7 +16907,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.151">(7.151)</span></div>
-<p>For example, the three-dimensional Gaussian <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>For example, the three-dimensional Gaussian <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
@@ -16987,7 +16973,7 @@
       </msup>
     </mrow>
   </msup>
-</math></span> (Section <a class="xref" href="../chapter-07/index.html#sec-7-a-quantum-particle-in-fourier-space">7.4</a>) has the transform <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> (Section <a class="xref" href="../chapter-07/index.html#sec-7-a-quantum-particle-in-fourier-space">7.4</a>) has the transform <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
@@ -17019,9 +17005,9 @@
       </msup>
     </mrow>
   </msup>
-</math></span>, which is again spherically symmetric.</p></section>
+</math></span></span>, which is again spherically symmetric.</p></section>
 <p>The wave function of an atom is spherically symmetric but not separable in Cartesian coordinates. For a spherically symmetric function, the transform reduces to a single radial integral.</p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Transform of a spherically symmetric function</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Transform of a spherically symmetric function</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
@@ -17139,7 +17125,7 @@
   </mrow>
 </math></span> along the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
-</math></span> axis, so that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> axis, so that <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>k</mi>
@@ -17163,7 +17149,7 @@
     <mi>θ</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span>. In spherical coordinates (Chapter 5), <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. In spherical coordinates (Chapter 5), <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>d</mi>
     <mn>3</mn>
@@ -17196,7 +17182,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>ϕ</mi>
-</math></span>, and</p>
+</math></span></span>, and</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -17301,7 +17287,7 @@
   </mrow>
 </math></span>, the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>θ</mi>
-</math></span> integral is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> integral is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mrow data-mjx-texclass="ORD">
@@ -17345,7 +17331,7 @@
       <mi>r</mi>
     </mrow>
   </mfrac>
-</math></span>. Combining these factors gives the result.</p></div>
+</math></span></span>. Combining these factors gives the result.</p></div>
 <p>In the ground state of the hydrogen atom, the electron's wave function is</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -17417,12 +17403,12 @@
 </math></span> at which <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
 </math></span> falls to half its peak value, that is, half the FWHM.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">The hydrogen atom in momentum space</span></header><p>Find the momentum-space wave function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">The hydrogen atom in momentum space</span></header><p>Find the momentum-space wave function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
   <mo stretchy="false">(</mo>
   <mi>k</mi>
   <mo stretchy="false">)</mo>
-</math></span> of the hydrogen ground state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> of the hydrogen ground state <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
   <mi>r</mi>
@@ -17449,7 +17435,7 @@
       <mn>3</mn>
     </msup>
   </msqrt>
-</math></span> and its half width at half maximum <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and its half width at half maximum <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>k</mi>
 </math></span>. Estimate the speed of the electron from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -17622,7 +17608,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.156">(7.156)</span></div>
-<p><strong>Step 2. Use a complex exponential.</strong> Write <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><strong>Step 2. Use a complex exponential.</strong> Write <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sin</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -17641,7 +17627,7 @@
       <mi>r</mi>
     </mrow>
   </msup>
-</math></span>. Then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -18485,7 +18471,7 @@
   </mrow>
   <mi>a</mi>
 </math></span> in momentum space.</p></li></ul>
-<div class="centered"><figure id="chapter-07-fig-22" class="figure"><img src="assets/img/ch07_fig14_hydrogen_clouds.png" class="diagram" alt="The hydrogen ground state in position space (left, axes x, y, z) and in momentum space (right, axes kx, ky, kz). The points are sampled from the probability densities ||^2 e^-2r/a (left) and |g|^2 (1 + a^2k^2)^-4 (right), so their density shows where the electron is likely to be found and which momenta are likely." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 7.22. The hydrogen ground state in position space (left, axes <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-07-fig-22" class="figure"><img src="assets/img/ch07_fig14_hydrogen_clouds.png" class="diagram" alt="The hydrogen ground state in position space (left, axes x, y, z) and in momentum space (right, axes kx, ky, kz). The points are sampled from the probability densities |ψ|^2 ∝ e^-2r/a (left) and |g|^2 ∝ (1 + a^2k^2)^-4 (right), so their density shows where the electron is likely to be found and which momenta are likely." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 7.22. The hydrogen ground state in position space (left, axes <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
@@ -18612,7 +18598,7 @@
     </mrow>
     <mi>n</mi>
   </msub>
-</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> with <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mi>n</mi>
@@ -18658,7 +18644,7 @@
     <mi>n</mi>
   </msub>
   <mo stretchy="false">)</mo>
-</math></span>.</p>
+</math></span></span>.</p>
 <p>Now consider a string of length <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
 </math></span> fixed at both ends and the operator <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -18891,7 +18877,7 @@
   <mo stretchy="false">)</mo>
 </math></span>, with a value at each <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
-</math></span></td></tr><tr><td>dot product <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td></tr><tr><td>dot product <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>u</mi>
@@ -18918,7 +18904,7 @@
     <mi>v</mi>
     <mi>j</mi>
   </msub>
-</math></span></td><td>inner product <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>inner product <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mi>a</mi>
@@ -19003,7 +18989,7 @@
     <mi>u</mi>
     <mi>n</mi>
   </msub>
-</math></span></td></tr><tr><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td></tr><tr><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mi>n</mi>
@@ -19049,7 +19035,7 @@
     <mi>n</mi>
   </msub>
   <mo stretchy="false">)</mo>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mi>n</mi>
@@ -19086,12 +19072,12 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span></td></tr></table></div></div>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Orthogonality of the eigenfunctions</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td></tr></table></div></div>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Orthogonality of the eigenfunctions</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>u</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>v</mi>
-</math></span> vanish at both ends, two integrations by parts give <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> vanish at both ends, two integrations by parts give <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mn>0</mn>
@@ -19133,7 +19119,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span>: the operator is symmetric, like the matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: the operator is symmetric, like the matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span>. Applied to two eigenfunctions, this gives</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -19244,7 +19230,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.166">(7.166)</span></div>
-<p>so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <msub>
     <mi>λ</mi>
@@ -19276,7 +19262,7 @@
   <mi>x</mi>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>: eigenfunctions with different eigenvalues are orthogonal.</p></section>
+</math></span></span>: eigenfunctions with different eigenvalues are orthogonal.</p></section>
 <p>There is one eigenfunction for each <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span>, and together they form a complete set: any reasonable function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -19302,7 +19288,7 @@
     <mi>u</mi>
     <mi>n</mi>
   </msub>
-</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> with <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mi>n</mi>
@@ -19336,7 +19322,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span>, which is the Fourier sine series. With the periodic condition <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, which is the Fourier sine series. With the periodic condition <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>u</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -19390,7 +19376,7 @@
   <mi>T</mi>
   <msup>
     <mi>u</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -19407,7 +19393,7 @@
   </mstyle>
   <mi>u</mi>
 </math></span>; heat conduction in a nonuniform bar, the problem studied by Sturm and Liouville in the 1830s, leads to an equation of the same type.</p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Sturm–Liouville</span></header><p>Consider the operator</p>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Sturm–Liouville</span></header><p>Consider the operator</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -19543,7 +19529,7 @@
   </msub>
 </math></span> are real;</p></li><li><p>eigenfunctions with different eigenvalues are orthogonal with respect to the <strong>weight function</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>w</mi>
-</math></span>: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <msubsup>
       <mo data-mjx-texclass="OP">∫</mo>
@@ -19573,7 +19559,7 @@
     <mo>=</mo>
     <mn>0</mn>
   </mstyle>
-</math></span> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mo>≠</mo>
   <mi>m</mi>
@@ -19759,7 +19745,7 @@
   </mstyle>
   <msup>
     <mi>u</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -19798,7 +19784,7 @@
   <mo>=</mo>
   <mn>1</mn>
 </math></span>.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">A string of nonuniform density</span></header><p>The modes of the string satisfy</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">A string of nonuniform density</span></header><p>The modes of the string satisfy</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -19818,7 +19804,7 @@
         </mstyle>
         <msup>
           <mi>u</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mi>λ</mi>
@@ -19940,7 +19926,7 @@
   <mi>x</mi>
   <mo stretchy="false">)</mo>
 </math></span> of an initial shape.</p></li></ol>
-<p>We use the Sturm–Liouville form <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>We use the Sturm–Liouville form <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℒ</mi>
   </mrow>
@@ -19961,11 +19947,11 @@
   </mstyle>
   <msup>
     <mi>u</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <msup>
     <mo stretchy="false">)</mo>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>q</mi>
@@ -19976,7 +19962,7 @@
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span>. The unknowns are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The unknowns are <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>q</mi>
@@ -19989,7 +19975,7 @@
   </msub>
 </math></span>.</p>
 <p class="solution-head">Solution.</p>
-<p><strong>(a) Compare with the Sturm–Liouville form.</strong> The equation is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><strong>(a) Compare with the Sturm–Liouville form.</strong> The equation is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mn>1</mn>
     <mi>w</mi>
@@ -20000,7 +19986,7 @@
   <mo>−</mo>
   <msup>
     <mi>u</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">]</mo>
@@ -20008,7 +19994,7 @@
   <mo>=</mo>
   <mi>λ</mi>
   <mi>u</mi>
-</math></span>, so</p>
+</math></span></span>, so</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -20053,7 +20039,7 @@
         <msubsup>
           <mi>u</mi>
           <mn>1</mn>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msubsup>
         <mo>=</mo>
         <msub>
@@ -20079,7 +20065,7 @@
         <msubsup>
           <mi>u</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msubsup>
         <mo>=</mo>
         <msub>
@@ -20137,7 +20123,7 @@
         <msubsup>
           <mi>u</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msubsup>
         <mo stretchy="false">)</mo>
         <mstyle scriptlevel="0">
@@ -20190,7 +20176,7 @@
         <msubsup>
           <mi>u</mi>
           <mn>1</mn>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msubsup>
         <mo stretchy="false">)</mo>
         <mstyle scriptlevel="0">
@@ -20259,7 +20245,7 @@
         <msubsup>
           <mi>u</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msubsup>
         <mo stretchy="false">)</mo>
         <mstyle scriptlevel="0">
@@ -20279,7 +20265,7 @@
         <msubsup>
           <mi>u</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <msubsup>
           <mrow data-mjx-texclass="ORD">
@@ -20297,12 +20283,12 @@
         <msubsup>
           <mi>u</mi>
           <mn>1</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <msubsup>
           <mi>u</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -20318,12 +20304,12 @@
         <msubsup>
           <mi>u</mi>
           <mn>1</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <msubsup>
           <mi>u</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -20335,7 +20321,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:7.173">(7.173)</span></div>
-<p>and in the same way <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>and in the same way <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mn>0</mn>
@@ -20350,7 +20336,7 @@
   <msubsup>
     <mi>u</mi>
     <mn>1</mn>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msubsup>
   <mo stretchy="false">)</mo>
   <mstyle scriptlevel="0">
@@ -20367,19 +20353,19 @@
   <msubsup>
     <mi>u</mi>
     <mn>1</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <msubsup>
     <mi>u</mi>
     <mn>2</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mstyle scriptlevel="0">
     <mspace width="0.167em" />
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span>. The two left sides of Step 2 are equal.</p>
+</math></span></span>. The two left sides of Step 2 are equal.</p>
 <p><strong>(b) Step 4. Subtract.</strong></p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -20646,7 +20632,7 @@
   </mrow>
   <mo>=</mo>
   <mn>2.5</mn>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>λ</mi>
     <mi>n</mi>
@@ -20672,12 +20658,12 @@
   <mo>,</mo>
   <mtext> </mtext>
   <mn>35.5</mn>
-</math></span>.</p></li></ul>
+</math></span></span>.</p></li></ul>
 <div class="centered"><figure id="chapter-07-fig-23" class="figure"><img src="assets/img/ch07_fig12_heavy_string.png" class="diagram" alt="The first three modes of a string whose mass per unit length increases to the right. They are orthogonal with weight w and form a complete set." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 7.23. The first three modes of a string whose mass per unit length increases to the right. They are orthogonal with
 		weight <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>w</mi>
 </math></span> and form a complete set.</figcaption></figure></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Other special functions</span></header><p>The same theorem applies to the special functions of later chapters: Legendre polynomials (Chapter 9), which arise in problems with spherical symmetry (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Other special functions</span></header><p>The same theorem applies to the special functions of later chapters: Legendre polynomials (Chapter 9), which arise in problems with spherical symmetry (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>w</mi>
   <mo>=</mo>
   <mn>1</mn>
@@ -20692,7 +20678,7 @@
   <mi>w</mi>
   <mo>=</mo>
   <mi>x</mi>
-</math></span>); and Hermite functions, the eigenfunctions of the quantum harmonic oscillator. Each arises from its own operator, and each forms a complete set with the same coefficient formula; for example, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>); and Hermite functions, the eigenfunctions of the quantum harmonic oscillator. Each arises from its own operator, and each forms a complete set with the same coefficient formula; for example, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
   <mi>x</mi>
   <mo stretchy="false">|</mo>
@@ -20710,7 +20696,7 @@
   <mo stretchy="false">(</mo>
   <mi>x</mi>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <mn>5</mn>
@@ -20724,7 +20710,7 @@
   <mo stretchy="false">(</mo>
   <mi>x</mi>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <mn>3</mn>
@@ -20738,9 +20724,9 @@
   <mo stretchy="false">(</mo>
   <mi>x</mi>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mo>⋯</mo>
-</math></span> on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">[</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
@@ -20814,7 +20800,7 @@
   <mi data-mjx-alternate="1">ℏ</mi>
 </math></span>. They are all one statement about Fourier pairs: you cannot make a function narrow in both domains at once.</p></section>
 <h2 id="sec-7-summary-table">Summary Table</h2>
-<div class="table-wrap"><table><tr><td><strong>Object</strong></td><td><strong>Formula</strong></td><td><strong>Notes</strong></td></tr><tr><td>Complex series</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="table-wrap"><table><tr><td><strong>Object</strong></td><td><strong>Formula</strong></td><td><strong>Notes</strong></td></tr><tr><td>Complex series</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -20847,7 +20833,7 @@
       <mi>x</mi>
     </mrow>
   </msup>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>k</mi>
     <mi>n</mi>
@@ -20860,7 +20846,7 @@
     <mo>/</mo>
   </mrow>
   <mi>L</mi>
-</math></span>; the compact form.</td></tr><tr><td>Complex coefficient</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>; the compact form.</td></tr><tr><td>Complex coefficient</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mi>n</mi>
@@ -20909,7 +20895,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span></td><td>For real <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>For real <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -20925,7 +20911,7 @@
     <mi>n</mi>
     <mo>∗</mo>
   </msubsup>
-</math></span>.</td></tr><tr><td>Real series</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td>Real series</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -20976,7 +20962,7 @@
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <msub>
@@ -20988,7 +20974,7 @@
   </mstyle>
 </math></span> is the average of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
-</math></span>.</td></tr><tr><td>Real coefficients</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td>Real coefficients</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>a</mi>
     <mi>n</mi>
@@ -21042,7 +21028,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span></td><td>The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <mn>2</mn>
@@ -21092,7 +21078,7 @@
     <mo>+</mo>
   </msup>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <msup>
@@ -21101,7 +21087,7 @@
   </msup>
   <mo stretchy="false">)</mo>
   <mo stretchy="false">]</mo>
-</math></span></td><td>Converges to the midpoint at a jump.</td></tr><tr><td>Fourier transform</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td>Converges to the midpoint at a jump.</td></tr><tr><td>Fourier transform</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
   <mo stretchy="false">(</mo>
   <mi>k</mi>
@@ -21142,11 +21128,11 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span></td><td>The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
   <mo accent="false" stretchy="false">→</mo>
   <mi mathvariant="normal">∞</mi>
-</math></span> limit of the series.</td></tr><tr><td>Inverse transform</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> limit of the series.</td></tr><tr><td>Inverse transform</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -21182,7 +21168,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>k</mi>
-</math></span></td><td>Rebuilds <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Rebuilds <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
 </math></span> from its spectrum.</td></tr><tr><td>Width–bandwidth</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
@@ -21200,7 +21186,7 @@
   <mo stretchy="false">⇔</mo>
 </math></span> wide in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>k</mi>
-</math></span>.</td></tr><tr><td>Transform in 3D</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td>Transform in 3D</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
@@ -21256,7 +21242,7 @@
     <mn>3</mn>
   </msup>
   <mi>r</mi>
-</math></span></td><td>One transform per axis; a product splits.</td></tr><tr><td>Gaussian pair</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>One transform per axis; a product splits.</td></tr><tr><td>Gaussian pair</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -21299,7 +21285,7 @@
       </msup>
     </mrow>
   </msup>
-</math></span></td><td>A bell becomes a bell; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>A bell becomes a bell; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>x</mi>
   <mstyle scriptlevel="0">
@@ -21313,7 +21299,7 @@
     <mo>/</mo>
   </mrow>
   <mn>2</mn>
-</math></span>.</td></tr><tr><td>Eigenfunction expansion</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td>Eigenfunction expansion</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mi>n</mi>
@@ -21358,12 +21344,12 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span></td><td>Sturm–Liouville; Fourier is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Sturm–Liouville; Fourier is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>w</mi>
   <mo>=</mo>
   <mn>1</mn>
 </math></span>.</td></tr></table></div>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">A caution on conventions</span></header><p>Fourier transforms are defined with several different placements of the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">A caution on conventions</span></header><p>Fourier transforms are defined with several different placements of the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>π</mi>
 </math></span>: all on the forward transform (as here), all on the inverse transform, split symmetrically as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -21410,15 +21396,29 @@
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=lPvsPIPbMl0&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 21: The Fourier Transform (full lecture)</span></a></p>
     <nav class="chapter-nav" aria-label="Chapter navigation">
       <a href="../chapter-06/index.html">Previous: Vector Analysis</a>
-      <a href="../../toc.html">Contents</a>
+      <a href="../../../../../courses/math-methods/index.html#course-contents">All chapters</a>
       <a href="../chapter-08/index.html">Next: Ordinary Differential Equations</a>
     </nav>
   </article>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

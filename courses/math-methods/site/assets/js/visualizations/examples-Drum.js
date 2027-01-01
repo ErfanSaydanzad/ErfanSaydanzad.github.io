@@ -80,7 +80,7 @@
     {
       key: "drum",
       name: "Circular rim",
-      sub: "the drumhead of this project",
+      sub: "a drumhead, clamped all round",
       ladder: "1 · 1.59 · 2.14 · 2.30 · 2.65 · 2.92 …",
       verdict: "three thuds, and no tune in them",
       /* A real drumhead dumps its energy into the air quickly, and the tune
@@ -185,7 +185,7 @@
     if (!AudioCtx) {
       mount.appendChild(element("p", "listen-status",
         "This browser has no Web Audio support, so the two sounds cannot be " +
-        "played here. Figure 4 shows the same comparison as a spectrum."));
+        "played here. The spectrum figure on the drum's full page shows the same comparison."));
       return;
     }
 

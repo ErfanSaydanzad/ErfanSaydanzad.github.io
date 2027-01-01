@@ -11,9 +11,9 @@
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://saydanzad.com/research.html">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=b449cbba">
-  <script defer src="assets/js/main.js?v=b449cbba"></script>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css?v=d17513d3">
+  <script defer src="assets/js/main.js?v=d17513d3"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -33,54 +33,39 @@
 </header>
 <main id="main">
 <header class="page-head">
-  <h1 class="kicker-title">Research</h1>
-  <p class="lede">My research centers on ultrafast and strong-field physics in molecules and nanoparticles, with theoretical and computational models designed for direct comparison with experiment.</p>
+  <h1>Research</h1>
+  <p class="lede">An intense laser pulse can pull an electron out of matter in less than a femtosecond. My group develops the theory and the simulations that follow such electrons in molecules and nanoparticles, and compares them directly with experiments.</p>
 </header>
-<div class="prose research-context"><p>The work falls into two themes, and every project below belongs to one of them.</p>
-<p><strong>Strong-field physics of nanoparticles</strong> asks what survives when the driving
-field is strong enough that the atomic three-step picture stops predicting the
-energies that are actually measured.</p>
-<p><strong>Ultrafast physics in molecules and nanoparticles</strong> resolves the coupled
-electronic and nuclear motion that follows excitation, across attosecond to
-picosecond timescales. Attosecond imaging of plasmonic near fields and the
-dynamics of molecular Rydberg states both sit here.</p>
-<p>Quantum light and light–matter coupling is an emerging fourth direction,
-reached from the ultrafast work through confined and plasmon-enhanced fields.</p>
+<section class="tiles projects" aria-label="Research projects">
+<a class="tile tile-cover" href="research/strong-field-nanoparticles/index.html" style="--glow:#ff4b3a"><span class="tile-picture"><span class="tile-frame"><img src="figures/research/strong-field-nanoparticles/vmi-setup-gold-white-card.webp" alt="The experiment in 3D on white: a red laser pulse meets a beam of gold nanoparticles, and green electron paths run through ring electrodes to a round screen with an oval image in rainbow colours." width="1600" height="1000" decoding="async"></span></span><span class="tile-text"><h3 class="tile-title">Strong-field physics of nanoparticles</h3> <span class="tile-line">What intense laser light does to the electrons of a nanoparticle.</span></span></a>
+<a class="tile tile-cover tile-night" href="research/attosecond-plasmonic-imaging/index.html" style="--glow:#b63fd0"><span class="tile-picture"><span class="tile-frame"><img src="figures/research/attosecond-plasmonic-imaging/near-field.jpg" alt="Calculated field around a gold nanosphere: brightest at the two poles along the light&#x27;s polarization, dark at the equator." width="1600" height="1000" decoding="async"></span></span><span class="tile-text"><h3 class="tile-title">Attosecond imaging of plasmonic near fields</h3> <span class="tile-line">Mapping the field around a nanoparticle in time, with streaked electrons.</span></span></a>
+<a class="tile tile-cover" href="research/molecular-rydberg-dynamics/index.html" style="--glow:#d8436f"><span class="tile-picture"><span class="tile-frame"><img src="figures/research/molecular-rydberg-dynamics/co2-pump-probe-card-latex.webp" alt="A red infrared pulse and a violet XUV pulse, separated by a delay, reach a carbon dioxide molecule, and an electron flies off." width="1600" height="1000" decoding="async"></span></span><span class="tile-text"><h3 class="tile-title">Ultrafast dynamics of molecular Rydberg states</h3> <span class="tile-line">How excited molecules lose an electron, followed in time.</span></span></a>
+<a class="tile tile-cover tile-night" href="research/quantum-light-and-polaritons/index.html" style="--glow:#35c49a"><span class="tile-picture"><span class="tile-frame"><img src="figures/research/quantum-light-and-polaritons/squeezed-light.jpg" alt="Squeezed light: the noise forms a narrow tilted ellipse, compared with the round circle of ordinary vacuum noise." width="1600" height="1000" decoding="async"></span></span><span class="tile-text"><h3 class="tile-title">Quantum light and light–matter coupling</h3> <span class="tile-line">Squeezed light on a chip, and molecules strongly coupled to light.</span></span></a>
+</section>
+<div class="prose"><p>Electrons move on the attosecond scale, a billionth of a billionth of a second.
+No detector is that fast, so the motion has to be read from what it leaves
+behind: the energy and direction of the electrons that escape. Our work is to
+calculate what those electrons should look like, and to learn from the
+comparison what happened inside.</p>
+<p><strong>Strong-field physics of nanoparticles.</strong> A metal nanoparticle gathers the
+laser field at its surface and sends out electrons at energies up to several
+hundred times the ponderomotive energy of the pulse, far beyond the limit known
+from atoms. We ask where that energy comes from, and how the size and the
+material of the particle control it.</p>
+<p><strong>Attosecond imaging of near fields.</strong> The same field can be mapped. An electron
+released next to the particle carries a record of the field it crossed, and we
+reconstruct the field from that record in space and time.</p>
+<p><strong>Ultrafast dynamics in molecules.</strong> An excited molecule can lose an electron by
+itself, and this decay interferes with direct ionization. We follow how the
+interference builds up in time, and compare with pump–probe experiments on CO₂.</p>
+<p>Quantum light and light–matter coupling is a newer direction. It goes back to
+my master's work on squeezed light, and meets the rest through the strong,
+confined fields near a nanoparticle.</p>
 <p>What connects them is the comparison with experiment: electron-energy spectra
 test the emission models, streaking spectra encode the plasmonic field, and
-pump–probe yields track the molecular dynamics. Each project has its own page
-below, with the question it asks, the approach, the results, and what is still
+pump–probe yields track the molecular dynamics. Each project has its own page,
+with the question it asks, the approach, the results, and what is still
 open.</p></div>
-<section class="cards cards-2 research-overview" aria-label="Research projects">
-<a class="card project-card" href="research/strong-field-nanoparticles/index.html">
-  <img class="card-image" src="figures/research/strong-field-nanoparticles/vmi-experiment.png" alt="Schematic of the velocity-map imaging experiment: nanoparticles delivered by an aerodynamic lens meet an infrared laser pulse between a repeller and an extractor, and the emitted photoelectrons are projected onto a microchannel-plate and phosphor detector, which records a ring-shaped momentum image." loading="lazy" decoding="async">
-  <h3>Strong-field physics of nanoparticles</h3>
-  <p class="card-meta">Active · 2016 –</p>
-  <p class="card-text">Photoelectron emission from nanoparticles in intense laser fields, where the atomic three-step picture stops predicting the measured cutoff energies.</p>
-  <div class="tags"><span>Strong-field ionization</span><span>Photoelectron spectroscopy</span><span>Nanoplasmonics</span><span>Rescattering</span></div>
-</a>
-<a class="card project-card" href="research/attosecond-plasmonic-imaging/index.html">
-  <img class="card-image" src="figures/research/attosecond-plasmonic-imaging/streaking-geometry.png" alt="Streaking geometry: an XUV pulse and a delayed infrared pulse, separated by a delay tau, arrive at a gold nanosphere; the induced near field is drawn as a colour map around the particle, and a photoelectron leaves at angle theta towards a detector." loading="lazy" decoding="async">
-  <h3>Attosecond imaging of plasmonic near fields</h3>
-  <p class="card-meta">Active · 2016 –</p>
-  <p class="card-text">Reconstructing the field around a nanoparticle from streaked photoelectron spectra, with nanometer spatial and sub-femtosecond temporal resolution.</p>
-  <div class="tags"><span>Attosecond streaking</span><span>Near-field imaging</span><span>Pump–probe spectroscopy</span><span>Plasmonics</span></div>
-</a>
-<a class="card project-card" href="research/molecular-rydberg-dynamics/index.html">
-  <img class="card-image" src="figures/research/molecular-rydberg-dynamics/co2-level-scheme.png" alt="Two panels. Left: an infrared and an XUV pulse separated by a delay t_d ionize a CO2 molecule, releasing an electron. Right: an energy level diagram running from the CO2 ground state up through the CO2+ X state at 13.78 eV to the B state at 18.08 eV and the infrared ionization threshold at 19.25 eV, showing the Henning sharp and diffuse Rydberg series, the direct-ionization and XUV-excitation pathways, and autoionization into the epsilon-p-pi-u continuum." loading="lazy" decoding="async">
-  <h3>Ultrafast dynamics of molecular Rydberg states</h3>
-  <p class="card-meta">Active · 2021 –</p>
-  <p class="card-text">A time-domain Fano model for autoionizing Rydberg states in molecules, applied to CO₂ and compared against pump–probe measurements.</p>
-  <div class="tags"><span>Molecular Rydberg states</span><span>Autoionization</span><span>Time-domain Fano theory</span><span>Nonadiabatic dynamics</span></div>
-</a>
-<a class="card project-card" href="research/quantum-light-and-polaritons/index.html">
-  <div class="card-image card-image-blank" aria-hidden="true"></div>
-  <h3>Quantum light and light–matter coupling</h3>
-  <p class="card-meta">Emerging</p>
-  <p class="card-text">Non-classical light in integrated photonic circuits, and molecules coupled strongly enough to a confined field that the light becomes part of the chemistry.</p>
-  <div class="tags"><span>Quantum optics</span><span>Squeezed light</span><span>Integrated photonics</span><span>Polariton chemistry</span></div>
-</a>
-</section>
 </main>
 <footer class="site-footer">
   <div class="footer-inner">
@@ -95,9 +80,11 @@ open.</p></div>
       <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
       <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
       <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
     </nav>
   </div>
   <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

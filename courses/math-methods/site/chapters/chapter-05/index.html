@@ -5,49 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chapter 5: Multiple Integrals; Applications of Integration | Mathematical Methods in the Physical Sciences</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=a59c8a17">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=9838cff9">
   <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../assets/js/main.js?v=a59c8a17"></script>
+  <script defer src="../../assets/js/main.js?v=9838cff9"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../index.html">
+  <a class="brand" href="../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Mathematical Methods in the Physical Sciences</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../index.html">Home</a>
-    <a href="../../toc.html">Contents</a>
-    <a href="../../projects.html">Projects</a>
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/math-methods/index.html">&larr; Mathematical Methods</a></nav>
 <main class="layout" id="main">
   <aside class="sidebar">
   <div class="sidebar-inner">
-    <p class="sidebar-kicker">Chapter 5</p>
-    <h2>Multiple Integrals; Applications of Integration</h2>
+    <h2>In this chapter</h2>
     <nav class="chapter-toc" aria-label="Chapter contents">
       <a class="toc-level-2" href="#sec-5-single-integral"><span>5.1 Single integral</span></a>
 <a class="toc-level-2" href="#sec-5-double-and-triple-integrals"><span>5.2 Double and Triple Integrals</span></a>
@@ -138,7 +124,7 @@
     <h2 id="sec-5-single-integral"><span class="sec-number">5.1</span>Single integral</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=dNWkgXNSWSw&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 15, Part 1: From Area to Volume (0:00)</span></a></p>
 <figure id="chapter-05-fig-1" class="figure"><img src="assets/img/ch05_fig10_riemann_strips.png" class="diagram" alt="Illustration of the definite integral as the signed area under a curve." loading="lazy" style="--figure-width: 50%;"><figcaption>Figure 5.1. Illustration of the definite integral as the signed area under a curve.</figcaption></figure>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Definite Integral as Signed Area</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Definite Integral as Signed Area</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -292,7 +278,7 @@
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>2</mn>
 </math></span>. The two cancel (Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-2">5.2</a>).</p></section>
-<figure id="chapter-05-fig-2" class="figure"><img src="assets/img/ch05_fig2_signed_area.png" class="diagram" alt="The integral keeps the sign: over one period of (x) the arch above the axis counts +2 and the arch below counts -2, so 0^2(x)\,dx = 0." loading="lazy" style="--figure-width: 60%;"><figcaption>Figure 5.2. The integral keeps the sign: over one period of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-05-fig-2" class="figure"><img src="assets/img/ch05_fig2_signed_area.png" class="diagram" alt="The integral keeps the sign: over one period of sin (x) the arch above the axis counts +2 and the arch below counts -2, so ∫0^2π sin (x) dx = 0." loading="lazy" style="--figure-width: 60%;"><figcaption>Figure 5.2. The integral keeps the sign: over one period of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sin</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -360,7 +346,7 @@
   <mi>z</mi>
   <mo stretchy="false">)</mo>
 </math></span>. To <em>accumulate</em> such quantities over a region in the plane or in space, we use <strong>multiple integrals</strong>.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Double Integral</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Double Integral</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -479,7 +465,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.4">(5.4)</span></div></section>
-<figure id="chapter-05-fig-3" class="figure"><img src="assets/img/ch05_fig3_signed_volume.png" class="diagram" alt="The double integral as a sum of thin columns f(x,y)\,dA, here under z = 0.9 - 0.75x + 0.25y over [0,2][0,2]. Where the surface dips below the xy-plane the columns hang below it (red) and count as negative, just as area below the axis does for a single integral." loading="lazy" style="--figure-width: 50%;"><figcaption>Figure 5.3. The double integral as a sum of thin columns <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-05-fig-3" class="figure"><img src="assets/img/ch05_fig3_signed_volume.png" class="diagram" alt="The double integral as a sum of thin columns f(x,y) dA, here under z = 0.9 - 0.75x + 0.25y over [0,2]×[0,2]. Where the surface dips below the xy-plane the columns hang below it (red) and count as negative, just as area below the axis does for a single integral." loading="lazy" style="--figure-width: 50%;"><figcaption>Figure 5.3. The double integral as a sum of thin columns <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -816,7 +802,7 @@
               <mn>2</mn>
               <mi>x</mi>
               <mo stretchy="false">)</mo>
-              <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+              <mo>+</mo>
               <mstyle displaystyle="false" scriptlevel="0">
                 <mfrac>
                   <mn>1</mn>
@@ -887,7 +873,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.7">(5.7)</span></div>
-<figure id="chapter-05-fig-5" class="figure"><img src="assets/img/ch05_fig12a_strips_y_first.png" class="diagram" alt="Integrating y first. For a fixed x the strip runs from y=0 up to the line, and the element of area is A= y\, x." loading="lazy" style="--figure-width: 30%;"><figcaption>Figure 5.5. Integrating <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-05-fig-5" class="figure"><img src="assets/img/ch05_fig12a_strips_y_first.png" class="diagram" alt="Integrating y first. For a fixed x the strip runs from y=0 up to the line, and the element of area is Δ A=Δ y Δ x." loading="lazy" style="--figure-width: 30%;"><figcaption>Figure 5.5. Integrating <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
 </math></span> first. For a fixed <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
@@ -1128,7 +1114,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.8">(5.8)</span></div>
-<figure id="chapter-05-fig-6" class="figure"><img src="assets/img/ch05_fig12b_strips_x_first.png" class="diagram" alt="Integrating x first. For a fixed y the strip runs from x=0 to x=1-y/2, and the element of area is A= x\, y." loading="lazy" style="--figure-width: 30%;"><figcaption>Figure 5.6. Integrating <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-05-fig-6" class="figure"><img src="assets/img/ch05_fig12b_strips_x_first.png" class="diagram" alt="Integrating x first. For a fixed y the strip runs from x=0 to x=1-y/2, and the element of area is Δ A=Δ x Δ y." loading="lazy" style="--figure-width: 30%;"><figcaption>Figure 5.6. Integrating <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span> first. For a fixed <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
@@ -1937,7 +1923,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.15">(5.15)</span></div>
 <p>The same result, with half the work (Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-10">5.10</a>).</p></section>
-<figure id="chapter-05-fig-10" class="figure"><img src="assets/img/ch05_fig4_two_or_one.png" class="diagram" alt="The same triangle read two ways. A vertical strip ends on y=x for x&amp;lt;1 and on y=2-x for x&amp;gt;1, so that order needs two integrals; a horizontal strip always runs from x=y to x=2-y." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 5.10. The same triangle read two ways. A vertical strip ends on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-05-fig-10" class="figure"><img src="assets/img/ch05_fig4_two_or_one.png" class="diagram" alt="The same triangle read two ways. A vertical strip ends on y=x for x&lt;1 and on y=2-x for x&gt;1, so that order needs two integrals; a horizontal strip always runs from x=y to x=2-y." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 5.10. The same triangle read two ways. A vertical strip ends on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <mi>x</mi>
@@ -1967,7 +1953,7 @@
   <mo>−</mo>
   <mi>y</mi>
 </math></span>.</figcaption></figure>
-<section class="callout example"><header>Example</header><p>Evaluate <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header>Example</header><p>Evaluate <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <msubsup>
       <mo data-mjx-texclass="OP">∫</mo>
@@ -2009,7 +1995,7 @@
     <mi>d</mi>
     <mi>x</mi>
   </mstyle>
-</math></span>.</p>
+</math></span></span>.</p>
 <p class="solution-head">Solution.</p>
 <p>The inner integral cannot be done as it stands: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
@@ -2184,7 +2170,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.16">(5.16)</span></div></section>
-<figure id="chapter-05-fig-11" class="figure"><img src="assets/img/ch05_fig5_swap_order.png" class="diagram" alt="The region of 0^1x^1 e^y^2\,dy\,dx. With y inside (left) the inner integral of e^y^2 cannot be done; read the same triangle with x inside (right) and it becomes y\,e^y^2." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 5.11. The region of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-05-fig-11" class="figure"><img src="assets/img/ch05_fig5_swap_order.png" class="diagram" alt="The region of ∫0^1∫x^1 e^y^2 dy dx. With y inside (left) the inner integral of e^y^2 cannot be done; read the same triangle with x inside (right) and it becomes y e^y^2." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 5.11. The region of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mn>0</mn>
@@ -2265,7 +2251,7 @@
     <mn>2</mn>
   </mfrac>
 </math></span>. Whenever the order changes, read the limits again from the picture.</p>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Product Integrands over Rectangular Regions</span></header><p>If the region <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Product Integrands over Rectangular Regions</span></header><p>If the region <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo>=</mo>
   <mo stretchy="false">[</mo>
@@ -2367,7 +2353,7 @@
 </math><span class="eqn-number" id="mjx-eqn:5.17">(5.17)</span></div>
 <p>This property can greatly simplify double-integral evaluations.</p></section>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=dNWkgXNSWSw&amp;t=1262s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 15, Part 5: Volume and Mass (21:02)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Triple integral</span></header><p>For a continuous <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Triple integral</span></header><p>For a continuous <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
 </math></span> on a solid <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
@@ -3021,7 +3007,7 @@
         <mo>+</mo>
         <mi>y</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mfrac>
           <mrow>
             <mo stretchy="false">(</mo>
@@ -3091,7 +3077,7 @@
           <mo>+</mo>
           <mi>y</mi>
           <mo stretchy="false">)</mo>
-          <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+          <mo>+</mo>
           <mfrac>
             <mrow>
               <mo stretchy="false">(</mo>
@@ -3178,10 +3164,10 @@
 <h2 id="sec-5-applications-of-integration"><span class="sec-number">5.4</span>Applications of Integration</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=dNWkgXNSWSw&amp;t=1526s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 15, Part 6: The Centre of Mass (25:26)</span></a></p>
 <h3 id="sec-5-center-of-mass">Center of mass</h3>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Center of mass</span></header><p>For any mass distribution with mass element <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Center of mass</span></header><p>For any mass distribution with mass element <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>m</mi>
-</math></span> and position vector <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and position vector <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>r</mi>
@@ -3227,7 +3213,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span>, the center of mass is</p>
+</math></span></span>, the center of mass is</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -3454,7 +3440,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.29">(5.29)</span></div>
-<p> <strong>Components:</strong>  <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p> <strong>Components:</strong>  <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>x</mi>
     <mrow data-mjx-texclass="ORD">
@@ -3526,7 +3512,7 @@
   <mi>d</mi>
   <mi>m</mi>
   <mo>.</mo>
-</math></span></p></section>
+</math></span></span></p></section>
 <figure id="chapter-05-fig-12" class="figure"><img src="assets/img/ch05_fig1_triangular_region.png" class="diagram" alt="Right triangular lamina with vertices (0,0), (L,0), (0,H)." loading="lazy" style="--figure-width: 60%;"><figcaption>Figure 5.12. Right triangular lamina with vertices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>0</mn>
@@ -3581,7 +3567,7 @@
   </mstyle>
   <mo>=</mo>
   <mn>1</mn>
-</math></span>, that is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, that is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <mi>H</mi>
@@ -3600,7 +3586,7 @@
     </mstyle>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span>. A convenient Type I description is therefore</p>
+</math></span></span>. A convenient Type I description is therefore</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -4434,7 +4420,7 @@
   <mo>≤</mo>
   <mi>h</mi>
 </math></span>. Figure <a class="xref" href="../chapter-05/index.html#chapter-05-fig-13">5.13</a> shows why: small squares never fit a round edge, while pieces of rings fill it exactly.</p>
-<figure id="chapter-05-fig-13" class="figure"><img src="assets/img/ch05_fig6_cone_slice.png" class="diagram" alt="The cone&#x27;s slice at height z, a disk of radius z. Cut into squares dx\,dy (left), only the blue squares fit inside; the red ones stick out over the round edge however small they are. Cut into pieces of rings (right), the pieces fill the disk exactly." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 5.13. The cone's slice at height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-05-fig-13" class="figure"><img src="assets/img/ch05_fig6_cone_slice.png" class="diagram" alt="The cone&#x27;s slice at height z, a disk of radius z. Cut into squares dx dy (left), only the blue squares fit inside; the red ones stick out over the round edge however small they are. Cut into pieces of rings (right), the pieces fill the disk exactly." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 5.13. The cone's slice at height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
 </math></span>, a disk of radius <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
@@ -4450,7 +4436,7 @@
 </math></span> (left), only the blue squares fit inside; the red ones stick out over the round
 	edge however small they are. Cut into pieces of rings (right), the pieces fill the disk
 	exactly.</figcaption></figure>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">The price</span></header><p>The small volume is not <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">The price</span></header><p>The small volume is not <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>ρ</mi>
   <mstyle scriptlevel="0">
@@ -4463,7 +4449,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>z</mi>
-</math></span>. With it the cone would have <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. With it the cone would have <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mn>0</mn>
@@ -4500,7 +4486,7 @@
     <mi>h</mi>
     <mn>2</mn>
   </msup>
-</math></span>, a length squared: an area, not a volume. The angle <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, a length squared: an area, not a volume. The angle <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>ϕ</mi>
 </math></span> has no length; the length around the axis is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -4697,7 +4683,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>z</mi>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -5844,7 +5830,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.52">(5.52)</span></div>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Why the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Why the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ρ</mi>
 </math></span></span></header><p>Two small elements with the same <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
@@ -5897,7 +5883,7 @@
   </msub>
 </math></span> added over a disk of radius <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
-</math></span> give its area, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> give its area, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mn>0</mn>
@@ -5944,7 +5930,7 @@
     <mi>a</mi>
     <mn>2</mn>
   </msup>
-</math></span>.</p></section>
+</math></span></span>.</p></section>
 <figure id="tab-cylindrical-summary" class="table-figure"><div class="table-wrap"><table><tr><td><strong>Quantity</strong></td><td><strong>Expression</strong></td><td><strong>Description</strong></td></tr><tr><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -5982,7 +5968,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>ρ</mi>
@@ -6022,7 +6008,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>z</mi>
-</math></span></td><td>Differential displacement</td></tr><tr><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Differential displacement</td></tr><tr><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <msub>
     <mrow data-mjx-texclass="ORD">
@@ -7126,7 +7112,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.64">(5.64)</span></div>
-<p>Substitute into <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Substitute into <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -7158,7 +7144,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span>:</p>
+</math></span></span>:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -7794,7 +7780,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.69">(5.69)</span></div>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Why the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Why the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sin</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -7831,11 +7817,11 @@
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
 </math></span>.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">The surface of a sphere</span></header><p>On the sphere <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">The surface of a sphere</span></header><p>On the sphere <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>r</mi>
   <mo>=</mo>
   <mi>a</mi>
-</math></span> every surface element is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> every surface element is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <msub>
     <mi>s</mi>
@@ -7863,7 +7849,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>ϕ</mi>
-</math></span>. Adding them over the whole sphere,</p>
+</math></span></span>. Adding them over the whole sphere,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -7953,7 +7939,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.70">(5.70)</span></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Common mistake</span></header><p>Forgetting the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Common mistake</span></header><p>Forgetting the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sin</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -8044,7 +8030,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>r</mi>
@@ -8095,7 +8081,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>ϕ</mi>
-</math></span></td><td>Differential displacement</td></tr><tr><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Differential displacement</td></tr><tr><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <msub>
     <mrow data-mjx-texclass="ORD">
@@ -8106,7 +8092,7 @@
     </mrow>
     <mi>r</mi>
   </msub>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>r</mi>
     <mn>2</mn>
@@ -8137,7 +8123,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span></td><td>Surface element on sphere (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Surface element on sphere (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>r</mi>
   <mo>=</mo>
   <mtext>const</mtext>
@@ -8152,7 +8138,7 @@
     </mrow>
     <mi>θ</mi>
   </msub>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>r</mi>
   <mspace width="0.167em" /><mi>sin</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
@@ -8180,7 +8166,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span></td><td>Surface element on cone (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Surface element on cone (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>θ</mi>
   <mo>=</mo>
   <mtext>const</mtext>
@@ -8223,7 +8209,7 @@
 </math></span>)</td></tr><tr><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>V</mi>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>r</mi>
     <mn>2</mn>
@@ -8250,11 +8236,11 @@
   </mstyle>
   <mi>d</mi>
   <mi>ϕ</mi>
-</math></span></td><td>Volume element</td></tr></table></div><figcaption>Table 5.2. Summary of differential elements in spherical coordinates</figcaption></figure>
+</math></span></span></td><td>Volume element</td></tr></table></div><figcaption>Table 5.2. Summary of differential elements in spherical coordinates</figcaption></figure>
 <h2 id="sec-5-connection-with-the-jacobian-matrix"><span class="sec-number">5.6</span>Connection with the Jacobian Matrix</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=2RAXiv8njVE&amp;t=1190s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 16, Part 4: The Jacobian (19:50)</span></a></p>
 <p>When transforming a multiple integral from one set of variables to another, the <strong>Jacobian determinant</strong> accounts for the change in scale between coordinate systems.</p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Change of Variables for Triple Integrals</span></header><p>Suppose we have a triple integral</p>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Change of Variables for Triple Integrals</span></header><p>Suppose we have a triple integral</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -8827,9 +8813,9 @@
           <mspace width="0.167em" />
         </mstyle>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mi>J</mi>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
         </mrow>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -8861,9 +8847,9 @@
   <mi>t</mi>
 </math></span>. The factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mi>J</mi>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
 </math></span> is what corrects for the fact that a box <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
@@ -8897,11 +8883,11 @@
 </math></span> and the determinant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>J</mi>
 </math></span> must both be expressed in the new variables, and the limits of integration must be adjusted to correspond to the transformed region.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Why a determinant</span></header><p>A matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Why a determinant</span></header><p>A matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
 </math></span> stretches every area (or volume) by the same factor, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mi>det</mi>
     <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
     <mrow>
@@ -8909,7 +8895,7 @@
       <mi>M</mi>
       <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
 </math></span> (Chapter 3). A change of variables is not a matrix, but near any one point its small steps are related by one: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
@@ -8948,12 +8934,12 @@
   <mi>t</mi>
 </math></span> is stretched by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mi>J</mi>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
 </math></span>, and the factor may change from point to point because the matrix does. Figure <a class="xref" href="../chapter-05/index.html#chapter-05-fig-16">5.16</a> shows it for polar coordinates.</p></section>
-<figure id="chapter-05-fig-16" class="figure"><img src="assets/img/ch05_fig7_polar_grid.png" class="diagram" alt="Equal squares d\,d (left), carried by x = (), y = () onto the xy-plane (right), become pieces of rings of unequal size: each piece is times its square, a quarter near the origin and almost twice as big farther out. That stretching factor is the Jacobian, |J| = ." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 5.16. Equal squares <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-05-fig-16" class="figure"><img src="assets/img/ch05_fig7_polar_grid.png" class="diagram" alt="Equal squares dρ dφ (left), carried by x = ρ cos (φ), y = ρ sin (φ) onto the xy-plane (right), become pieces of rings of unequal size: each piece is ρ times its square, a quarter near the origin and almost twice as big farther out. That stretching factor is the Jacobian, |J| = ρ." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 5.16. Equal squares <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>ρ</mi>
   <mstyle scriptlevel="0">
@@ -8993,14 +8979,14 @@
 </math></span> times its square, a quarter near the origin and almost twice as big
 	farther out. That stretching factor is the Jacobian, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mi>J</mi>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mo>=</mo>
   <mi>ρ</mi>
 </math></span>.</figcaption></figure>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Which way round</span></header><p>The Jacobian that multiplies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Which way round</span></header><p>The Jacobian that multiplies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>u</mi>
   <mstyle scriptlevel="0">
@@ -9008,7 +8994,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>v</mi>
-</math></span> is that of the old variables with respect to the new ones, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is that of the old variables with respect to the new ones, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>J</mi>
   <mstyle scriptlevel="0">
     <mspace width="-0.167em" />
@@ -9029,7 +9015,7 @@
     </mfrac>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span>: the derivatives of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: the derivatives of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
@@ -9045,9 +9031,9 @@
   <mfrac>
     <mn>1</mn>
     <mrow data-mjx-texclass="INNER">
-      <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+      <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
       <mi>J</mi>
-      <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+      <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     </mrow>
   </mfrac>
 </math></span>.</p></section>
@@ -9459,7 +9445,7 @@
           <mo stretchy="false">(</mo>
           <mi>ϕ</mi>
           <mo stretchy="false">)</mo>
-          <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+          <mo>+</mo>
           <mi>ρ</mi>
           <msup>
             <mi>sin</mi>
@@ -9478,7 +9464,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.79">(5.79)</span></div>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Cylindrical Volume Element</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Cylindrical Volume Element</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -9486,9 +9472,9 @@
         <mi>V</mi>
         <mo>=</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mi>J</mi>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
         </mrow>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -10276,7 +10262,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>ϕ</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <msup>
                   <mi>r</mi>
                   <mn>2</mn>
@@ -10346,7 +10332,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>ϕ</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mi>r</mi>
                 <msup>
                   <mi>sin</mi>
@@ -10394,7 +10380,7 @@
               <mo stretchy="false">(</mo>
               <mi>θ</mi>
               <mo stretchy="false">)</mo>
-              <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+              <mo>+</mo>
               <msup>
                 <mi>r</mi>
                 <mn>2</mn>
@@ -10429,7 +10415,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>θ</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <msup>
                   <mi>sin</mi>
                   <mn>2</mn>
@@ -10485,7 +10471,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.86">(5.86)</span></div>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Spherical Volume Element</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Spherical Volume Element</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -10493,9 +10479,9 @@
         <mi>V</mi>
         <mo>=</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mi>J</mi>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
         </mrow>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -10654,7 +10640,7 @@
   <mo>+</mo>
   <msup>
     <mi>ϕ</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">)</mo>
   <mo>=</mo>
@@ -10662,21 +10648,21 @@
   <mo stretchy="false">(</mo>
   <mi>ϕ</mi>
   <mo stretchy="false">)</mo>
-</math></span> (a body with <em>spherical symmetry</em>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> (a body with <em>spherical symmetry</em>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>θ</mi>
   <mo>+</mo>
   <msup>
     <mi>θ</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>,</mo>
   <mi>ϕ</mi>
   <mo>+</mo>
   <msup>
     <mi>ϕ</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">)</mo>
   <mo>=</mo>
@@ -10686,7 +10672,7 @@
   <mo>,</mo>
   <mi>ϕ</mi>
   <mo stretchy="false">)</mo>
-</math></span>, would call for spherical coordinates). So cylindrical coordinates fit, and the cone is a stack of thin disks, the one at height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, would call for spherical coordinates). So cylindrical coordinates fit, and the cone is a stack of thin disks, the one at height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
 </math></span> of radius <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
@@ -10938,7 +10924,7 @@
       <mi>m</mi>
     </mrow>
   </msub>
-</math></span>.</strong>  Use <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</strong>  Use <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>z</mi>
     <mrow data-mjx-texclass="ORD">
@@ -10964,7 +10950,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>V</mi>
-</math></span>.</p>
+</math></span></span>.</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -11227,7 +11213,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:5.91">(5.91)</span></div>
 <p>The balance point is above the middle: the disks grow toward the top, so most of the mass is high up (Fig. <a class="xref" href="../chapter-05/index.html#chapter-05-fig-18">5.18</a>).</p>
-<div class="centered"><figure id="chapter-05-fig-18" class="figure"><img src="assets/img/ch05_fig9_cone_disks.png" class="diagram" alt="The cone as a stack of thin disks of radius z. They grow upward, so the centre of mass is at 34h, above the middle height 12h." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 5.18. The cone as a stack of thin disks of radius <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-05-fig-18" class="figure"><img src="assets/img/ch05_fig9_cone_disks.png" class="diagram" alt="The cone as a stack of thin disks of radius z. They grow upward, so the centre of mass is at 3/4h, above the middle height 1/2h." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 5.18. The cone as a stack of thin disks of radius <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
 </math></span>. They grow upward, so
 			the centre of mass is at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -11243,7 +11229,7 @@
   </mfrac>
   <mi>h</mi>
 </math></span>.</figcaption></figure></div>
-<p><strong>Step 3: Moment of inertia about the axis.</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><strong>Step 3: Moment of inertia about the axis.</strong> <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>I</mi>
     <mi>z</mi>
@@ -11275,7 +11261,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>V</mi>
-</math></span>.</p>
+</math></span></span>.</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -11586,7 +11572,7 @@
   <mi>ρ</mi>
 </math></span> running to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>h</mi>
-</math></span> the integral describes a cylinder, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> the integral describes a cylinder, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>σ</mi>
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
@@ -11635,7 +11621,7 @@
     <mi>h</mi>
     <mn>3</mn>
   </msup>
-</math></span>, three times the cone's mass.</p></section>
+</math></span></span>, three times the cone's mass.</p></section>
 <section class="callout example"><header>Example</header><p class="lecture-video"><a href="https://www.youtube.com/watch?v=2RAXiv8njVE&amp;t=1601s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 16, Part 5: Straightening a Region (26:41)</span></a></p>
 <p>Evaluate</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -11923,7 +11909,7 @@
   <mo>,</mo>
   <mi>v</mi>
   <mo stretchy="false">)</mo>
-</math></span>.</strong> The original region is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</strong> The original region is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
   <mo>=</mo>
   <mo fence="false" stretchy="false">{</mo>
@@ -11950,7 +11936,7 @@
   <mn>1</mn>
   <mo fence="false" stretchy="false">}</mo>
   <mo>.</mo>
-</math></span> On <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> On <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
 </math></span>,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -12456,7 +12442,7 @@
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
 </math></span>.</p>
-<div class="centered"><figure id="chapter-05-fig-19" class="figure"><img src="assets/img/ch05_fig8_uv_map.png" class="diagram" alt="The substitution u = x - y, v = x + y carries the triangle (left) onto the triangle -v u v, 0 v 1 (right): it turns by 45^ and grows, each side landing on one of the lines u = -v, u = v, v = 1, and every small square doubles its area, which is why dx\,dy = 12\,du\,dv." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 5.19. The substitution <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-05-fig-19" class="figure"><img src="assets/img/ch05_fig8_uv_map.png" class="diagram" alt="The substitution u = x - y, v = x + y carries the triangle (left) onto the triangle -v ≤ u ≤ v, 0 ≤ v ≤ 1 (right): it turns by 45°and grows, each side landing on one of the lines u = -v, u = v, v = 1, and every small square doubles its area, which is why dx dy = 1/2 du dv." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 5.19. The substitution <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>u</mi>
   <mo>=</mo>
   <mi>x</mi>
@@ -12613,7 +12599,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>z</mi>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>r</mi>
     <mn>2</mn>
@@ -12640,7 +12626,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>ϕ</mi>
-</math></span> derived here are used constantly in Chapters 6, 7 and 10. Almost every integral over a sphere in later chapters carries the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> derived here are used constantly in Chapters 6, 7 and 10. Almost every integral over a sphere in later chapters carries the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>r</mi>
     <mn>2</mn>
@@ -12731,7 +12717,7 @@
   <mi>f</mi>
   <mo>=</mo>
   <mi>ρ</mi>
-</math></span>.</td></tr><tr><td>Type I region</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td>Type I region</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mi>a</mi>
@@ -12772,9 +12758,9 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span></td><td>Vertical strips; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Vertical strips; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
-</math></span> first.</td></tr><tr><td>Type II region</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> first.</td></tr><tr><td>Type II region</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mo data-mjx-texclass="OP">∫</mo>
     <mi>c</mi>
@@ -12815,9 +12801,9 @@
   </mstyle>
   <mi>d</mi>
   <mi>y</mi>
-</math></span></td><td>Horizontal strips; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Horizontal strips; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
-</math></span> first.</td></tr><tr><td>Separable integrand</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> first.</td></tr><tr><td>Separable integrand</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
     <msubsup>
@@ -12838,7 +12824,7 @@
     <mi>h</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span></td><td>Only on a rectangle, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Only on a rectangle, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo>=</mo>
   <mi>g</mi>
@@ -12849,7 +12835,7 @@
   <mo stretchy="false">(</mo>
   <mi>y</mi>
   <mo stretchy="false">)</mo>
-</math></span>.</td></tr><tr><td>Centre of mass</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td>Centre of mass</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -12880,7 +12866,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>m</mi>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>m</mi>
   <mo>=</mo>
@@ -12961,7 +12947,7 @@
     <mi>ϕ</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span>, , <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, …, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
   <mo>=</mo>
   <mi>r</mi>
@@ -12972,7 +12958,7 @@
     <mi>θ</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>V</mi>
   <mo>=</mo>
@@ -13002,7 +12988,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>ϕ</mi>
-</math></span>.</td></tr><tr><td>Jacobian</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</td></tr><tr><td>Jacobian</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>J</mi>
   <mo>=</mo>
   <mi>det</mi>
@@ -13037,7 +13023,7 @@
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>u</mi>
   <mstyle scriptlevel="0">
@@ -13052,9 +13038,9 @@
   <mi>w</mi>
   <mo>=</mo>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mi>J</mi>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mstyle scriptlevel="0">
     <mspace width="0.167em" />
@@ -13071,11 +13057,11 @@
   </mstyle>
   <mi>d</mi>
   <mi>t</mi>
-</math></span>.</td></tr><tr><td>Cylindrical Jacobian</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</td></tr><tr><td>Cylindrical Jacobian</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mi>J</mi>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mo>=</mo>
   <mi>ρ</mi>
@@ -13101,9 +13087,9 @@
   <mi>z</mi>
 </math></span>.</td></tr><tr><td>Spherical Jacobian</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mi>J</mi>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <mo>=</mo>
   <msup>
@@ -13117,7 +13103,7 @@
     <mi>θ</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span></td><td>Recovers <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td>Recovers <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>V</mi>
   <mo>=</mo>
@@ -13147,7 +13133,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>ϕ</mi>
-</math></span>.</td></tr></table></div>
+</math></span></span>.</td></tr></table></div>
 <h2 id="sec-5-for-the-interested-reader">For the Interested Reader</h2>
 <p>The hardest part of a multiple integral is almost never the antiderivative — it is setting up the limits and choosing the coordinates. The sources below have far more practice at exactly that than we have room for. Everything listed is free.</p>
 <h3 id="sec-5-setting-up-double-and-triple-integrals">Setting up double and triple integrals</h3>
@@ -13187,15 +13173,29 @@
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=2RAXiv8njVE&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 16: Change of Variables and the Jacobian (full lecture)</span></a></p>
     <nav class="chapter-nav" aria-label="Chapter navigation">
       <a href="../chapter-04/index.html">Previous: Partial Differentiation</a>
-      <a href="../../toc.html">Contents</a>
+      <a href="../../../../../courses/math-methods/index.html#course-contents">All chapters</a>
       <a href="../chapter-06/index.html">Next: Vector Analysis</a>
     </nav>
   </article>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

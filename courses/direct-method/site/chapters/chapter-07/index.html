@@ -3,51 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chapter 7: Molecular Structure, Vibration and Rotation | Quantum Mechanics and Spectroscopy</title>
+  <title>Chapter 7: Molecular Structure, Vibration and Rotation | Direct Method: Molecules</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=f2ba66fb">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=df99ee26">
   <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../assets/js/main.js?v=f2ba66fb"></script>
+  <script defer src="../../assets/js/main.js?v=df99ee26"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../index.html">
+  <a class="brand" href="../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Quantum Mechanics and Spectroscopy</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../index.html">Home</a>
-    <a href="../../toc.html">Contents</a>
-    <a href="../../projects.html">Projects</a>
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/direct-method/index.html">&larr; Direct Method: Molecules</a></nav>
 <main class="layout" id="main">
   <aside class="sidebar">
   <div class="sidebar-inner">
-    <p class="sidebar-kicker">Chapter 7</p>
-    <h2>Molecular Structure, Vibration and Rotation</h2>
+    <h2>In this chapter</h2>
     <nav class="chapter-toc" aria-label="Chapter contents">
       <a class="toc-level-2" href="#sec-7-introduction"><span>7.1 Introduction</span></a>
 <a class="toc-level-2" href="#sec-7-the-molecular-hamiltonian"><span>7.2 The Molecular Hamiltonian</span></a>
@@ -83,16 +69,75 @@
       <h1>Molecular Structure, Vibration and Rotation</h1>
     </header>
     <h2 id="sec-7-introduction"><span class="sec-number">7.1</span>Introduction</h2>
-<p>A molecule is the first genuinely complicated system in this book. An atom has one heavy center; a molecule has several that can move, and the electrons rearrange as they do.</p>
-<p>The subject is made tractable by one observation: nuclei are thousands of times heavier than electrons and therefore move thousands of times more slowly. The electrons see the nuclei as frozen; the nuclei see only an averaged electronic energy. Making that precise is the Born–Oppenheimer approximation of Sec. <a class="xref" href="../chapter-07/index.html#sec-7-the-born-oppenheimer-separation">7.3</a>, and it converts one intractable problem into two solvable ones.</p>
+<p>Chapter 6 ended with the atom complete and one question open: what does a second nucleus change? A molecule is the first genuinely complicated system in this book. An atom has one heavy center; a molecule has several that can move, and the electrons rearrange as they do.</p>
+<p>The subject is made tractable by one observation: nuclei are thousands of times heavier than electrons and therefore move much more slowly. The electrons see the nuclei as frozen; the nuclei see only an averaged electronic energy. Making that precise is the work of Sec. <a class="xref" href="../chapter-07/index.html#sec-7-the-born-oppenheimer-separation">7.3</a>, and the result carries the names of Born and Oppenheimer (Def. <a class="xref" href="../chapter-07/index.html#definition-def-mol-bo">7.3.2</a>). It converts one intractable problem into two solvable ones.</p>
 <p>Nothing in this chapter is new quantum mechanics. The electronic problem is the variational method of Chapter 5; molecular vibration is the harmonic oscillator of Chapter 2; molecular rotation is the angular momentum algebra of Chapter 3. That is precisely why those chapters came first.</p>
 <p>To keep notation consistent with Chapters 8–11, we use the following labels throughout:</p>
 <ul><li><p>electronic state: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>i</mi>
+  <mo>,</mo>
+  <mi>j</mi>
+</math></span> when we sum over all of them, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <mo>,</mo>
   <mi>b</mi>
+</math></span> for two definite ones (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>a</mi>
+</math></span> below <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>b</mi>
+</math></span>), with the potential energy curves <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>V</mi>
+    <mi>a</mi>
+  </msub>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>V</mi>
+    <mi>b</mi>
+  </msub>
 </math></span>;</p></li><li><p>vibrational quantum number: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>v</mi>
+</math></span>, or <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>v</mi>
+    <mi>i</mi>
+  </msub>
+</math></span> on the curve of state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>i</mi>
+</math></span>;</p></li><li><p>vibrational frequency: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ω</mi>
+    <mi>e</mi>
+  </msub>
+</math></span> in rad/s, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>ω</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">˜</mo>
+      </mover>
+    </mrow>
+    <mi>e</mi>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mi>ω</mi>
+    <mi>e</mi>
+  </msub>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>2</mn>
+  <mi>π</mi>
+  <mi>c</mi>
+</math></span> in cm<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi />
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
 </math></span>;</p></li><li><p>rotational quantum number: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>J</mi>
 </math></span> (with projection <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -116,22 +161,64 @@
     </mrow>
   </msup>
 </math></span>.</p></li></ul>
-<p>The chapter has one practical goal: start from molecular structure and end with a level scheme that can be read spectroscopically. The sequence is Hamiltonian <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mo accent="false" stretchy="false">→</mo>
-</math></span> Born–Oppenheimer surfaces <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mo accent="false" stretchy="false">→</mo>
-</math></span> orbitals and labels <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mo accent="false" stretchy="false">→</mo>
-</math></span> vibrational/rotational ladders <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mo accent="false" stretchy="false">→</mo>
-</math></span> mode symmetry.</p>
-<p>The chapter follows a single workflow: the electronic and nuclear motion are first separated, each part is then solved with the tools already available, and the result is finally translated into spectroscopic language.</p>
-<section class="callout definition" id="definition-def-mol-route"><header><span class="callout-kind">Definition 7.1.1</span><span class="callout-title">Core route and extension</span></header><p> The <em>first-pass core</em> is the two-orbital LCAO problem, one harmonic vibration, one rigid rotor, and the two-mass normal-mode calculation. The CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-07-opener" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/device_ch07_dark.png"><img src="assets/img/device_ch07.png" class="diagram own-dark" alt="Earned in this chapter: the ground state, and the names X, A and B of the thresholds. Each threshold is the ion with one electron taken from a different orbital." loading="lazy" style="--figure-width: 60%;"></picture><figcaption>Earned in this chapter: the ground state, and the names <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+</math></span> and
+	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> of the thresholds. Each threshold is the ion with one electron taken
+	from a different orbital.</figcaption></figure>
+<p>Figure <a class="xref" href="../chapter-07/index.html#chapter-07-fig-1">7.1</a> is the situation of the chapter: a cell of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi />
     <mn>2</mn>
   </msub>
-</math></span> configurations, term symbols, anharmonic corrections, and full symmetry workflow are a <em>research extension</em>. The core alone supplies the molecular prerequisites for Quantum Chemistry and Condensed Matter.</p></section>
+</math></span> gas, and in it one molecule, three heavy nuclei in a row inside a light cloud of electrons.</p>
+<figure id="chapter-07-fig-1" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch07_fig06_setup_dark.png"><img src="assets/img/ch07_fig06_setup.png" class="diagram own-dark" alt="The situation of this chapter. Left: a cell of CO2 gas. Inset: one molecule, O=C=O. The three nuclei carry short arrows, because they move slowly and not far; the electron cloud around them follows them at once. The questions: can the slow motion of the nuclei and the fast motion of the electrons be treated apart, and how much energy does it cost to take one electron out of the molecule?" loading="lazy" style="--figure-width: 98%;"></picture><figcaption>Figure 7.1. The situation of this chapter. Left: a cell of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> gas. Inset:
+	one molecule, O=C=O. The three nuclei carry short arrows, because they move
+	slowly and not far; the electron cloud around them follows them at once.
+	The questions: can the slow motion of the nuclei and the fast motion of the
+	electrons be treated apart, and how much energy does it cost to take one
+	electron out of the molecule?</figcaption></figure>
+<section class="callout remark" id="remark-def-mol-route"><header><span class="callout-kind">Remark 7.1.1</span> <span class="callout-title">First-pass route</span></header><p> The <em>first-pass core</em>, for every reader, is the Born–Oppenheimer separation (Sec. <a class="xref" href="../chapter-07/index.html#sec-7-the-born-oppenheimer-separation">7.3</a>), the two-orbital LCAO problem (Sec. <a class="xref" href="../chapter-07/index.html#sec-7-molecular-orbitals-the-lcao-method">7.4</a>), the thresholds of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> (Sec. <a class="xref" href="../chapter-07/index.html#sec-7-ionization-several-thresholds">7.5.2</a>), one harmonic vibration, one rigid rotor, and the two-mass normal-mode calculation. After it, two routes part.</p>
+<ul><li><p><em>The Rydberg route</em>, to Chapter 11: add the molecular labels and the ground state of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> (Sec. <a class="xref" href="../chapter-07/index.html#sec-7-molecular-orbital-labels">7.5</a>). They explain what <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">(</mo>
+  <mn>3</mn>
+  <msub>
+    <mi>σ</mi>
+    <mi>u</mi>
+  </msub>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+  <mi>n</mi>
+  <mi>d</mi>
+  <msub>
+    <mi>σ</mi>
+    <mi>g</mi>
+  </msub>
+</math></span> means. Read also the three energy scales (Sec. <a class="xref" href="../chapter-07/index.html#sec-7-the-three-energy-scales">7.10</a>): Chapter 11 keeps the nuclei still, and this section tells how long that is a good idea. Leave out the anharmonic corrections and the symmetry workflow.</p></li><li><p><em>The chemistry route</em>, to Quantum Chemistry or Condensed Matter: add anharmonicity (Sec. <a class="xref" href="../chapter-07/index.html#sec-7-anharmonicity">7.6.2</a>), the normal modes and the symmetry workflow (Sec. <a class="xref" href="../chapter-07/index.html#sec-7-symmetry-workflow-for-molecular-spectroscopy">7.9</a>). The core alone supplies the prerequisites of both courses.</p></li></ul></section>
 <h2 id="sec-7-the-molecular-hamiltonian"><span class="sec-number">7.2</span>The Molecular Hamiltonian</h2>
 <p>For a molecule of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>N</mi>
@@ -185,7 +272,25 @@
     <mi>A</mi>
   </msub>
   <mo fence="false" stretchy="false">}</mo>
-</math></span>, the Hamiltonian in atomic units is</p>
+</math></span>, the Hamiltonian in the atomic units of Chapter 4 (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi data-mjx-alternate="1">ℏ</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>m</mi>
+    <mi>e</mi>
+  </msub>
+  <mo>=</mo>
+  <mi>e</mi>
+  <mo>=</mo>
+  <mn>4</mn>
+  <mi>π</mi>
+  <msub>
+    <mi>ε</mi>
+    <mn>0</mn>
+  </msub>
+  <mo>=</mo>
+  <mn>1</mn>
+</math></span>, so a mass is counted in electron masses) is</p>
 <div class="math-block math-block--numbered" id="eq-eq-mol-full-h"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -496,7 +601,41 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-H-parts">(7.2)</span></div>
-<p>The notation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Here <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+  </msub>
+</math></span> differentiates with respect to the position <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>R</mi>
+        <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+      </mover>
+    </mrow>
+    <mi>A</mi>
+  </msub>
+</math></span> of nucleus <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+</math></span>, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>i</mi>
+  </msub>
+</math></span> with respect to that of electron <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>i</mi>
+</math></span>. Read the three lines from the top: the nuclei move, the nuclei repel each other, and everything the electrons do at fixed nuclei is collected in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>H</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>e</mi>
+  </msub>
+</math></span>. The notation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -543,7 +682,7 @@
   <mn>1836</mn>
 </math></span> times an electron, a carbon nucleus <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>22000</mn>
-</math></span> times, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> times, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -553,12 +692,86 @@
     </mrow>
     <mi>N</mi>
   </msub>
-</math></span> is smaller than the electronic kinetic energy by roughly that factor. This suggests solving the electrons first and letting the nuclei follow.</p>
+</math></span> carries the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <msub>
+    <mi>M</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>. The energies do not differ by the whole ratio, because light nuclei also vibrate faster: a vibrational quantum is smaller than an electronic energy by about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msqrt>
+    <msub>
+      <mi>m</mi>
+      <mi>e</mi>
+    </msub>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi>M</mi>
+  </msqrt>
+</math></span>, which is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>43</mn>
+</math></span> for a proton and smaller still for heavier nuclei. One number shows the gap in a real molecule. In H<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> one vibrational quantum is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.545</mn>
+</math></span> eV (Example <a class="xref" href="../chapter-07/index.html#example-ex-mol-h2-vibration">7.6.1</a>), and the lowest excited curve that light reaches lies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>11.37</mn>
+</math></span> eV higher at its minimum (Fig. <a class="xref" href="../chapter-07/index.html#chapter-07-fig-2">7.2</a>), twenty-one times more. That is enough to suggest solving the electrons first and letting the nuclei follow.</p>
 <h2 id="sec-7-the-born-oppenheimer-separation"><span class="sec-number">7.3</span>The Born–Oppenheimer Separation</h2>
-<figure id="chapter-07-fig-1" class="figure"><img src="assets/img/ch07_fig01_born_oppenheimer.png" class="diagram" alt="What the separation produces. Solving the electronic problem at every fixed geometry turns a many-body problem into a curve, and the nuclei then move in that curve as though it were an ordinary potential. Every quantity in the rest of this chapter — De, Re, the vibrational constants — is read off one of these curves." loading="lazy" style="--figure-width: 88%;"><figcaption>Figure 7.1. What the separation produces. Solving the electronic problem at
-	every fixed geometry turns a many-body problem into a curve, and the
-	nuclei then move in that curve as though it were an ordinary potential.
-	Every quantity in the rest of this chapter — <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-07-fig-2" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch07_fig01_born_oppenheimer_dark.png"><img src="assets/img/ch07_fig01_born_oppenheimer.png" class="diagram own-dark" alt="What the separation produces, for H2. Solving the electronic problem at every fixed bond length R turns a many-body problem into a curve, and the nuclei then move in that curve as though it were an ordinary potential. Energies are counted from two separate atoms in their ground state. Solid: the ground state, the Morse curve of Example 7.6.1. Dashed: the lowest excited state that one photon reaches from it, B ^1Σu^+, drawn as a Morse curve through its measured minimum (11.37 eV above the lower one), bond length (1.293 Å) and vibrational quantum (NIST Chemistry WebBook, from Huber and Herzberg); it ends where one atom is left in its 2p level, 10.20 eV above two ground-state atoms. Every quantity in the rest of this chapter — De, Re, the vibrational constants — is read off one of these curves." loading="lazy" style="--figure-width: 88%;"></picture><figcaption>Figure 7.2. What the separation produces, for H<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span>. Solving the electronic
+	problem at every fixed bond length <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>R</mi>
+</math></span> turns a many-body problem into a
+	curve, and the nuclei then move in that curve as though it were an ordinary
+	potential. Energies are counted from two separate atoms in their ground
+	state. Solid: the ground state, the Morse curve of
+	Example <a class="xref" href="../chapter-07/index.html#example-ex-mol-h2-vibration">7.6.1</a>. Dashed: the lowest excited state that one
+	photon reaches from it, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+  <msup>
+    <mstyle scriptlevel="0">
+      <mspace width="0.167em" />
+    </mstyle>
+    <mn>1</mn>
+  </msup>
+  <msubsup>
+    <mi mathvariant="normal">Σ</mi>
+    <mi>u</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+    </mrow>
+  </msubsup>
+</math></span>, drawn as a Morse curve through
+	its measured minimum (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>11.37</mn>
+</math></span> eV above the lower one), bond length
+	(<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.293</mn>
+</math></span> Å) and vibrational quantum (NIST Chemistry WebBook, from Huber and
+	Herzberg); it ends where one atom is left in its <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>p</mi>
+</math></span> level, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>10.20</mn>
+</math></span> eV above
+	two ground-state atoms. Every quantity in the rest of this chapter —
+	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>D</mi>
     <mi>e</mi>
@@ -568,8 +781,8 @@
     <mi>R</mi>
     <mi>e</mi>
   </msub>
-</math></span>, the
-	vibrational constants — is read off one of these curves.</figcaption></figure>
+</math></span>, the vibrational constants — is read off one of these
+	curves.</figcaption></figure>
 <p><strong>Step one: fix the nuclei.</strong> For each geometry <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -600,7 +813,7 @@
         </mrow>
         <mo stretchy="false">)</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ψ</mi>
@@ -615,7 +828,7 @@
             </mrow>
             <mo stretchy="false">)</mo>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>=</mo>
         <msub>
@@ -633,7 +846,7 @@
         </mrow>
         <mo stretchy="false">)</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ψ</mi>
@@ -648,14 +861,14 @@
             </mrow>
             <mo stretchy="false">)</mo>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>.</mo>
       </mtd>
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-electronic">(7.3)</span></div>
-<p>Its coordinate representation is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Its coordinate representation is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ψ</mi>
     <mi>i</mi>
@@ -677,7 +890,7 @@
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mrow data-mjx-texclass="ORD">
         <mover accent="true">
@@ -686,7 +899,7 @@
         </mover>
       </mrow>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ψ</mi>
@@ -701,9 +914,9 @@
       </mrow>
       <mo stretchy="false">)</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span>. The eigenvalue is a <em>function of the geometry</em>, and the eigenfunctions at each <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The eigenvalue is a <em>function of the geometry</em>, and the eigenfunctions at each <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>R</mi>
@@ -711,7 +924,7 @@
     </mover>
   </mrow>
 </math></span> form a complete orthonormal set in the electronic coordinates.</p>
-<section class="callout definition" id="definition-def-mol-pes"><header><span class="callout-kind">Definition 7.3.1</span><span class="callout-title">Potential energy surface</span></header><p> The <em>potential energy surface</em> of electronic state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition" id="definition-def-mol-pes"><header><span class="callout-kind">Definition 7.3.1</span> <span class="callout-title">Potential energy surface</span></header><p> The <em>potential energy surface</em> of electronic state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>i</mi>
 </math></span> is</p>
 <div class="math-block math-block--numbered" id="eq-eq-mol-pes"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -745,7 +958,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>V</mi>
           <mrow data-mjx-texclass="ORD">
@@ -775,11 +988,11 @@
     <mtr>
       <mtd>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <mi mathvariant="normal">Ψ</mi>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>=</mo>
         <munder>
@@ -787,7 +1000,7 @@
           <mi>i</mi>
         </munder>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ψ</mi>
@@ -802,17 +1015,17 @@
             </mrow>
             <mo stretchy="false">)</mo>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
               <mi>i</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>,</mo>
       </mtd>
@@ -822,7 +1035,7 @@
 <p>which is exact because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">{</mo>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ψ</mi>
@@ -837,7 +1050,7 @@
       </mrow>
       <mo stretchy="false">)</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo fence="false" stretchy="false">}</mo>
 </math></span> is complete at each <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -925,7 +1138,7 @@
         <mo stretchy="false">)</mo>
         <mo>=</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <mrow data-mjx-texclass="ORD">
               <mover accent="true">
@@ -934,14 +1147,14 @@
               </mover>
             </mrow>
           </mrow>
-          <mo lspace="0em" rspace="0em">|</mo>
+          <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
               <mi>i</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>.</mo>
       </mtd>
@@ -1056,8 +1269,8 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-KN-action">(7.7)</span></div>
-<p>The first term is what we want. The second and third involve derivatives of the <em>electronic</em> wave function with respect to nuclear position — they measure how much the electronic state changes as the nuclei move.</p>
-<p>Projecting <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The first term is what we want. The second and third involve derivatives of the <em>electronic</em> wavefunction with respect to nuclear position — they measure how much the electronic state changes as the nuclei move.</p>
+<p>Now project <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>H</mi>
@@ -1065,24 +1278,24 @@
     </mover>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi mathvariant="normal">Ψ</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <mi>E</mi>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi mathvariant="normal">Ψ</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
 </math></span> onto <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ψ</mi>
@@ -1097,9 +1310,285 @@
       </mrow>
       <mo stretchy="false">)</mo>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
-  </math></span> and using Eqs. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-electronic">(7.3)</a> and <a class="xref" href="../chapter-07/index.html#eq-eq-mol-kn-action">(7.7)</a>,</p>
+  </math></span>: multiply by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msubsup>
+    <mi>ψ</mi>
+    <mi>j</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>∗</mo>
+    </mrow>
+  </msubsup>
+  <mo stretchy="false">(</mo>
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>r</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+  <mo>;</mo>
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>R</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+  <mo stretchy="false">)</mo>
+</math></span> and integrate over the electron coordinates only, at fixed <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>R</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span>. Take the three parts of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>H</mi>
+      <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+    </mover>
+  </mrow>
+</math></span> on one term <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ψ</mi>
+    <mi>i</mi>
+  </msub>
+  <msub>
+    <mi>χ</mi>
+    <mi>i</mi>
+  </msub>
+</math></span> of the sum, one at a time.</p>
+<ul><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>H</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>e</mi>
+  </msub>
+</math></span> acts on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ψ</mi>
+    <mi>i</mi>
+  </msub>
+</math></span> alone and gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
+    </mrow>
+    <mi>i</mi>
+  </msub>
+  <msub>
+    <mi>ψ</mi>
+    <mi>i</mi>
+  </msub>
+  <msub>
+    <mi>χ</mi>
+    <mi>i</mi>
+  </msub>
+</math></span>, by Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-electronic">(7.3)</a>. The electronic states at one <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>R</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span> are orthonormal, so the projection is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>δ</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>j</mi>
+      <mi>i</mi>
+    </mrow>
+  </msub>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
+    </mrow>
+    <mi>i</mi>
+  </msub>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mi>χ</mi>
+    <mi>i</mi>
+  </msub>
+</math></span></span>.</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>V</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mi>N</mi>
+      <mi>N</mi>
+    </mrow>
+  </msub>
+</math></span> is a number at each <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>R</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span>; its projection is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>δ</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>j</mi>
+      <mi>i</mi>
+    </mrow>
+  </msub>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mi>V</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>N</mi>
+      <mi>N</mi>
+    </mrow>
+  </msub>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mi>χ</mi>
+    <mi>i</mi>
+  </msub>
+</math></span>.</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>K</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>N</mi>
+  </msub>
+</math></span> gives the three terms of Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-kn-action">(7.7)</a>. The first projects to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>δ</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>j</mi>
+      <mi>i</mi>
+    </mrow>
+  </msub>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>K</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>N</mi>
+  </msub>
+  <msub>
+    <mi>χ</mi>
+    <mi>i</mi>
+  </msub>
+</math></span>; the second and third keep the electronic integrals <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mi>ψ</mi>
+        <mi>j</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+  </mrow>
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mi>ψ</mi>
+        <mi>i</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+</math></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mi>ψ</mi>
+        <mi>j</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+  </mrow>
+  <msubsup>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msubsup>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mi>ψ</mi>
+        <mi>i</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+</math></span></span>, which do not vanish for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>j</mi>
+  <mo>≠</mo>
+  <mi>i</mi>
+</math></span>.</p></li></ul>
+<p>Sum over <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>i</mi>
+</math></span>. The first two items together give <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>V</mi>
+    <mi>j</mi>
+  </msub>
+  <msub>
+    <mi>χ</mi>
+    <mi>j</mi>
+  </msub>
+</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>V</mi>
+    <mi>j</mi>
+  </msub>
+  <mo>=</mo>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
+    </mrow>
+    <mi>j</mi>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>V</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>N</mi>
+      <mi>N</mi>
+    </mrow>
+  </msub>
+</math></span>, so</p>
 <div class="math-block math-block--numbered" id="eq-eq-mol-coupled-nuclear"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1208,28 +1697,28 @@
           <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
           <mn>2</mn>
           <mrow data-mjx-texclass="INNER">
-            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
             <mrow data-mjx-texclass="ORD">
               <msub>
                 <mi>ψ</mi>
                 <mi>j</mi>
               </msub>
             </mrow>
-            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           </mrow>
           <msub>
             <mi mathvariant="normal">∇</mi>
             <mi>A</mi>
           </msub>
           <mrow data-mjx-texclass="INNER">
-            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
             <mrow data-mjx-texclass="ORD">
               <msub>
                 <mi>ψ</mi>
                 <mi>i</mi>
               </msub>
             </mrow>
-            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
           </mrow>
           <mstyle scriptlevel="0">
             <mspace width="-0.167em" />
@@ -1244,14 +1733,14 @@
           </msub>
           <mo>+</mo>
           <mrow data-mjx-texclass="INNER">
-            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
             <mrow data-mjx-texclass="ORD">
               <msub>
                 <mi>ψ</mi>
                 <mi>j</mi>
               </msub>
             </mrow>
-            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           </mrow>
           <msubsup>
             <mi mathvariant="normal">∇</mi>
@@ -1261,14 +1750,14 @@
             </mrow>
           </msubsup>
           <mrow data-mjx-texclass="INNER">
-            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
             <mrow data-mjx-texclass="ORD">
               <msub>
                 <mi>ψ</mi>
                 <mi>i</mi>
               </msub>
             </mrow>
-            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
           </mrow>
           <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
         </mrow>
@@ -1278,7 +1767,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-nonadiabatic">(7.9)</span></div>
 <p>the brackets denoting integration over electronic coordinates only.</p>
-<section class="callout definition" id="definition-def-mol-bo"><header><span class="callout-kind">Definition 7.3.2</span><span class="callout-title">Born–Oppenheimer approximation</span></header><p> The <em>Born–Oppenheimer approximation</em> sets <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition" id="definition-def-mol-bo"><header><span class="callout-kind">Definition 7.3.2</span> <span class="callout-title">Born–Oppenheimer approximation</span></header><p> The <em>Born–Oppenheimer approximation</em> sets <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -1339,7 +1828,7 @@
                     <mi>i</mi>
                     <mo>,</mo>
                     <msub>
-                      <mi>ν</mi>
+                      <mi>v</mi>
                       <mi>i</mi>
                     </msub>
                   </mrow>
@@ -1359,7 +1848,7 @@
                     <mi>i</mi>
                     <mo>,</mo>
                     <msub>
-                      <mi>ν</mi>
+                      <mi>v</mi>
                       <mi>i</mi>
                     </msub>
                   </mrow>
@@ -1373,7 +1862,7 @@
                     <mi>i</mi>
                     <mo>,</mo>
                     <msub>
-                      <mi>ν</mi>
+                      <mi>v</mi>
                       <mi>i</mi>
                     </msub>
                   </mrow>
@@ -1403,7 +1892,7 @@
     <mtr>
       <mtd>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi mathvariant="normal">Ψ</mi>
@@ -1411,17 +1900,17 @@
                 <mi>i</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>i</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>≃</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ψ</mi>
@@ -1436,10 +1925,10 @@
             </mrow>
             <mo stretchy="false">)</mo>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>χ</mi>
@@ -1447,27 +1936,27 @@
                 <mi>i</mi>
                 <mo>,</mo>
                 <msub>
-                  <mi>ν</mi>
+                  <mi>v</mi>
                   <mi>i</mi>
                 </msub>
               </mrow>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>.</mo>
       </mtd>
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-product">(7.11)</span></div>
-<p>In coordinate representation, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>In coordinate representation, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi mathvariant="normal">Ψ</mi>
     <mrow data-mjx-texclass="ORD">
       <mi>i</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>i</mi>
       </msub>
     </mrow>
@@ -1513,7 +2002,7 @@
       <mi>i</mi>
       <mo>,</mo>
       <msub>
-        <mi>ν</mi>
+        <mi>v</mi>
         <mi>i</mi>
       </msub>
     </mrow>
@@ -1526,9 +2015,9 @@
     </mover>
   </mrow>
   <mo stretchy="false">)</mo>
-</math></span>.</p></section>
+</math></span></span>.</p></section>
 <p>So the approximation has a clear interpretation: solve electrons at fixed geometry, use the resulting potential as the nuclear potential, and keep one electronic surface at a time.</p>
-<section class="callout remark" id="remark-rem-mol-bo-validity"><header><span class="callout-kind">Remark 7.3.1</span><span class="callout-title">Why it works, and when it fails</span></header><p> Equation <a class="xref" href="../chapter-07/index.html#eq-eq-mol-nonadiabatic">(7.9)</a> carries an explicit <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark" id="remark-rem-mol-bo-validity"><header><span class="callout-kind">Remark 7.3.1</span> <span class="callout-title">Why it works, and when it fails</span></header><p> Equation <a class="xref" href="../chapter-07/index.html#eq-eq-mol-nonadiabatic">(7.9)</a> carries an explicit <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mrow data-mjx-texclass="ORD">
     <mo>/</mo>
@@ -1537,32 +2026,32 @@
     <mi>M</mi>
     <mi>A</mi>
   </msub>
-</math></span>, which is why the approximation is good: the neglected terms are smaller than those retained by the mass ratio. The matrix elements <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, which is why the approximation is good: the neglected terms are smaller than those retained by a power of the mass ratio. The matrix elements <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ψ</mi>
         <mi>j</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <msub>
     <mi mathvariant="normal">∇</mi>
     <mi>A</mi>
   </msub>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <msub>
         <mi>ψ</mi>
         <mi>i</mi>
       </msub>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span> can be shown to carry a denominator <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> carry a denominator <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
@@ -1576,19 +2065,263 @@
     </mrow>
     <mi>j</mi>
   </msub>
-</math></span>, so the approximation fails where two surfaces approach each other. There the nuclei can drive a hop between electronic states — the mechanism of photochemistry, and of a molecule falling apart instead of emitting light. We shall not need it here, but the approximation has a boundary, and it is important to know where that boundary lies.</p></section>
+</math></span>. To see it, take the gradient of Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-electronic">(7.3)</a> with respect to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>R</mi>
+        <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+      </mover>
+    </mrow>
+    <mi>A</mi>
+  </msub>
+</math></span>:</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+  </msub>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>H</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>e</mi>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <msub>
+    <mi>ψ</mi>
+    <mi>i</mi>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>H</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>e</mi>
+  </msub>
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+  </msub>
+  <msub>
+    <mi>ψ</mi>
+    <mi>i</mi>
+  </msub>
+  <mo>=</mo>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+  </msub>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
+    </mrow>
+    <mi>i</mi>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <msub>
+    <mi>ψ</mi>
+    <mi>i</mi>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
+    </mrow>
+    <mi>i</mi>
+  </msub>
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+  </msub>
+  <msub>
+    <mi>ψ</mi>
+    <mi>i</mi>
+  </msub>
+  <mo>.</mo>
+</math></div>
+<p>Project onto <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ψ</mi>
+    <mi>j</mi>
+  </msub>
+</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>j</mi>
+  <mo>≠</mo>
+  <mi>i</mi>
+</math></span>. The middle term gives <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
+    </mrow>
+    <mi>j</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mi>ψ</mi>
+        <mi>j</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+  </mrow>
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mi>ψ</mi>
+        <mi>i</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+</math></span></span>, because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>H</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>e</mi>
+  </msub>
+</math></span> is Hermitian, and the term with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+  </msub>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
+    </mrow>
+    <mi>i</mi>
+  </msub>
+</math></span> vanishes, because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ψ</mi>
+    <mi>j</mi>
+  </msub>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ψ</mi>
+    <mi>i</mi>
+  </msub>
+</math></span> are orthogonal. What is left is</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mi>ψ</mi>
+        <mi>j</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+  </mrow>
+  <msub>
+    <mi mathvariant="normal">∇</mi>
+    <mi>A</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <msub>
+        <mi>ψ</mi>
+        <mi>i</mi>
+      </msub>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <mfrac>
+    <mrow>
+      <mrow data-mjx-texclass="INNER">
+        <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+        <mrow data-mjx-texclass="ORD">
+          <msub>
+            <mi>ψ</mi>
+            <mi>j</mi>
+          </msub>
+        </mrow>
+        <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+      </mrow>
+      <mo stretchy="false">(</mo>
+      <msub>
+        <mi mathvariant="normal">∇</mi>
+        <mi>A</mi>
+      </msub>
+      <msub>
+        <mrow data-mjx-texclass="ORD">
+          <mover accent="true">
+            <mi>H</mi>
+            <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+          </mover>
+        </mrow>
+        <mi>e</mi>
+      </msub>
+      <mo stretchy="false">)</mo>
+      <mrow data-mjx-texclass="INNER">
+        <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+        <mrow data-mjx-texclass="ORD">
+          <msub>
+            <mi>ψ</mi>
+            <mi>i</mi>
+          </msub>
+        </mrow>
+        <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+      </mrow>
+    </mrow>
+    <mrow>
+      <msub>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
+        </mrow>
+        <mi>i</mi>
+      </msub>
+      <mo>−</mo>
+      <msub>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
+        </mrow>
+        <mi>j</mi>
+      </msub>
+    </mrow>
+  </mfrac>
+  <mo>,</mo>
+  <mstyle scriptlevel="0">
+    <mspace width="2em" />
+  </mstyle>
+  <mi>j</mi>
+  <mo>≠</mo>
+  <mi>i</mi>
+  <mo>,</mo>
+</math></div>
+<p>so the approximation fails where two surfaces approach each other. There the nuclei can drive a hop between electronic states — the mechanism of photochemistry, and of a molecule falling apart instead of emitting light. We shall not need it here, but the approximation has a boundary, and it is important to know where that boundary lies.</p></section>
 <p>A molecular state now carries <em>two</em> labels: an electronic one <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>i</mi>
 </math></span> and a nuclear one <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>ν</mi>
+    <mi>v</mi>
     <mi>i</mi>
   </msub>
 </math></span>. Energy can be stored in the electrons or in the motion of the nuclei, and the two ladders have very different rungs — the organizing fact of molecular spectroscopy (Sec. <a class="xref" href="../chapter-07/index.html#sec-7-the-three-energy-scales">7.10</a>).</p>
 <h2 id="sec-7-molecular-orbitals-the-lcao-method"><span class="sec-number">7.4</span>Molecular Orbitals: the LCAO Method</h2>
-<figure id="chapter-07-fig-2" class="figure"><img src="assets/img/ch07_fig02_lcao.png" class="diagram" alt="The whole of the LCAO idea. Whether two atomic orbitals bond or antibond is decided by their relative sign — the same signs drawn on the spherical harmonics in Fig. 3.3 — because that is what determines whether the amplitudes reinforce between the nuclei or cancel there." loading="lazy" style="--figure-width: 96%;"><figcaption>Figure 7.2. The whole of the LCAO idea. Whether two atomic orbitals bond or
+<figure id="chapter-07-fig-3" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch07_fig02_lcao_dark.png"><img src="assets/img/ch07_fig02_lcao.png" class="diagram own-dark" alt="The whole of the LCAO idea. Whether two atomic orbitals bond or antibond is decided by their relative sign — the same signs drawn on the spherical harmonics in Fig. 3.6 — because that is what determines whether the amplitudes reinforce between the nuclei or cancel there." loading="lazy" style="--figure-width: 96%;"></picture><figcaption>Figure 7.3. The whole of the LCAO idea. Whether two atomic orbitals bond or
 	antibond is decided by their relative sign — the same signs drawn on the
-	spherical harmonics in Fig. <a class="xref" href="../chapter-03/index.html#chapter-03-fig-3">3.3</a> — because that is
+	spherical harmonics in Fig. <a class="xref" href="../chapter-03/index.html#chapter-03-fig-6">3.6</a> — because that is
 	what determines whether the amplitudes reinforce between the nuclei or
 	cancel there.</figcaption></figure>
 <p>Solving Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-electronic">(7.3)</a> in practice uses the independent-electron picture of Chapter 5, with orbitals now spread over the whole molecule. The standard construction builds them from atomic orbitals.</p>
@@ -1608,11 +2341,11 @@
     <mtr>
       <mtd>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <mi>ψ</mi>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>=</mo>
         <msub>
@@ -1620,14 +2353,14 @@
           <mi>A</mi>
         </msub>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
               <mi>A</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>+</mo>
         <msub>
@@ -1635,21 +2368,21 @@
           <mi>B</mi>
         </msub>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
               <mi>B</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>,</mo>
       </mtd>
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-lcao-trial">(7.12)</span></div>
-<p>with coordinate representation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>with coordinate representation <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ψ</mi>
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
@@ -1676,7 +2409,7 @@
     </mover>
   </mrow>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <msub>
     <mi>c</mi>
     <mi>B</mi>
@@ -1693,7 +2426,7 @@
     </mover>
   </mrow>
   <mo stretchy="false">)</mo>
-</math></span>, where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ϕ</mi>
     <mi>A</mi>
@@ -1714,21 +2447,21 @@
         <mi>S</mi>
         <mo>=</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
               <mi>A</mi>
             </msub>
           </mrow>
-          <mo lspace="0em" rspace="0em">|</mo>
+          <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
               <mi>B</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>,</mo>
         <mstyle scriptlevel="0">
@@ -1743,14 +2476,14 @@
         </msub>
         <mo>=</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
               <mi>A</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
         </mrow>
         <msub>
           <mrow data-mjx-texclass="ORD">
@@ -1762,14 +2495,14 @@
           <mi>e</mi>
         </msub>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
               <mi>A</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>,</mo>
         <mstyle scriptlevel="0">
@@ -1784,14 +2517,14 @@
         </msub>
         <mo>=</mo>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
               <mi>A</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
         </mrow>
         <msub>
           <mrow data-mjx-texclass="ORD">
@@ -1803,14 +2536,14 @@
           <mi>e</mi>
         </msub>
         <mrow data-mjx-texclass="INNER">
-          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           <mrow data-mjx-texclass="ORD">
             <msub>
               <mi>ϕ</mi>
               <mi>B</mi>
             </msub>
           </mrow>
-          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
         </mrow>
         <mo>,</mo>
       </mtd>
@@ -1834,7 +2567,7 @@
     </mrow>
   </msub>
 </math></span>.</p>
-<section class="callout theorem" id="theorem-thm-mol-lcao"><header><span class="callout-kind">Theorem 7.4.1</span><span class="callout-title">LCAO energies for a homonuclear diatomic</span></header><p> The variational method applied to Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-lcao-trial">(7.12)</a> gives</p>
+<section class="callout theorem" id="theorem-thm-mol-lcao"><header><span class="callout-kind">Theorem 7.4.1</span> <span class="callout-title">LCAO energies for a homonuclear diatomic</span></header><p> The variational method applied to Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-lcao-trial">(7.12)</a> gives</p>
 <div class="math-block math-block--numbered" id="eq-eq-mol-lcao-energies"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1926,7 +2659,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-lcao-orbitals">(7.15)</span></div>
-<p>Since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>H</mi>
     <mrow data-mjx-texclass="ORD">
@@ -1935,8 +2668,21 @@
     </mrow>
   </msub>
   <mo>&lt;</mo>
-  <mn>0</mn>
-</math></span>, the state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>S</mi>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>A</mi>
+    </mrow>
+  </msub>
+</math></span>, as it is for two <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mi>s</mi>
+</math></span> orbitals at every distance, the state <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ψ</mi>
     <mrow data-mjx-texclass="ORD">
@@ -1951,15 +2697,25 @@
     </mrow>
   </msub>
 </math></span> is <em>antibonding</em>.</p></section>
-<div class="proof" data-lead="Proof."><p>Minimizing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="proof" data-lead="Proof."><p>Take <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>c</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>c</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> and the orbitals real, so the three integrals are real. Then the two quadratic forms of the Rayleigh quotient <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>E</mi>
   <mo>=</mo>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
   </mrow>
   <msub>
     <mrow data-mjx-texclass="ORD">
@@ -1971,37 +2727,250 @@
     <mi>e</mi>
   </msub>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mrow data-mjx-texclass="ORD">
     <mo>/</mo>
   </mrow>
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
-</math></span> with respect to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> are</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>ψ</mi>
+    </mrow>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>ψ</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <msubsup>
+    <mi>c</mi>
+    <mi>A</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msubsup>
+  <mo>+</mo>
+  <msubsup>
+    <mi>c</mi>
+    <mi>B</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msubsup>
+  <mo>+</mo>
+  <mn>2</mn>
   <msub>
     <mi>c</mi>
     <mi>A</mi>
   </msub>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mi>B</mi>
   </msub>
-</math></span> gives the secular equations</p>
+  <mi>S</mi>
+  <mo>,</mo>
+  <mstyle scriptlevel="0">
+    <mspace width="2em" />
+  </mstyle>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>ψ</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+  </mrow>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>H</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>e</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>ψ</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <mo stretchy="false">(</mo>
+  <msubsup>
+    <mi>c</mi>
+    <mi>A</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msubsup>
+  <mo>+</mo>
+  <msubsup>
+    <mi>c</mi>
+    <mi>B</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msubsup>
+  <mo stretchy="false">)</mo>
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>A</mi>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <mn>2</mn>
+  <msub>
+    <mi>c</mi>
+    <mi>A</mi>
+  </msub>
+  <msub>
+    <mi>c</mi>
+    <mi>B</mi>
+  </msub>
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>B</mi>
+    </mrow>
+  </msub>
+  <mo>.</mo>
+</math></div>
+<p>Write <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>E</mi>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>ψ</mi>
+    </mrow>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>ψ</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>ψ</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+  </mrow>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>H</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
+      </mover>
+    </mrow>
+    <mi>e</mi>
+  </msub>
+  <mrow data-mjx-texclass="INNER">
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">|</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>ψ</mi>
+    </mrow>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
+  </mrow>
+</math></span></span> and differentiate with respect to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>c</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>. At the minimum <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>∂</mi>
+  <mi>E</mi>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mi>∂</mi>
+  <msub>
+    <mi>c</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>, so</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mi>E</mi>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mo stretchy="false">(</mo>
+  <mn>2</mn>
+  <msub>
+    <mi>c</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>+</mo>
+  <mn>2</mn>
+  <msub>
+    <mi>c</mi>
+    <mi>B</mi>
+  </msub>
+  <mi>S</mi>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <mn>2</mn>
+  <msub>
+    <mi>c</mi>
+    <mi>A</mi>
+  </msub>
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>A</mi>
+    </mrow>
+  </msub>
+  <mo>+</mo>
+  <mn>2</mn>
+  <msub>
+    <mi>c</mi>
+    <mi>B</mi>
+  </msub>
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>B</mi>
+    </mrow>
+  </msub>
+  <mo>.</mo>
+</math></div>
+<p>Divide by two and collect the terms; the derivative with respect to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>c</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> gives the same with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> exchanged. These are the secular equations</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true" columnalign="right left" columnspacing="0em" rowspacing="3pt">
     <mtr>
@@ -2225,22 +3194,37 @@
     <mi>B</mi>
   </msub>
   <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">∓</mo>
+  <msub>
+    <mi>c</mi>
+    <mi>A</mi>
+  </msub>
+</math></span>: the root with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mo>−</mo>
+  <mi>S</mi>
+</math></span> below the line is the antisymmetric one. Normalizing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>c</mi>
+    <mi>B</mi>
+  </msub>
+  <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">±</mo>
   <msub>
     <mi>c</mi>
     <mi>A</mi>
   </msub>
-</math></span>, and normalizing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> with <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
-    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">⟨</mo>
+    <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">⟨</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo lspace="0em" rspace="0em">|</mo>
+    <mo lspace="0em" rspace="0em" stretchy="false">|</mo>
     <mrow data-mjx-texclass="ORD">
       <mi>ψ</mi>
     </mrow>
-    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">⟩</mo>
+    <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">⟩</mo>
   </mrow>
   <mo>=</mo>
   <msubsup>
@@ -2258,8 +3242,97 @@
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <mn>1</mn>
-</math></span> gives Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-lcao-orbitals">(7.15)</a>.</p></div>
-<section class="callout remark" id="remark-rem-mol-bonding"><header><span class="callout-kind">Remark 7.4.1</span><span class="callout-title">Where the bond comes from</span></header><p> The bonding combination <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> gives Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-lcao-orbitals">(7.15)</a>. The order of the two levels follows from</p>
+<div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <msub>
+    <mi>E</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+    </mrow>
+  </msub>
+  <mo>−</mo>
+  <msub>
+    <mi>E</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+    </mrow>
+  </msub>
+  <mo>=</mo>
+  <mfrac>
+    <mrow>
+      <mn>2</mn>
+      <mstyle scriptlevel="0">
+        <mspace width="0.167em" />
+      </mstyle>
+      <mo stretchy="false">(</mo>
+      <mi>S</mi>
+      <mstyle scriptlevel="0">
+        <mspace width="0.167em" />
+      </mstyle>
+      <msub>
+        <mi>H</mi>
+        <mrow data-mjx-texclass="ORD">
+          <mi>A</mi>
+          <mi>A</mi>
+        </mrow>
+      </msub>
+      <mo>−</mo>
+      <msub>
+        <mi>H</mi>
+        <mrow data-mjx-texclass="ORD">
+          <mi>A</mi>
+          <mi>B</mi>
+        </mrow>
+      </msub>
+      <mo stretchy="false">)</mo>
+    </mrow>
+    <mrow>
+      <mn>1</mn>
+      <mo>−</mo>
+      <msup>
+        <mi>S</mi>
+        <mrow data-mjx-texclass="ORD">
+          <mn>2</mn>
+        </mrow>
+      </msup>
+    </mrow>
+  </mfrac>
+  <mo>,</mo>
+</math></div>
+<p>which is positive when <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>B</mi>
+    </mrow>
+  </msub>
+  <mo>&lt;</mo>
+  <mi>S</mi>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>A</mi>
+    </mrow>
+  </msub>
+</math></span>. A negative <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>B</mi>
+    </mrow>
+  </msub>
+</math></span> alone is not enough unless <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>.</p></div>
+<section class="callout remark" id="remark-rem-mol-bonding"><header><span class="callout-kind">Remark 7.4.1</span> <span class="callout-title">Where the bond comes from</span></header><p> The bonding combination <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ϕ</mi>
     <mi>A</mi>
@@ -2269,7 +3342,7 @@
     <mi>ϕ</mi>
     <mi>B</mi>
   </msub>
-</math></span> has no node between the nuclei and piles electron density there, where the electron is attracted to <em>both</em> protons at once and screens their mutual repulsion. The antibonding combination <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> has no node between the nuclei (Fig. <a class="xref" href="../chapter-07/index.html#chapter-07-fig-3">7.3</a>) and piles electron density there, where the electron is attracted to <em>both</em> protons at once and screens their mutual repulsion. The antibonding combination <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ϕ</mi>
     <mi>A</mi>
@@ -2286,11 +3359,31 @@
   </msub>
 </math></span> does not exist.</p></section>
 <p>This simple two-orbital model already captures the central chemical idea: bonding depends on where electron density sits between nuclei.</p>
-<p>The same result can be obtained without a determinant. In the orthogonal limit <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The same result can be obtained without a determinant, and it is a problem solved before. In the orthogonal limit <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>S</mi>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>, the electronic matrix in the ordered basis <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> write <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+  <mo>≡</mo>
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>A</mi>
+    </mrow>
+  </msub>
+</math></span>, the energy of the electron on one atom, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>β</mi>
+  <mo>≡</mo>
+  <msub>
+    <mi>H</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>A</mi>
+      <mi>B</mi>
+    </mrow>
+  </msub>
+</math></span>, the resonance integral that moves it across. The electronic matrix in the ordered basis <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <msub>
     <mi>ϕ</mi>
@@ -2339,7 +3432,32 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-lcao-simple-matrix">(7.16)</span></div>
-<p>Interchanging <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>This is the two-state matrix of Chapter 1, Eq. <a class="xref" href="../chapter-01/index.html#eq-eq-qm-two-state-h">(1.1)</a>, with the coupling <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>g</mi>
+  <mo>=</mo>
+  <mi>β</mi>
+</math></span> and the two levels at the same energy: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>D</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>, and both shifted by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+</math></span>. Equation <a class="xref" href="../chapter-01/index.html#eq-eq-qm-two-state-energies">(1.3)</a> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>D</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span> gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+  <mo>±</mo>
+  <mo stretchy="false">|</mo>
+  <mi>β</mi>
+  <mo stretchy="false">|</mo>
+</math></span>: the coupling pushes two equal levels apart by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mo stretchy="false">|</mo>
+  <mi>β</mi>
+  <mo stretchy="false">|</mo>
+</math></span>, the smallest distance the levels of Chapter 1 can ever have. Interchanging <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
@@ -2373,14 +3491,50 @@
   <msqrt>
     <mn>2</mn>
   </msqrt>
-</math></span>. Direct matrix diagonalization gives the same energies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. Multiplying out, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>H</mi>
+    <mi>e</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mn>1</mn>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <mo stretchy="false">(</mo>
   <mi>α</mi>
   <mo>+</mo>
   <mi>β</mi>
+  <mo stretchy="false">)</mo>
+  <mo stretchy="false">(</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mn>1</mn>
+  <mo stretchy="false">)</mo>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>H</mi>
+    <mi>e</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mn>1</mn>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <mo stretchy="false">(</mo>
   <mi>α</mi>
   <mo>−</mo>
   <mi>β</mi>
+  <mo stretchy="false">)</mo>
+  <mo stretchy="false">(</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mn>1</mn>
+  <mo stretchy="false">)</mo>
 </math></span>. Thus symmetry predicts the eigenvectors, while the matrix gives their energies. For the teaching values <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>α</mi>
   <mo>=</mo>
@@ -2397,8 +3551,65 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>0.40</mn>
-</math></span>.</p>
-<section class="callout misreading" id="misreading-mis-mol-vnn-once"><header><span class="callout-kind">A common misreading 7.4.1</span><span class="callout-title">Count nuclear repulsion once</span></header><p> The eigenvalues of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. Figure <a class="xref" href="../chapter-07/index.html#chapter-07-fig-4">7.4</a> draws the two atomic levels joining into these two.</p>
+<figure id="chapter-07-fig-4" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch07_fig07_mo_levels_dark.png"><img src="assets/img/ch07_fig07_mo_levels.png" class="diagram own-dark" alt="Two atomic levels become two molecular ones. Left and right: the 1s level of each atom at α=-0.50. Middle: the bonding level α+β=-0.60 with the orbital φA+φB drawn beside it, and the antibonding level α-β=-0.40 with φA-φB and its node, for β=-0.10 and S=0. Thin dashed lines join each atomic level to both molecular ones: each molecular orbital is half on each atom." loading="lazy" style="--figure-width: 85%;"></picture><figcaption>Figure 7.4. Two atomic levels become two molecular ones. Left and right: the
+	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mi>s</mi>
+</math></span> level of each atom at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mn>0.50</mn>
+</math></span>. Middle: the bonding level
+	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+  <mo>+</mo>
+  <mi>β</mi>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mn>0.60</mn>
+</math></span> with the orbital <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ϕ</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> drawn beside it, and the
+	antibonding level <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+  <mo>−</mo>
+  <mi>β</mi>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mn>0.40</mn>
+</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>ϕ</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>−</mo>
+  <msub>
+    <mi>ϕ</mi>
+    <mi>B</mi>
+  </msub>
+</math></span> and its node,
+	for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>β</mi>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mn>0.10</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>S</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>. Thin dashed lines join each atomic level to both
+	molecular ones: each molecular orbital is half on each atom.</figcaption></figure>
+<section class="callout misreading" id="misreading-mis-mol-vnn-once"><header><span class="callout-kind">A common misreading 7.4.1</span> <span class="callout-title">Count nuclear repulsion once</span></header><p> The eigenvalues of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -2426,9 +3637,9 @@
     </mrow>
     <mi>e</mi>
   </msub>
-</math></span>. A nuclear-inclusive potential curve is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. A nuclear-inclusive potential curve is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>U</mi>
+    <mi>V</mi>
     <mi>a</mi>
   </msub>
   <mo stretchy="false">(</mo>
@@ -2441,12 +3652,10 @@
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <msub>
-    <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
-      <mi>e</mi>
-      <mo>,</mo>
-      <mi>a</mi>
+      <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">ℰ</mi>
     </mrow>
+    <mi>a</mi>
   </msub>
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
@@ -2456,7 +3665,7 @@
     </mover>
   </mrow>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <msub>
     <mi>V</mi>
     <mrow data-mjx-texclass="ORD">
@@ -2472,7 +3681,7 @@
     </mover>
   </mrow>
   <mo stretchy="false">)</mo>
-</math></span>. Add <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-pes">(7.4)</a>. Add <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>V</mi>
     <mrow data-mjx-texclass="ORD">
@@ -2482,7 +3691,7 @@
   </msub>
 </math></span> once when forming <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
-    <mi>U</mi>
+    <mi>V</mi>
     <mi>a</mi>
   </msub>
 </math></span>, and do not add it again when comparing molecular energies.</p></section>
@@ -2587,19 +3796,19 @@
   <mo stretchy="false">|</mo>
 </math></span> or <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Λ</mi>
-</math></span></td><td>0</td><td>1</td><td>2</td><td></td></tr><tr><td>one electron</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td>0</td><td>1</td><td>2</td><td>…</td></tr><tr><td>one electron</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>σ</mi>
 </math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>π</mi>
 </math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>δ</mi>
-</math></span></td><td></td></tr><tr><td>whole molecule</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td>…</td></tr><tr><td>whole molecule</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Σ</mi>
 </math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Π</mi>
 </math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
-</math></span></td><td></td></tr><tr><td></td></tr></table></div></div>
+</math></span></td><td>…</td></tr></table></div></div>
 <p>A <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>σ</mi>
 </math></span> orbital is cylindrically symmetric about the axis; a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -2660,15 +3869,15 @@
   <mi>u</mi>
 </math></span> label at all, so that its presence indicates a centrosymmetric molecule.</p>
 <p>At this point the pattern is: symmetry that survives molecular geometry gives the labels that survive molecular physics.</p>
-<section class="callout remark" id="remark-rem-mol-parity-product"><header><span class="callout-kind">Remark 7.5.1</span><span class="callout-title">Orbital parity versus state parity</span></header><p> A subscript <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark" id="remark-rem-mol-parity-product"><header><span class="callout-kind">Remark 7.5.1</span> <span class="callout-title">Orbital parity versus state parity</span></header><p> A subscript <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
 </math></span> on an <em>orbital</em> says that orbital is even. The parity of the whole electronic <em>state</em> is the <em>product</em> over all occupied orbitals. This distinction is easy to lose and it matters: a state built from one odd orbital and one even orbital is odd overall. We use exactly this product rule in Sec. <a class="xref" href="../chapter-07/index.html#sec-7-ionization-several-thresholds">7.5.2</a> and again in Chapter 9.</p></section>
-<p>Since the dipole operator is odd (Chapter 3, Eq. <a class="xref" href="../chapter-03/index.html#eq-eq-am-dipole-odd">(3.38)</a>), Laporte's rule survives intact in centrosymmetric molecules: a one-photon transition must connect <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Since the dipole operator is odd (Chapter 3, Eq. <a class="xref" href="../chapter-03/index.html#eq-eq-am-dipole-odd">(3.47)</a>), Laporte's rule survives intact in centrosymmetric molecules: a one-photon transition must connect <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
 </math></span> to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>u</mi>
 </math></span>. This is the most useful selection rule in the remainder of the book.</p>
-<section class="callout definition" id="definition-def-mol-term"><header><span class="callout-kind">Definition 7.5.1</span><span class="callout-title">Term symbol, linear molecule</span></header><div class="math-block math-block--numbered" id="eq-eq-mol-term"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout definition" id="definition-def-mol-term"><header><span class="callout-kind">Definition 7.5.1</span> <span class="callout-title">Term symbol, linear molecule</span></header><div class="math-block math-block--numbered" id="eq-eq-mol-term"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -2735,7 +3944,7 @@
     <mn>2</mn>
   </msub>
 </math></span></h3>
-<section class="callout example" id="example-ex-mol-co2"><header><span class="callout-kind">Example 7.5.1</span><span class="callout-title">Term symbol of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-mol-co2"><header><span class="callout-kind">Example 7.5.1</span> <span class="callout-title">Term symbol of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi />
     <mn>2</mn>
@@ -2947,7 +4156,7 @@
 <p>A closed-shell ground state — the normal situation for a stable molecule, and convenient: singlet, zero axial angular momentum, even parity. Every transition out of it starts from a clean slate.</p></section>
 <h3 id="sec-7-ionization-several-thresholds"><span class="sec-number">7.5.2</span>Ionization: Several Thresholds</h3>
 <p>In an atom one speaks of “the” ionization energy. A molecule has one for <em>each</em> orbital an electron can be removed from, and each leaves the ion in a different electronic state.</p>
-<section class="callout example" id="example-ex-mol-co2-ions"><header><span class="callout-kind">Example 7.5.2</span><span class="callout-title">The ionic states of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-mol-co2-ions"><header><span class="callout-kind">Example 7.5.2</span> <span class="callout-title">The ionic states of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msubsup>
     <mi />
     <mn>2</mn>
@@ -2955,7 +4164,7 @@
       <mo form="prefix" lspace="0em" rspace="0em">+</mo>
     </mrow>
   </msubsup>
-</math></span></span></header><p> Derive the term symbol of the ion produced by removing one electron from each valence orbital in Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-co2-config">(7.19)</a>.</p>
+</math></span></span></header><p> Remove one electron from each valence orbital of Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-co2-config">(7.19)</a> in turn. Which term symbol does the ion have each time?</p>
 <p class="solution-head">Solution.</p>
 <p>By Theorem <a class="xref" href="../chapter-05/index.html#theorem-thm-me-closed-shell">5.9.1</a>, one hole behaves like one electron. So in every case <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>S</mi>
@@ -2969,7 +4178,7 @@
 </math></span> and the multiplicity is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
 </math></span> — a doublet, always.</p>
-<p>The Greek letter is that of the emptied orbital: a hole in a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The Greek letter is that of the orbital that lost the electron: a hole in a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>π</mi>
 </math></span> orbital gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Λ</mi>
@@ -2985,9 +4194,9 @@
   <mn>0</mn>
 </math></span> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Σ</mi>
-</math></span>). The parity is that of the emptied orbital, since the remaining product loses one factor.</p>
+</math></span>). The parity is that of the same orbital, since the remaining product loses one factor.</p>
 <div class="centered"><div class="table-wrap"><table><tr><td>
-			Orbital emptied</td><td>Ion state</td><td>Threshold (eV)</td><td>Role later</td></tr><tr><td>
+			Electron taken from</td><td>Ion state</td><td>Measured threshold (eV)</td><td>Role later</td></tr><tr><td>
 			<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <msub>
@@ -3068,7 +4277,7 @@
 </math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo>≈</mo>
   <mn>19.4</mn>
-</math></span></td><td>not used</td></tr><tr><td></td></tr></table></div></div>
+</math></span></td><td>not used</td></tr></table></div></div>
 <p>The first row: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <msub>
@@ -3095,7 +4304,11 @@
     <mi mathvariant="normal">Π</mi>
     <mi>g</mi>
   </msub>
-</math></span>.</p></section>
+</math></span>. Every threshold in the table is the onset of its band in a photoelectron spectrum (the adiabatic value). For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+</math></span> the band is wide, and its maximum (the vertical value) lies higher, at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17.59</mn>
+</math></span> eV.</p></section>
 <p>Two consequences shape Chapters 9 to 11.</p>
 <p><strong>Each threshold opens its own continuum.</strong> Above <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>13.78</mn>
@@ -3131,7 +4344,30 @@
       <mo form="prefix" lspace="0em" rspace="0em">+</mo>
     </mrow>
   </msubsup>
-</math></span>. A measurement that records the photoelectron's energy can distinguish them.</p>
+</math></span>. A measurement that records the photoelectron's energy can distinguish them. Figure <a class="xref" href="../chapter-07/index.html#chapter-07-fig-5">7.5</a> shows the thresholds at their energies.</p>
+<figure id="chapter-07-fig-5" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch07_fig05_co2_thresholds_dark.png"><img src="assets/img/ch07_fig05_co2_thresholds.png" class="diagram own-dark" alt="The thresholds of CO2, each labeled by the orbital that has lost one electron (the hole). A hole in a deeper orbital costs more, and each ion state starts a continuum of its own (shaded for X and B). The gray lines between 17 and 18 eV are states of the neutral molecule. They lie below B but far above X. Chapters 9 to 11 give them their names, and then their lifetimes." loading="lazy" style="--figure-width: 80%;"></picture><figcaption>Figure 7.5. The thresholds of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span>, each labeled by the orbital that has lost one
+	electron (the hole). A hole in a deeper orbital costs more, and
+	each ion state starts a continuum of its own (shaded for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span>). The gray
+	lines between <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>17</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>18</mn>
+</math></span> eV are states of the neutral molecule. They lie
+	below <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>B</mi>
+</math></span> but far above <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>X</mi>
+</math></span>. Chapters 9 to 11 give them their names, and then
+	their lifetimes.</figcaption></figure>
 <p><strong>Excited neutral states can lie above a threshold.</strong> Nothing prevents a bound state of the <em>neutral</em> molecule from sitting at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>17.5</mn>
 </math></span> eV, far above the first threshold at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -3169,7 +4405,7 @@
           <mi>e</mi>
         </msub>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <munder>
           <mrow data-mjx-texclass="OP">
             <munder>
@@ -3211,7 +4447,7 @@
           <mi>e</mi>
         </msub>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mfrac>
           <mn>1</mn>
           <mn>2</mn>
@@ -3272,7 +4508,32 @@
     <mi>R</mi>
     <mi>e</mi>
   </msub>
-</math></span> is a minimum — which is exactly why a harmonic approximation is the natural first step at <em>any</em> stable geometry. Defining the force constant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is a minimum — which is exactly why a harmonic approximation is the natural first step at <em>any</em> stable geometry. Two nuclei separate into their center of mass and one relative coordinate, exactly as the proton and the electron did in Chapter 4; the relative motion has the reduced mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>μ</mi>
+  <mo>=</mo>
+  <msub>
+    <mi>M</mi>
+    <mi>A</mi>
+  </msub>
+  <msub>
+    <mi>M</mi>
+    <mi>B</mi>
+  </msub>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>M</mi>
+    <mi>A</mi>
+  </msub>
+  <mo>+</mo>
+  <msub>
+    <mi>M</mi>
+    <mi>B</mi>
+  </msub>
+  <mo stretchy="false">)</mo>
+</math></span>, and its turning is left for Sec. <a class="xref" href="../chapter-07/index.html#sec-7-rotation">7.7</a>. Defining the force constant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>k</mi>
   <mo>=</mo>
   <msup>
@@ -3301,32 +4562,7 @@
       </msub>
     </mrow>
   </msub>
-</math></span>, the nuclear equation becomes Chapter 2's harmonic oscillator with reduced mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
-  <mi>μ</mi>
-  <mo>=</mo>
-  <msub>
-    <mi>M</mi>
-    <mi>A</mi>
-  </msub>
-  <msub>
-    <mi>M</mi>
-    <mi>B</mi>
-  </msub>
-  <mrow data-mjx-texclass="ORD">
-    <mo>/</mo>
-  </mrow>
-  <mo stretchy="false">(</mo>
-  <msub>
-    <mi>M</mi>
-    <mi>A</mi>
-  </msub>
-  <mo>+</mo>
-  <msub>
-    <mi>M</mi>
-    <mi>B</mi>
-  </msub>
-  <mo stretchy="false">)</mo>
-</math></span>, so Theorem <a class="xref" href="../chapter-02/index.html#theorem-thm-ms-ho-spectrum">2.7.2</a> gives</p>
+</math></span>, the nuclear equation for the stretch becomes Chapter 2's harmonic oscillator, so Theorem <a class="xref" href="../chapter-02/index.html#theorem-thm-ms-ho-spectrum">2.9.2</a> gives</p>
 <div class="math-block math-block--numbered" id="eq-eq-mol-vib-levels"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -3416,17 +4652,10 @@
         <mo stretchy="false">)</mo>
         <mo>≡</mo>
         <mfrac>
-          <mrow>
-            <msub>
-              <mi>E</mi>
-              <mi>v</mi>
-            </msub>
-            <mo>−</mo>
-            <msub>
-              <mi>E</mi>
-              <mn>0</mn>
-            </msub>
-          </mrow>
+          <msub>
+            <mi>E</mi>
+            <mi>v</mi>
+          </msub>
           <mrow>
             <mi>h</mi>
             <mi>c</mi>
@@ -3434,7 +4663,12 @@
         </mfrac>
         <mo>≃</mo>
         <msub>
-          <mi>ω</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mover accent="true">
+              <mi>ω</mi>
+              <mo stretchy="false" style="padding-bottom:0.06em">˜</mo>
+            </mover>
+          </mrow>
           <mi>e</mi>
         </msub>
         <mrow data-mjx-texclass="INNER">
@@ -3451,7 +4685,12 @@
         </mrow>
         <mo>−</mo>
         <msub>
-          <mi>ω</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mover accent="true">
+              <mi>ω</mi>
+              <mo stretchy="false" style="padding-bottom:0.06em">˜</mo>
+            </mover>
+          </mrow>
           <mi>e</mi>
         </msub>
         <msub>
@@ -3476,11 +4715,49 @@
         <mo>+</mo>
         <mo>⋯</mo>
         <mo>,</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="2em" />
+        </mstyle>
+        <msub>
+          <mrow data-mjx-texclass="ORD">
+            <mover accent="true">
+              <mi>ω</mi>
+              <mo stretchy="false" style="padding-bottom:0.06em">˜</mo>
+            </mover>
+          </mrow>
+          <mi>e</mi>
+        </msub>
+        <mo>=</mo>
+        <mfrac>
+          <msub>
+            <mi>ω</mi>
+            <mi>e</mi>
+          </msub>
+          <mrow>
+            <mn>2</mn>
+            <mi>π</mi>
+            <mi>c</mi>
+          </mrow>
+        </mfrac>
+        <mo>,</mo>
       </mtd>
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-vib-term-wavenumber">(7.23)</span></div>
-<p>where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>E</mi>
+    <mi>v</mi>
+  </msub>
+</math></span> measured from the minimum of the well. The tilde says cm<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi />
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+</math></span>; tables leave it out and print <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ω</mi>
     <mi>e</mi>
@@ -3494,7 +4771,7 @@
     <mi>x</mi>
     <mi>e</mi>
   </msub>
-</math></span> are now in cm<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> in cm<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi />
     <mrow data-mjx-texclass="ORD">
@@ -3502,7 +4779,12 @@
       <mn>1</mn>
     </mrow>
   </msup>
-</math></span>.</p>
+</math></span>. The number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>x</mi>
+    <mi>e</mi>
+  </msub>
+</math></span> has no unit; the next section shows where it comes from.</p>
 <p>This compact form is useful because spectroscopy gives line positions directly in cm<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi />
@@ -3515,14 +4797,21 @@
   <mi>v</mi>
 </math></span>.</p>
 <h3 id="sec-7-anharmonicity"><span class="sec-number">7.6.2</span>Anharmonicity</h3>
-<figure id="chapter-07-fig-3" class="figure"><img src="assets/img/ch07_fig03_morse.png" class="diagram" alt="The harmonic curve is right where it is fitted and wrong about everything else. It agrees with Morse at the minimum, by construction, and then climbs forever — so it predicts an infinite ladder of equally spaced levels for a bond that in fact breaks after fourteen." loading="lazy" style="--figure-width: 88%;"><figcaption>Figure 7.3. The harmonic curve is right where it is fitted and wrong about
+<figure id="chapter-07-fig-6" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch07_fig03_morse_dark.png"><img src="assets/img/ch07_fig03_morse.png" class="diagram own-dark" alt="The harmonic curve is right where it is fitted and wrong about everything else. It agrees with Morse at the minimum, by construction, and then climbs forever — so it predicts an infinite ladder of equally spaced levels for a bond that in fact breaks. With the H2 values of Example 7.6.1 the Morse curve holds seventeen levels (gray), and they crowd together toward the top." loading="lazy" style="--figure-width: 88%;"></picture><figcaption>Figure 7.6. The harmonic curve is right where it is fitted and wrong about
 	everything else. It agrees with Morse at the minimum, by construction,
 	and then climbs forever — so it predicts an infinite ladder of equally
-	spaced levels for a bond that in fact breaks after fourteen.</figcaption></figure>
-<p>Equal spacing is an artefact of truncating Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-taylor">(7.21)</a> at second order. A real curve flattens toward the dissociation limit, so the true levels crowd together as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+	spaced levels for a bond that in fact breaks. With the H<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> values of
+	Example <a class="xref" href="../chapter-07/index.html#example-ex-mol-h2-vibration">7.6.1</a> the Morse curve holds seventeen levels
+	(gray), and they crowd together toward the top.</figcaption></figure>
+<p>Equal spacing is an artifact of truncating Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-taylor">(7.21)</a> at second order. A real curve flattens toward the dissociation limit (Fig. <a class="xref" href="../chapter-07/index.html#chapter-07-fig-6">7.6</a>), so the true levels crowd together as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>v</mi>
 </math></span> grows and eventually stop.</p>
-<section class="callout definition" id="definition-def-mol-morse"><header><span class="callout-kind">Definition 7.6.1</span><span class="callout-title">Morse potential</span></header><div class="math-block math-block--numbered" id="eq-eq-mol-morse"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout definition" id="definition-def-mol-morse"><header><span class="callout-kind">Definition 7.6.1</span> <span class="callout-title">Morse potential</span></header><div class="math-block math-block--numbered" id="eq-eq-mol-morse"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -3574,7 +4863,7 @@
 </math></span> the well depth measured from the minimum and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
 </math></span> setting the width.</p></section>
-<p>The Morse potential is one of the few anharmonic curves solvable in closed form, and its levels are</p>
+<p>The Morse potential is one of the few anharmonic curves solvable in closed form. Morse found its levels (P. M. Morse, Phys. Rev. <strong>34</strong>, 57 (1929)); we quote them rather than repeat the solution:</p>
 <div class="math-block math-block--numbered" id="eq-eq-mol-morse-levels"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -3685,7 +4974,77 @@
     <mi>x</mi>
     <mi>e</mi>
   </msub>
-</math></span> the <em>anharmonicity constant</em>. The spacing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> the <em>anharmonicity constant</em>. Two parts of it can be checked at once. The first term is Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-vib-levels">(7.22)</a>, because the Morse curve near its minimum is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>D</mi>
+    <mi>e</mi>
+  </msub>
+  <msup>
+    <mi>a</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo stretchy="false">(</mo>
+  <mi>R</mi>
+  <mo>−</mo>
+  <msub>
+    <mi>R</mi>
+    <mi>e</mi>
+  </msub>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span> (Example <a class="xref" href="../chapter-07/index.html#example-ex-mol-h2-vibration">7.6.1</a> expands it), so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>k</mi>
+  <mo>=</mo>
+  <mn>2</mn>
+  <msub>
+    <mi>D</mi>
+    <mi>e</mi>
+  </msub>
+  <msup>
+    <mi>a</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msqrt>
+    <mi>k</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi>μ</mi>
+  </msqrt>
+  <mo>=</mo>
+  <mi>a</mi>
+  <msqrt>
+    <mn>2</mn>
+    <msub>
+      <mi>D</mi>
+      <mi>e</mi>
+    </msub>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi>μ</mi>
+  </msqrt>
+</math></span>. The second term is the correction: it is small while <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi data-mjx-alternate="1">ℏ</mi>
+  <msub>
+    <mi>ω</mi>
+    <mi>e</mi>
+  </msub>
+</math></span> is small compared with the depth <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>D</mi>
+    <mi>e</mi>
+  </msub>
+</math></span>. The spacing <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -3719,9 +5078,40 @@
   <mn>1</mn>
   <mo stretchy="false">)</mo>
   <mo stretchy="false">]</mo>
-</math></span> shrinks linearly with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> shrinks linearly with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>v</mi>
 </math></span> and reaches zero at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>v</mi>
+  <mo>+</mo>
+  <mn>1</mn>
+  <mo>=</mo>
+  <mn>1</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>2</mn>
+  <msub>
+    <mi>x</mi>
+    <mi>e</mi>
+  </msub>
+</math></span>. The last bound level is the largest integer below <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>2</mn>
+  <msub>
+    <mi>x</mi>
+    <mi>e</mi>
+  </msub>
+  <mo>−</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>v</mi>
     <mrow data-mjx-texclass="ORD">
@@ -3738,9 +5128,9 @@
     <mi>x</mi>
     <mi>e</mi>
   </msub>
-</math></span>, the last bound level.</p>
+</math></span> up to one unit.</p>
 <p>The harmonic model is therefore best near the well minimum, while Morse captures the physics that matters near dissociation.</p>
-<section class="callout example" id="example-ex-mol-h2-vibration"><header><span class="callout-kind">Example 7.6.1</span><span class="callout-title">Vibrational parameters of H<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-mol-h2-vibration"><header><span class="callout-kind">Example 7.6.1</span> <span class="callout-title">Vibrational parameters of H<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi />
     <mn>2</mn>
@@ -3983,7 +5373,7 @@
   </msup>
   <mo>=</mo>
   <mn>0.546</mn>
-</math></span> eV.</p>
+</math></span> eV (NIST Chemistry WebBook, from Huber and Herzberg).</p>
 <p>The anharmonicity constant is</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <msub>
@@ -4021,34 +5411,62 @@
   <mn>0.0287</mn>
   <mo>,</mo>
 </math></div>
-<p>so the last level is near <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>2</mn>
+  <msub>
+    <mi>x</mi>
+    <mi>e</mi>
+  </msub>
+  <mo>−</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+  <mo>=</mo>
+  <mn>17.4</mn>
+  <mo>−</mo>
+  <mn>0.5</mn>
+  <mo>=</mo>
+  <mn>16.9</mn>
+</math></span> and the last level is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>v</mi>
     <mrow data-mjx-texclass="ORD">
       <mo data-mjx-texclass="OP" movablelimits="true">max</mo>
     </mrow>
   </msub>
-  <mo>≃</mo>
-  <mn>1</mn>
-  <mrow data-mjx-texclass="ORD">
-    <mo>/</mo>
-  </mrow>
-  <mo stretchy="false">(</mo>
-  <mn>2</mn>
-  <mo>×</mo>
-  <mn>0.0287</mn>
-  <mo stretchy="false">)</mo>
-  <mo>≈</mo>
-  <mn>17</mn>
-</math></span>. H<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo>=</mo>
+  <mn>16</mn>
+</math></span>: the Morse curve holds seventeen vibrational states, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>v</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span> to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>16</mn>
+</math></span>. It is a finite ladder, unlike the harmonic oscillator's infinite one, and the difference is precisely that a real bond can break. The real H<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi />
     <mn>2</mn>
   </msub>
-</math></span> has of order eighteen bound vibrational states — a finite ladder, unlike the harmonic oscillator's infinite one, and the difference is precisely that a real bond can break.</p></section>
+</math></span> curve is not exactly a Morse curve, and it holds fifteen, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>v</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span> to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>14</mn>
+</math></span>.</p></section>
 <h2 id="sec-7-rotation"><span class="sec-number">7.7</span>Rotation</h2>
-<figure id="chapter-07-fig-4" class="figure"><img src="assets/img/ch07_fig04_rotor.png" class="diagram" alt="The one ladder in this book whose rungs are not evenly spaced. EJ=BJ(J+1) spreads as 2BJ, and yet the transitions between neighbours are evenly spaced — which is why a rotational spectrum is a comb of equally separated lines even though the levels are not." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 7.4. The one ladder in this book whose rungs are not evenly spaced.
-	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-07-fig-7" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/ch07_fig04_rotor_dark.png"><img src="assets/img/ch07_fig04_rotor.png" class="diagram own-dark" alt="Left: the harmonic vibrational ladder, all gaps ħω. Right: the rotational ladder EJ=BJ(J+1) opens upward; the gap from J-1 to J is 2BJ, each 2B more than the last. So the transition energies 2B,4B,6B,… are evenly spaced, 2B apart — which is why a rotational spectrum is a comb of equally separated lines even though the levels are not." loading="lazy" style="--figure-width: 80%;"></picture><figcaption>Figure 7.7. Left: the harmonic vibrational ladder, all gaps <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi data-mjx-alternate="1">ℏ</mi>
+  <mi>ω</mi>
+</math></span>.
+	Right: the rotational ladder <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mi>J</mi>
@@ -4061,13 +5479,38 @@
   <mo>+</mo>
   <mn>1</mn>
   <mo stretchy="false">)</mo>
-</math></span> spreads as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> opens upward; the gap from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>J</mi>
+  <mo>−</mo>
+  <mn>1</mn>
+</math></span>
+	to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>J</mi>
+</math></span> is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>B</mi>
   <mi>J</mi>
-</math></span>, and yet the <em>transitions</em> between
-	neighbours are evenly spaced — which is why a rotational spectrum is a
-	comb of equally separated lines even though the levels are not.</figcaption></figure>
+</math></span>, each <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>B</mi>
+</math></span> more than the last. So the <em>transition</em>
+	energies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>B</mi>
+  <mo>,</mo>
+  <mn>4</mn>
+  <mi>B</mi>
+  <mo>,</mo>
+  <mn>6</mn>
+  <mi>B</mi>
+  <mo>,</mo>
+  <mo>…</mo>
+</math></span> are evenly spaced, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mi>B</mi>
+</math></span> apart — which is why a
+	rotational spectrum is a comb of equally separated lines even though the
+	levels are not.</figcaption></figure>
 <p>Hold the bond length fixed at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
@@ -4143,7 +5586,7 @@
     </mrow>
   </msup>
 </math></span> is the operator whose spectrum Chapter 3 obtained from commutators alone (Thm. <a class="xref" href="../chapter-03/index.html#theorem-thm-am-spectrum">3.3.1</a>), so the answer requires no new work:</p>
-<section class="callout theorem" id="theorem-thm-mol-rotor"><header><span class="callout-kind">Theorem 7.7.1</span><span class="callout-title">Rigid rotor spectrum</span></header><div class="math-block math-block--numbered" id="eq-eq-mol-rot-levels"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout theorem" id="theorem-thm-mol-rotor"><header><span class="callout-kind">Theorem 7.7.1</span> <span class="callout-title">Rigid rotor spectrum</span></header><div class="math-block math-block--numbered" id="eq-eq-mol-rot-levels"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -4278,10 +5721,10 @@
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-rot-spacing">(7.28)</span></div>
 <p>growing linearly with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>J</mi>
-</math></span>. A rotational spectrum is therefore a sequence of lines evenly spaced by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> (Fig. <a class="xref" href="../chapter-07/index.html#chapter-07-fig-7">7.7</a>). A rotational spectrum is therefore a sequence of lines evenly spaced by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>B</mi>
-</math></span> — one of the most recognisable patterns in spectroscopy, and the subject of Chapter 8.</p>
+</math></span> — one of the most recognizable patterns in spectroscopy, and the subject of Chapter 8.</p>
 <p>This is one of the most useful practical inversions in spectroscopy: frequency spacing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo accent="false" stretchy="false">→</mo>
   <mi>B</mi>
@@ -4345,7 +5788,7 @@
   <mn>0</mn>
 </math></span> the vibration–rotation coupling constant.</p>
 <p>This single equation explains a common experimental feature: rovibrational lines are not perfectly symmetric around the band origin, because the upper and lower vibrational states have slightly different rotational constants.</p>
-<section class="callout example" id="example-ex-mol-bond-length"><header><span class="callout-kind">Example 7.7.1</span><span class="callout-title">Bond length from a rotational constant</span></header><p> The CO molecule has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-mol-bond-length"><header><span class="callout-kind">Example 7.7.1</span> <span class="callout-title">Bond length from a rotational constant</span></header><p> The CO molecule has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
   <mo>=</mo>
   <mn>1.931</mn>
@@ -4383,8 +5826,11 @@
       <mn>1</mn>
     </mrow>
   </msup>
-  <mo>=</mo>
-  <mn>1.986</mn>
+</math></span>, times <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>h</mi>
+  <mi>c</mi>
+</math></span>, is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.9864</mn>
   <mo>×</mo>
   <msup>
     <mn>10</mn>
@@ -4399,7 +5845,7 @@
   <mo>=</mo>
   <mn>1.931</mn>
   <mo>×</mo>
-  <mn>1.986</mn>
+  <mn>1.9864</mn>
   <mo>×</mo>
   <msup>
     <mn>10</mn>
@@ -4409,7 +5855,7 @@
     </mrow>
   </msup>
   <mo>=</mo>
-  <mn>3.835</mn>
+  <mn>3.8357</mn>
   <mo>×</mo>
   <msup>
     <mn>10</mn>
@@ -4444,7 +5890,7 @@
   <mfrac>
     <mrow>
       <mo stretchy="false">(</mo>
-      <mn>1.055</mn>
+      <mn>1.0546</mn>
       <mo>×</mo>
       <msup>
         <mn>10</mn>
@@ -4463,7 +5909,7 @@
     <mrow>
       <mn>2</mn>
       <mo stretchy="false">(</mo>
-      <mn>3.835</mn>
+      <mn>3.8357</mn>
       <mo>×</mo>
       <msup>
         <mn>10</mn>
@@ -4476,7 +5922,7 @@
     </mrow>
   </mfrac>
   <mo>=</mo>
-  <mn>1.451</mn>
+  <mn>1.4498</mn>
   <mo>×</mo>
   <msup>
     <mn>10</mn>
@@ -4521,7 +5967,7 @@
   <msqrt>
     <mfrac>
       <mrow>
-        <mn>1.451</mn>
+        <mn>1.4498</mn>
         <mo>×</mo>
         <msup>
           <mn>10</mn>
@@ -4545,7 +5991,7 @@
     </mfrac>
   </msqrt>
   <mo>=</mo>
-  <mn>1.129</mn>
+  <mn>1.128</mn>
   <mo>×</mo>
   <msup>
     <mn>10</mn>
@@ -4559,13 +6005,42 @@
     <mi mathvariant="normal">m</mi>
   </mrow>
   <mo>=</mo>
-  <mn>1.129</mn>
+  <mn>1.128</mn>
   <mtext> </mtext>
   <mtext>Å</mtext>
   <mo>,</mo>
 </math></div>
-<p>the accepted value. One measured line spacing gives the geometry of the molecule — among the cleanest inversions in physics.</p></section>
-<section class="callout remark" id="remark-rem-mol-distortion"><header><span class="callout-kind">Remark 7.7.1</span><span class="callout-title">Centrifugal distortion</span></header><p> A real bond stretches as the molecule spins faster, increasing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>the measured bond length of CO (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.1283</mn>
+</math></span> Å, NIST Chemistry WebBook, from Huber and Herzberg). One measured line spacing gives the geometry of the molecule — among the cleanest inversions in physics. (With one figure fewer, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi data-mjx-alternate="1">ℏ</mi>
+  <mo>=</mo>
+  <mn>1.055</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>34</mn>
+    </mrow>
+  </msup>
+</math></span> J s and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>h</mi>
+  <mi>c</mi>
+  <mo>=</mo>
+  <mn>1.986</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>23</mn>
+    </mrow>
+  </msup>
+</math></span> J, the last digit comes out <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.129</mn>
+</math></span>: in an inversion, carry one more figure than the answer needs.)</p></section>
+<section class="callout remark" id="remark-rem-mol-distortion"><header><span class="callout-kind">Remark 7.7.1</span> <span class="callout-title">Centrifugal distortion</span></header><p> A real bond stretches as the molecule spins faster, increasing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>I</mi>
 </math></span> and lowering the levels below Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-rot-levels">(7.27)</a>. The standard correction adds a term <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -4666,7 +6141,74 @@
     <mi>k</mi>
     <mi>c</mi>
   </msub>
-</math></span>. Their displacements obey</p>
+</math></span>. Newton's law for the first mass, with displacements <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+</math></span>, is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+  <msub>
+    <mrow data-mjx-texclass="ORD">
+      <mover>
+        <mi>x</mi>
+        <mo>¨</mo>
+      </mover>
+    </mrow>
+    <mn>1</mn>
+  </msub>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mi>k</mi>
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>−</mo>
+  <msub>
+    <mi>k</mi>
+    <mi>c</mi>
+  </msub>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>−</mo>
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+</math></span>: its wall spring pulls it back, and the joining spring pulls it toward the other mass. The second is the same with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+</math></span> exchanged. Written as one matrix equation for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>x</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+  <mo>=</mo>
+  <mo stretchy="false">(</mo>
+  <msub>
+    <mi>x</mi>
+    <mn>1</mn>
+  </msub>
+  <mo>,</mo>
+  <msub>
+    <mi>x</mi>
+    <mn>2</mn>
+  </msub>
+  <mo stretchy="false">)</mo>
+</math></span>,</p>
 <div class="math-block math-block--numbered" id="eq-eq-mol-two-mass-modes"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -4736,13 +6278,88 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:MOL-two-mass-modes">(7.31)</span></div>
-<p>Symmetry again supplies the eigenvectors. For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Symmetry again supplies the eigenvectors, as it did for the two orbitals of Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-lcao-simple-matrix">(7.16)</a>: the matrix has the same form, equal diagonal and equal off-diagonal entries. Try <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>x</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+  <mo stretchy="false">(</mo>
+  <mi>t</mi>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>u</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+  <mspace width="0.167em" /><mi>cos</mi>
+  <mo data-mjx-texclass="NONE" lspace="0em" rspace="0.167em">⁡</mo>
+  <mi>ω</mi>
+  <mi>t</mi>
+</math></span>; then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+  <msup>
+    <mi>ω</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>u</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span> must equal the matrix times <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>u</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span>. For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>u</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+  <mo>=</mo>
   <mo stretchy="false">(</mo>
   <mn>1</mn>
   <mo>,</mo>
   <mn>1</mn>
   <mo stretchy="false">)</mo>
-</math></span> the joining spring is not stretched and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> the matrix gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">(</mo>
+  <mi>k</mi>
+  <mo>+</mo>
+  <msub>
+    <mi>k</mi>
+    <mi>c</mi>
+  </msub>
+  <mo>−</mo>
+  <msub>
+    <mi>k</mi>
+    <mi>c</mi>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <mo stretchy="false">(</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mn>1</mn>
+  <mo stretchy="false">)</mo>
+  <mo>=</mo>
+  <mi>k</mi>
+  <mo stretchy="false">(</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mn>1</mn>
+  <mo stretchy="false">)</mo>
+</math></span>: the joining spring is not stretched, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ω</mi>
     <mi>s</mi>
@@ -4755,14 +6372,30 @@
     </mrow>
     <mi>m</mi>
   </msqrt>
-</math></span>; for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>1</mn>
   <mo>,</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
   <mo stretchy="false">)</mo>
-</math></span> it is stretched twice and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> it gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">(</mo>
+  <mi>k</mi>
+  <mo>+</mo>
+  <mn>2</mn>
+  <msub>
+    <mi>k</mi>
+    <mi>c</mi>
+  </msub>
+  <mo stretchy="false">)</mo>
+  <mo stretchy="false">(</mo>
+  <mn>1</mn>
+  <mo>,</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mn>1</mn>
+  <mo stretchy="false">)</mo>
+</math></span>: the joining spring is stretched from both ends, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ω</mi>
     <mi>a</mi>
@@ -4816,7 +6449,7 @@
   <mo stretchy="false">(</mo>
   <mn>3</mn>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <mn>5</mn>
   <mo>=</mo>
   <mn>4</mn>
@@ -4846,8 +6479,36 @@
     <mi>ν</mi>
     <mn>3</mn>
   </msub>
-</math></span></td><td>antisymmetric stretch</td><td>2349</td><td>1</td></tr><tr><td></td></tr></table></div></div>
-<p>The bend counts twice — it can occur in either of two perpendicular planes — which is how three entries make four modes.</p>
+</math></span></td><td>antisymmetric stretch</td><td>2349</td><td>1</td></tr></table></div></div>
+<p>The bend counts twice — it can occur in either of two perpendicular planes — which is how three entries make four modes. The wavenumbers are measured values (NIST CCCBDB), except that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1333</mn>
+</math></span> cm<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi />
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+</math></span> is the symmetric stretch with its Fermi resonance with the bend overtone <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <msub>
+    <mi>ν</mi>
+    <mn>2</mn>
+  </msub>
+</math></span> removed: the spectrum shows the pair <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1285</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1388</mn>
+</math></span> cm<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi />
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+</math></span> instead (V. Rodriguez-Garcia <em>et al.</em>, J. Chem. Phys. <strong>126</strong>, 124303 (2007)). The two stretches follow from the two-mass calculation with one mass more: three masses on a line, joined by two springs, which is the project of Chapter 8.</p>
 <h2 id="sec-7-symmetry-workflow-for-molecular-spectroscopy"><span class="sec-number">7.9</span>Symmetry Workflow for Molecular Spectroscopy</h2>
 <p>For learning spectroscopy, symmetry is most useful when used as a procedure. For a linear molecule:</p>
 <ol><li><p>Assign geometry and symmetry (for CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -4908,7 +6569,7 @@
       <mo form="prefix" lspace="0em" rspace="0em">+</mo>
     </mrow>
   </msubsup>
-</math></span></td><td>active</td><td>inactive</td></tr><tr><td></td></tr></table></div></div>
+</math></span></td><td>active</td><td>inactive</td></tr></table></div></div>
 <p>This pattern is the practical content of the mutual-exclusion rule for centrosymmetric molecules, developed in detail in Chapter 8.</p>
 <h2 id="sec-7-the-three-energy-scales"><span class="sec-number">7.10</span>The Three Energy Scales</h2>
 <p>The most useful thing to carry out of this chapter is the hierarchy of the three ladders. Order-of-magnitude, for a small molecule:</p>
@@ -4932,11 +6593,26 @@
       <mn>3</mn>
     </mrow>
   </msup>
-</math></span> eV</td><td>microwave</td><td>picoseconds</td></tr><tr><td></td></tr></table></div></div>
+</math></span> eV</td><td>microwave</td><td>picoseconds</td></tr></table></div></div>
 <p>The separations are factors of roughly a hundred, and they have two consequences. They make spectroscopy possible: each motion can be excited and observed nearly independently. And they justify Born–Oppenheimer itself — the electrons respond a hundred times faster than the nuclei, so they adjust essentially instantaneously.</p>
-<p>The timescale column matters in its own right. A pulse of a few femtoseconds — the XUV pulse of Chapter 6 — is <em>fast compared with nuclear motion</em>. During such a pulse the molecule has no time to change shape. That observation licenses the fixed-nuclei treatment used in Chapter 11, and it is why the vibrational structure developed here can be set aside there.</p>
+<p>The timescale column matters in its own right. A pulse of a few femtoseconds — the XUV pulse of Chapter 6 — is <em>fast compared with nuclear motion</em>. During such a pulse the molecule has almost no time to change shape. That argument covers the excitation step and nothing after it. The three vibrations of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span> in Sec. <a class="xref" href="../chapter-07/index.html#sec-7-polyatomic-molecules-normal-modes">7.8</a> have periods of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>14</mn>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>25</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>50</mn>
+</math></span> fs, while the Rydberg states of Chapter 11 live from about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>16</mn>
+</math></span> fs to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>16</mn>
+</math></span> ps, so in most of them the nuclei move many times before the state decays. The fixed nuclei of Chapter 11 are therefore an <em>assumption</em> of that model, not a consequence of the short pulse.</p>
 <h3 id="sec-7-first-pass-self-checks">First-pass self-checks</h3>
-<figure id="chapter-07-fig-5" class="figure"><img src="assets/img/learn_two_masses.png" class="diagram" alt="Two equal masses joined by one spring and anchored to nothing. The arrows are the eigenvectors of the stated force-constant matrix and the frequencies are the square roots of its eigenvalues, both computed rather than asserted. The symmetric eigenvector has eigenvalue zero: it moves the pair without stretching the spring, so it is a translation and not a vibration at all. Only the antisymmetric one, at =2, is a normal mode of internal motion. This is where the 3N-6 count comes from — anchor the masses, as Self-check 3 does with k=1 and kc=0.5, and the zero mode is replaced by =1." loading="lazy" style="--figure-width: 88%;"><figcaption>Figure 7.5. Two equal masses joined by one spring and anchored to nothing.
+<figure id="chapter-07-fig-8" class="figure"><picture><source media="screen and (prefers-color-scheme: dark)" srcset="assets/img/learn_two_masses_dark.png"><img src="assets/img/learn_two_masses.png" class="diagram own-dark" alt="A pair of equal masses joined by one spring and anchored to nothing. The arrows are the eigenvectors of the stated force-constant matrix and the frequencies are the square roots of its eigenvalues, both computed rather than asserted. The symmetric eigenvector has eigenvalue zero: it moves the pair without stretching the spring, so it is a translation and not a vibration at all. Only the antisymmetric one, at ω=2, is a normal mode of internal motion. This is where the 3N-6 count comes from — anchor the masses, as Self-check 3 does with k=1 and kc=0.5, and the zero mode is replaced by ω=1." loading="lazy" style="--figure-width: 88%;"></picture><figcaption>Figure 7.8. A pair of equal masses joined by one spring and anchored to nothing.
 	The arrows are the eigenvectors of the stated force-constant matrix and
 	the frequencies are the square roots of its eigenvalues, both computed
 	rather than asserted. The symmetric eigenvector has eigenvalue zero: it
@@ -4971,7 +6647,7 @@
   <mo>=</mo>
   <mn>1</mn>
 </math></span>.</figcaption></figure>
-<section class="callout example" id="example-ex-mol-selfcheck-lcao"><header><span class="callout-kind">Example 7.10.1</span><span class="callout-title">Self-check 1: LCAO by matrix and symmetry</span></header><p> For the teaching matrix in Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-lcao-simple-matrix">(7.16)</a>, take <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-mol-selfcheck-lcao"><header><span class="callout-kind">Example 7.10.1</span> <span class="callout-title">Self-check 1: LCAO by matrix and symmetry</span></header><p> For the teaching matrix in Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-lcao-simple-matrix">(7.16)</a>, take <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>α</mi>
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -5039,7 +6715,7 @@
 </math></span>. Independently, exchange symmetry permits only the same symmetric and antisymmetric combinations. The negative <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>β</mi>
 </math></span> puts the symmetric, bonding combination lower.</p></section>
-<section class="callout example" id="example-ex-mol-selfcheck-vnn"><header><span class="callout-kind">Example 7.10.2</span><span class="callout-title">Self-check 2: count <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-mol-selfcheck-vnn"><header><span class="callout-kind">Example 7.10.2</span> <span class="callout-title">Self-check 2: count <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>V</mi>
     <mrow data-mjx-texclass="ORD">
@@ -5068,7 +6744,7 @@
   <mn>0.30</mn>
 </math></span> in the same energy unit. What point lies on the molecular potential curve?</p>
 <p class="solution-head">Solution.</p>
-<p>By Remark <a class="xref" href="../chapter-07/index.html#misreading-mis-mol-vnn-once">7.4.1</a>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>By Misreading <a class="xref" href="../chapter-07/index.html#misreading-mis-mol-vnn-once">7.4.1</a>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>U</mi>
   <mo>=</mo>
   <msub>
@@ -5095,7 +6771,7 @@
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>0.60</mn>
 </math></span> would add the same nuclear repulsion twice. Writing the two terms before inserting numbers is the safest check.</p></section>
-<section class="callout example" id="example-ex-mol-selfcheck-modes"><header><span class="callout-kind">Example 7.10.3</span><span class="callout-title">Self-check 3: two masses become two modes</span></header><p> Set <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example" id="example-ex-mol-selfcheck-modes"><header><span class="callout-kind">Example 7.10.3</span> <span class="callout-title">Self-check 3: two masses become two modes</span></header><p> Set <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>m</mi>
   <mo>=</mo>
   <mn>1</mn>
@@ -5174,9 +6850,9 @@
     <mn>2</mn>
   </msqrt>
   <mi data-mjx-alternate="1">ℏ</mi>
-</math></span>; the many-mass version is the phonon calculation.</p></section>
+</math></span>; the many-mass version is the phonon calculation. Take the walls away and the symmetric mode has zero frequency: the pair moves without stretching the spring, a translation and not a vibration (Fig. <a class="xref" href="../chapter-07/index.html#chapter-07-fig-8">7.8</a>). That is why the translations are subtracted in Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-mode-count">(7.30)</a>.</p></section>
 <h2 id="sec-7-summary"><span class="sec-number">7.11</span>Summary</h2>
-<ul><li><p>The molecular Hamiltonian is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ul><li><p>The molecular Hamiltonian is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -5224,7 +6900,7 @@
     </mover>
   </mrow>
   <mo stretchy="false">)</mo>
-</math></span>, with the nuclear positions entering <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, with the nuclear positions entering <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -5243,7 +6919,7 @@
     <mi>M</mi>
     <mi>A</mi>
   </msub>
-</math></span>. The nuclei then move on a single potential energy surface.</p></li><li><p>LCAO for a homonuclear diatomic gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. The nuclei then move on a single potential energy surface.</p></li><li><p>LCAO for a homonuclear diatomic gives <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mrow data-mjx-texclass="ORD">
@@ -5276,7 +6952,7 @@
   <mo>±</mo>
   <mi>S</mi>
   <mo stretchy="false">)</mo>
-</math></span> (Thm. <a class="xref" href="../chapter-07/index.html#theorem-thm-mol-lcao">7.4.1</a>); the bonding combination has no node between the nuclei.</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> (Thm. <a class="xref" href="../chapter-07/index.html#theorem-thm-mol-lcao">7.4.1</a>); the bonding combination has no node between the nuclei.</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>l</mi>
 </math></span> is not a good quantum number in a molecule. Linear molecules retain <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Λ</mi>
@@ -5434,7 +7110,7 @@
     </mrow>
     <mi>μ</mi>
   </msqrt>
-</math></span>; anharmonicity (Morse) crowds the levels and makes the ladder finite. In spectroscopic units this becomes <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>; anharmonicity (Morse) crowds the levels and makes the ladder finite. In spectroscopic units this becomes <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>G</mi>
@@ -5446,7 +7122,12 @@
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <msub>
-    <mi>ω</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>ω</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">˜</mo>
+      </mover>
+    </mrow>
     <mi>e</mi>
   </msub>
   <mo stretchy="false">(</mo>
@@ -5459,9 +7140,14 @@
     </mfrac>
   </mstyle>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <msub>
-    <mi>ω</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mover accent="true">
+        <mi>ω</mi>
+        <mo stretchy="false" style="padding-bottom:0.06em">˜</mo>
+      </mover>
+    </mrow>
     <mi>e</mi>
   </msub>
   <msub>
@@ -5483,7 +7169,7 @@
   </msup>
   <mo>+</mo>
   <mo>⋯</mo>
-</math></span>.</p></li><li><p>Rotation is Chapter 3's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></li><li><p>Rotation is Chapter 3's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -5574,7 +7260,13 @@
   <mo>≫</mo>
 </math></span> vibrational <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo>≫</mo>
-</math></span> rotational by factors of about a hundred. A few-femtosecond pulse is fast compared with nuclear motion, which licenses fixed nuclei in Chapter 11.</p></li></ul>
+</math></span> rotational by factors of about a hundred. A few-femtosecond pulse is fast compared with nuclear motion, but the resonances of Chapter 11 outlive many vibrations: fixed nuclei are an assumption there.</p></li></ul>
+<p>The molecule now has its levels: electronic curves, a vibrational ladder on each, a rotational ladder on each rung, and the thresholds of CO<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msub>
+    <mi />
+    <mn>2</mn>
+  </msub>
+</math></span>. A level scheme is not yet a spectrum. Which transitions between these levels does light make, and how strong are they?</p>
 <h2 id="sec-7-exercises"><span class="sec-number">7.12</span>Exercises</h2>
 <ol><li><p><strong>The Born–Oppenheimer terms.</strong> Carry out Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-kn-action">(7.7)</a> yourself and identify which term survives in Def. <a class="xref" href="../chapter-07/index.html#definition-def-mol-bo">7.3.2</a>. Explain in two sentences why the neglected terms carry <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
@@ -5960,7 +7652,7 @@
     <mi>ω</mi>
     <mi>e</mi>
   </msub>
-</math></span> — the hierarchy of Sec. <a class="xref" href="../chapter-07/index.html#sec-7-the-three-energy-scales">7.10</a> for a real molecule.</p></li><li><p><strong>On the computer.</strong> Solve the nuclear radial equation with the solver from Chapter 2, changing only the potential and the mass. Report the lowest six vibrational energies.</p></li><li><p><strong>On the computer.</strong> Plot the six levels as horizontal lines inside the Morse curve. Fit <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> — the hierarchy of Sec. <a class="xref" href="../chapter-07/index.html#sec-7-the-three-energy-scales">7.10</a> for a real molecule.</p></li><li><p><strong>On the computer.</strong> Solve the nuclear radial equation with the solver from Chapter 2, changing only the potential and the mass. Report the lowest six vibrational energies.</p></li><li><p><strong>On the computer.</strong> Plot the six levels as horizontal lines inside the Morse curve. Fit <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>E</mi>
     <mi>v</mi>
@@ -5981,7 +7673,7 @@
     </mfrac>
   </mstyle>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <mi data-mjx-alternate="1">ℏ</mi>
   <msub>
     <mi>ω</mi>
@@ -6006,7 +7698,7 @@
       <mn>2</mn>
     </mrow>
   </msup>
-</math></span> to your numbers and compare <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> to your numbers and compare <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ω</mi>
     <mi>e</mi>
@@ -6073,16 +7765,30 @@
 </math></span> increases, while Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-vib-levels">(7.22)</a> says they should be equal. Point at the step in Eq. <a class="xref" href="../chapter-07/index.html#eq-eq-mol-taylor">(7.21)</a> responsible, and say what physical fact about a real bond the harmonic approximation throws away.</p>
     <nav class="chapter-nav" aria-label="Chapter navigation">
       <a href="../chapter-06/index.html">Previous: Time-Dependent Potentials and Light–Matter Interaction</a>
-      <a href="../../toc.html">Contents</a>
+      <a href="../../../../../courses/direct-method/index.html#course-contents">All chapters</a>
       <a href="../chapter-08/index.html">Next: Rotational and Vibrational Spectroscopy</a>
     </nav>
   </article>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <p class="site-footer-notice"><strong>Under development.</strong> These notes are a working draft and have not been fully checked. Concepts, derivations, worked solutions and numerical values may contain errors, so read them critically and verify anything you rely on.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

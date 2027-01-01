@@ -1,89 +1,64 @@
 /* ==========================================================================
-   Group website — stylesheet
-
-   The tokens, the typeface and the dark palette are the ones the course sites
-   already use, on purpose: a reader who follows a link from here into a set of
-   lecture notes should not feel they have left. What is new here is layout —
-   a hub has cards, a people grid, a publication list and a CV timeline, none
-   of which a book needs.
+   Group website: stylesheet
 
    The rules the design holds to:
-     1. One accent, used sparingly. Colour marks a link or a state; it is
-        never decoration.
-     2. Nothing moves that the reader did not ask to move.
-     3. Every measurement comes from the type. Spacing is in rem so a reader
-        who enlarges their text gets a page that grows with it, not one that
-        breaks.
-     4. Both themes are first-class. Neither is an inverted afterthought.
+     1. The pages are plain; the colour comes from the physics pictures. The
+        one accent, blue, marks a link or a state and is never decoration.
+     2. Nothing moves that the reader did not point at. No buttons: a thing
+        that leads somewhere is a tile, and it wakes up under the pointer.
+     3. Spacing is in rem, so a reader who enlarges the text gets a page that
+        grows with it.
+     4. Both themes are first-class.
+     5. Small and all at once: every course in one screen of a laptop, every
+        block on the left edge of the header.
+     6. One scale of type: page title 40 px, section 24, tile 17, chapter 15.5,
+        text 17.
    ========================================================================== */
 
 :root {
-  /* Ink and paper. The paper is a shade off white and the ink stops short of
-     black: black on #ffffff is the highest contrast a screen can make, and
-     over a long read that is a cost, not a virtue. */
-  --ink: #1d1d1f;
-  --ink-soft: #55555b;
-  --muted: #64646b;
-  --line: #dedee3;
-  --line-strong: #bcbcc4;
+  --ink: #0f1318;
+  --ink-soft: #3b434d;
+  --muted: #48515c;
+  --line: #e2e5e9;
+  --line-strong: #7b8490;
   --paper: #ffffff;
-  --wash: #f5f5f7;
+  --tile: #f5f5f7;
   --on-accent: #ffffff;
+  --accent: #084f9e;
+  --warn: #8a2a12;
 
-  --accent: #0066cc;
-  --accent-soft: #eef6ff;
-  --accent-line: #b7d5f0;
+  /* The dark ground of the pictures, the same in both themes. */
+  --night: #05070a;
 
-  --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
-  --serif: "Source Serif 4", Charter, "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --sans: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
 
-  /* One page width for everything wide, one for prose. Cards, headers and
-     footers share the first; a paragraph never exceeds the second, because a
-     72-character line is where reading speed stops improving. */
-  --page: 82rem;
-  --prose: 41rem;
+  --page: 84rem;
+  --prose: 42rem;
+  --gutter: max(clamp(1.25rem, 3vw, 2.5rem), calc((100% - var(--page)) / 2));
 
-  /* --- Title scale. Three steps, and the step says where you are. ---------
-     There were four page-title sizes before this, each written as its own
-     clamp() in a different part of the file, and they had drifted: a section
-     index came out at 52px against a course page's 75px, so the index of a
-     thing looked less important than one item inside it. Size is the only
-     signal a reader gets for depth before they have read a word, so it has to
-     be spent deliberately.
+  --title-page: clamp(2rem, 1.6rem + 1.2vw, 2.5rem);
+  --title-section: 1.5rem;
 
-       --title-site     the home page, and nothing else
-       --title-page     anything you navigate to: Courses, Research, Group,
-                        Publications, the CV, a course, a project
-       --title-section  a heading within a page
-
-     Change a step here and every page that uses it moves together. */
-  --title-site: clamp(3rem, 6vw, 5.25rem);
-  --title-page: clamp(2.5rem, 5.2vw, 4.75rem);
-  --title-section: clamp(1.6rem, 1.2rem + 1.4vw, 2.1rem);
-
-  --radius: 22px;
-  --radius-sm: 8px;
+  --band: clamp(2.25rem, 4vw, 3.25rem);
+  --gap: 1rem;
+  --round: 0.75rem;
 
   color-scheme: light dark;
 }
 
-/* screen, not all: a reader whose machine is in dark mode still prints onto
-   white paper. Print keeps the light palette (see the print rules at the end). */
 @media screen and (prefers-color-scheme: dark) {
   :root {
-    --ink: #e4e7ec;
-    --ink-soft: #b3bac5;
-    --muted: #a3a9b4;
-    --line: #272c34;
-    --line-strong: #39404b;
-    --paper: #14161a;
-    --wash: #1b1e24;
-    --on-accent: #0b0e11;
-
-    --accent: #71bec4;
-    --accent-soft: #14292c;
-    --accent-line: #2b555a;
+    --ink: #eceff3;
+    --ink-soft: #c3cad3;
+    --muted: #aab2bd;
+    --line: #262b32;
+    --line-strong: #6f7985;
+    --paper: #0d1014;
+    --tile: #191d23;
+    --on-accent: #06101c;
+    --accent: #8fc1f7;
+    --warn: #ffb59c;
   }
 }
 
@@ -159,71 +134,48 @@ math {
 
 /* ----------------------------------------------------------------- type -- */
 
-/* One family, two axes (weight 300–700, optical size 8–60), split by script so
-   a page of English pulls the latin file and nothing else. font-display: swap
-   means text is readable in the fallback from the first paint. */
-
+/* Instrument Sans, SIL Open Font License (assets/fonts/instrument-sans-LICENSE.txt). */
 @font-face {
-  font-family: "Source Serif 4";
-  font-style: italic;
-  font-weight: 300 700;
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400 700;
   font-display: swap;
-  src: url("../fonts/source-serif-4-latin-italic.woff2") format("woff2");
+  src: url("../fonts/instrument-sans-latin.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: "Source Serif 4";
+  font-family: "Instrument Sans";
   font-style: normal;
-  font-weight: 300 700;
+  font-weight: 400 700;
   font-display: swap;
-  src: url("../fonts/source-serif-4-latin-roman.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: "Source Serif 4";
-  font-style: italic;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-latin-ext-italic.woff2") format("woff2");
+  src: url("../fonts/instrument-sans-latin-ext.woff2") format("woff2");
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "Source Serif 4";
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-latin-ext-roman.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: "Source Serif 4";
-  font-style: italic;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-greek-italic.woff2") format("woff2");
-  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
-}
-@font-face {
-  font-family: "Source Serif 4";
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url("../fonts/source-serif-4-greek-roman.woff2") format("woff2");
-  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
 }
 
-/* -------------------------------------------------------------- reset ---- */
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/instrument-sans-latin-italic.woff2") format("woff2");
+}
+
+/* --------------------------------------------------------------- basics -- */
 
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;   /* the sticky header, so an anchor is not hidden */
+  scroll-padding-top: 4.5rem;
 }
+
+/* A soft cross-fade from page to page, in browsers that know how. */
+@view-transition { navigation: auto; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  @view-transition { navigation: none; }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
@@ -237,33 +189,30 @@ body {
   font-family: var(--sans);
   font-size: 1.0625rem;
   line-height: 1.65;
-  font-variant-numeric: oldstyle-nums proportional-nums;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
 
 h1, h2, h3, h4 {
-  font-family: var(--sans);
   font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.011em;
+  line-height: 1.15;
+  letter-spacing: -0.018em;
   margin: 0;
   text-wrap: balance;
 }
+h1 { font-size: var(--title-page); line-height: 1.08; letter-spacing: -0.03em; }
+h2 { font-size: var(--title-section); letter-spacing: -0.02em; }
+h3 { font-size: 1.2rem; }
 
 p { margin: 0 0 1em; }
 p:last-child { margin-bottom: 0; }
 
-a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 a:hover { text-decoration-thickness: 2px; }
 
 img { max-width: 100%; height: auto; }
 
-:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-  border-radius: 3px;
-}
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
 code, kbd, pre { font-family: var(--mono); font-size: 0.9em; }
 
@@ -275,17 +224,12 @@ code, kbd, pre { font-family: var(--mono); font-size: 0.9em; }
   color: var(--on-accent);
   padding: 0.6rem 1rem;
   z-index: 100;
-  border-radius: 0 0 var(--radius-sm) 0;
 }
-.skip-link:focus {
-  left: 0;
-  /* SC 2.5.5 Target Size, once it is on screen. */
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-}
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-/* ------------------------------------------------------------- header ---- */
+.skip-link:focus { left: 0; display: inline-flex; align-items: center; min-height: 44px; }
+
+/* --------------------------------------------------------------- header -- */
 
 .site-header {
   position: sticky;
@@ -295,1294 +239,512 @@ code, kbd, pre { font-family: var(--mono); font-size: 0.9em; }
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem 2rem;
-  padding: 0.85rem clamp(1rem, 4vw, 2.5rem);
+  gap: 0 2rem;
+  padding: 0.2rem var(--gutter);
   background: color-mix(in srgb, var(--paper) 88%, transparent);
-  backdrop-filter: saturate(180%) blur(12px);
-  border-bottom: 1px solid var(--line);
+  backdrop-filter: saturate(180%) blur(18px);
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
-  /* SC 2.5.5 Target Size. */
   min-height: 44px;
-  gap: 0.6rem;
+  gap: 0.55rem;
   color: var(--ink);
   text-decoration: none;
   font-weight: 600;
-  font-size: 1.05rem;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
 }
-.brand-mark { width: 1.6rem; height: 1.6rem; flex: none; }
+.brand-mark { width: 1.45rem; height: 1.45rem; flex: none; }
 
-.top-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 0.35rem;
-  font-family: var(--sans);
-  font-size: 0.875rem;
-}
+.top-nav { display: flex; flex-wrap: wrap; margin-right: -0.9rem; font-size: 0.92rem; }
 .top-nav a {
-  color: var(--ink-soft);
-  text-decoration: none;
-  /* SC 2.5.5 Target Size: 44px minimum, bought with padding so the header
-     keeps its height and the pills keep their shape. */
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  padding: 0.35rem 0.85rem;
-  border-radius: 999px;
+  padding-inline: 0.9rem;
+  color: var(--ink-soft);
+  text-decoration: none;
   white-space: nowrap;
 }
-.top-nav a:hover { color: var(--ink); background: var(--wash); }
+.top-nav a:hover { color: var(--accent); }
 .top-nav a[aria-current="page"] {
-  color: var(--accent);
-  background: var(--accent-soft);
+  color: var(--ink);
   font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.5em;
+}
+/* On a phone the six words share one line under the name. */
+@media (max-width: 48rem) {
+  .top-nav { margin-inline: -1.1vw; font-size: clamp(0.8rem, 3.45vw, 0.95rem); }
+  .top-nav a { padding-inline: 1.1vw; }
 }
 
-/* --------------------------------------------------------------- main ---- */
+/* ----------------------------------------------------------------- page -- */
 
-main {
-  max-width: var(--page);
-  margin: 0 auto;
-  padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1rem, 4vw, 2.5rem) 5rem;
-}
+/* Every block of a page stands in the column of the header, on its left edge. */
+main { padding: 0 0 var(--band); }
+main > * { margin-inline: var(--gutter); }
 
-.page-head { margin-bottom: 2.5rem; }
-.page-head h1 { font-size: clamp(2rem, 4.5vw, 2.9rem); }
+.page-head { padding-top: clamp(1.25rem, 2.5vw, 2rem); margin-bottom: clamp(1.25rem, 2.5vw, 2rem); }
+.kicker { color: var(--muted); margin: 0 0 0.35rem; }
+.lede { font-size: 1.1875rem; line-height: 1.5; color: var(--ink-soft); max-width: 46rem; margin: 0.6rem 0 0; text-wrap: pretty; }
+/* Title and line in one row, where the height belongs to what follows. */
+.page-head-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.5rem; padding-top: 0.5rem; margin-bottom: 0.75rem; }
+.page-head-line .lede { margin: 0; font-size: 1.0625rem; }
 
-.kicker {
-  font-family: var(--sans);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin: 0 0 0.7rem;
-}
+.section { margin-top: var(--band); }
+.section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; min-height: 44px; margin-bottom: 0.4rem; }
 
-/* A page whose kicker and title were the same word now has one heading doing
-   both jobs, so it takes the kicker's voice at a size that can head a page.
-   Bigger than a kicker, and with the letter-spacing eased off -- tracking set
-   for 12px reads as gappy at 30. */
-.page-head h1.kicker-title {
-  font-family: var(--sans);
-  font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2rem);
-  font-weight: 600;
-  letter-spacing: 0.055em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin: 0;
-}
+.empty, .notice { color: var(--muted); }
 
-.lede {
-  font-size: 1.2rem;
-  line-height: 1.55;
-  color: var(--ink-soft);
-  max-width: var(--prose);
-  margin: 1rem 0 0;
-  text-wrap: pretty;
-}
+/* The state of a course's notes. The words carry the meaning, not the colour. */
+.status { color: var(--warn); }
 
-.empty, .notice, .section-note {
-  font-family: var(--sans);
-  font-size: 0.9rem;
-  color: var(--muted);
-}
-.notice {
-  background: var(--wash);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  padding: 0.8rem 1rem;
-}
-
-/* A group of courses on the Courses page, with the heading that says what the
-   group is for. The descriptive line is muted: it orients a reader who is
-   scanning, and must not compete with the course titles under it. */
-.course-group { margin: 2.5rem 0 0; }
-.course-group:first-of-type { margin-top: 1.5rem; }
-.course-group > h2 { margin: 0 0 0.25rem; }
-.course-group-text {
-  max-width: var(--prose);
-  margin: 0 0 1.25rem;
-  font-family: var(--sans);
-  font-size: 0.95rem;
-  color: var(--muted);
-  text-wrap: pretty;
-}
-
-/* The development warning on a course card and at the head of a course page.
-   Red and bold, because it is the one line on these pages that a reader has to
-   register before trusting anything else, and it used to be the tail of a
-   sentence of grey description -- where it read as a detail rather than a
-   warning.
-
-   #991b1b measures 8.2:1 on white and #f2a0a0 8.9:1 on the dark paper, so the
-   colour clears AAA and is not carrying the meaning on its own: the wording
-   says "under development" in as many words, for anyone who cannot see the
-   red at all. */
-.course-notice {
-  margin: 0 0 0.5rem;
-  font-family: var(--sans);
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: #991b1b;
-  text-wrap: pretty;
-}
-@media screen and (prefers-color-scheme: dark) {
-  .course-notice { color: #f2a0a0; }
-}
-
-.back {
-  margin-top: 3.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
-  font-family: var(--sans);
-  font-size: 0.9rem;
-}
-.back a { text-decoration: none; }
-.back a:hover { text-decoration: underline; }
-
-/* --------------------------------------------------------------- hero ---- */
-
-.hero {
-  margin-bottom: clamp(2.75rem, 6vw, 4.25rem);
-  max-width: 52rem;
-}
-
-/* One interval between the bands of the home page. They used to be spaced by
-   whichever margin each component happened to carry, which left the gaps
-   subtly unequal down the page. */
-.home-section + .home-section,
-.cards + .home-section,
-.home-section + .prose,
-.cards + .prose { margin-top: clamp(2.75rem, 6vw, 4.25rem); }
-
-/* A quiet rule above each band, so the page reads as a sequence of sections
-   rather than one long scroll. */
-.home-section > h2, .home-prose > h2 {
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--line);
-}
-.hero h1 {
-  font-size: var(--title-site);
-  line-height: 1.08;
-  margin-bottom: 0;
-}
-.hero .lede { font-size: clamp(1.15rem, 2.1vw, 1.35rem); }
-
-.hero-with-portrait {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: clamp(1.5rem, 4vw, 3rem);
+.back { margin-top: var(--band); }
+.back a, .section-head a, .notice a, .person-links a, .pub-links a {
+  display: inline-flex;
   align-items: center;
-  max-width: none;
-}
-.hero-portrait {
-  width: clamp(9rem, 18vw, 14rem);
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: var(--radius);
-  border: 1px solid var(--line);
-}
-@media (max-width: 46rem) {
-  .hero-with-portrait { grid-template-columns: 1fr; }
-  .hero-portrait { order: -1; width: 7.5rem; }
+  min-height: 44px;
 }
 
-/* ------------------------------------------------------------ figures ---- */
+/* ---------------------------------------------------------------- tiles -- */
 
-/* Every figure on this site was drawn for a paper, on white paper, and the
-   colour in it carries meaning -- which channel, which delay, the sign of a
-   field. Dimming them with a filter in dark mode would be a lie told for the
-   sake of the theme, so they keep their white ground and are given a border
-   instead, which reads as a plate laid on the page rather than as a hole
-   burned in it. The explicit white background matters for the same reason: a
-   transparent PNG would otherwise show dark-mode paper through the gaps and
-   invert the meaning of the drawing. */
-.figure {
-  margin: 0 0 2rem;
-  max-width: 100%;
-}
-.figure img {
-  display: block;
-  width: 100%;
-  height: auto;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-}
+/* The one piece the site is built from: a picture, a small line, a title; the
+   whole tile is the link. Under the pointer or the keyboard focus its ground
+   grows out of the grid and lights up in the colour of its course (--glow),
+   and the picture grows with it. The words do not move, so they stay sharp,
+   and a neighbour is never pushed: --grow is less than half of the gap.
 
-/* A diagram is line art on white paper, and the plate around it is a box
-   around something that should not have one. The paper is blended away
-   instead of re-exporting every figure: multiply leaves the ink and lets the
-   page show through the white. Photographs keep their plate -- they have a
-   real edge, and multiply would darken them into the page. */
-.figure img.diagram {
-  background: transparent;
-  border-color: transparent;
-  border-radius: 0;
-  mix-blend-mode: multiply;
-}
-.figure figcaption {
-  margin-top: 0.7rem;
-  max-width: var(--prose);
-  font-size: 0.92rem;
-  line-height: 1.55;
-  color: var(--muted);
-  text-wrap: pretty;
-}
+   ::before is the ground, ::after the light on it. */
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
 
-@media screen and (prefers-color-scheme: dark) {
-  .figure img { border-color: var(--line-strong); }
-
-  /* A figure drawn on white paper reads as a hole burned in a dark page. The
-     colour in these carries meaning, so the paper is flipped without touching
-     the hues: invert() alone would turn a blue curve orange, and following it
-     with a 180-degree hue rotation puts every hue back, leaving only the
-     lightness reversed. Photographs are excluded -- a face comes out as a
-     negative -- which the builder marks from the file type. */
-  .figure img.diagram {
-    /* invert() turns the white paper black, which is darker than the page and
-       reads as a hole; screen blends that black away and leaves the ink. */
-    background: transparent;
-    border-color: transparent;
-    filter: invert(1) hue-rotate(180deg);
-    mix-blend-mode: screen;
-  }
-}
-
-.hero-figure { margin-bottom: 2.5rem; }
-
-/* The figures that follow the prose on a research page. */
-.figures { margin-top: 3rem; }
-.figures h2 {
-  font-family: var(--sans);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--muted);
-  padding-bottom: 0.6rem;
-  border-bottom: 1px solid var(--line);
-  margin-bottom: 1.75rem;
-}
-
-/* -------------------------------------------------------------- cards ---- */
-
-.cards {
-  display: grid;
-  gap: 1rem;
-  margin: 0 0 1rem;
-}
-.cards-2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); }
-.cards-3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
-
-.card {
+.tile {
+  --glow: #3d8bea;
+  --grow: 0px;
+  position: relative;
+  z-index: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  padding: 1.4rem 1.5rem 1.5rem;
-  background: var(--paper);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
+  min-width: 0;
+  height: 100%;
   color: inherit;
   text-decoration: none;
-  /* The one movement on the site, and it is 1px. A card that leaps under the
-     cursor reads as a button on a marketing page. */
-  transition: border-color 0.18s ease, transform 0.18s ease, background 0.18s ease;
+  -webkit-tap-highlight-color: transparent;
 }
-.card:hover {
-  border-color: var(--accent-line);
-  background: var(--wash);
-  transform: translateY(-1px);
+.chapters .tile { --glow: inherit; }
+.tile::before, .tile::after {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--grow));
+  z-index: -1;
+  border-radius: var(--round);
+  transition: inset 0.22s cubic-bezier(0.2, 0.8, 0.3, 1), opacity 0.22s ease;
 }
-.card h2, .card h3 { font-size: 1.2rem; }
-.card h2 { font-size: 1.3rem; }
+.tile::before { background: var(--tile); }
+.tile::after {
+  opacity: 0;
+  background: radial-gradient(130% 95% at 50% 25%, color-mix(in srgb, var(--glow) var(--light), transparent), transparent 88%);
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--glow) 75%, transparent),
+    0 0.9rem 2.6rem -0.4rem color-mix(in srgb, var(--glow) var(--halo), transparent);
+}
+:root { --light: 34%; --halo: 62%; }
+@media screen and (prefers-color-scheme: dark) { :root { --light: 24%; --halo: 58%; } }
 
-.card-meta {
-  font-family: var(--sans);
-  font-size: 0.8rem;
-  color: var(--muted);
-  margin: 0;
+.tile-picture { position: relative; display: block; aspect-ratio: 16 / 9.4; flex: none; }
+.tile-frame {
+  position: absolute;
+  inset: calc(-1 * var(--grow)) calc(-1 * var(--grow)) 0;
+  overflow: hidden;
+  border-radius: var(--round) var(--round) 0 0;
+  transition: inset 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
 }
-.card-text { color: var(--ink-soft); font-size: 0.98rem; margin: 0; text-wrap: pretty; }
-.card-more {
-  font-family: var(--sans);
-  font-size: 0.83rem;
-  color: var(--accent);
-  margin-top: auto;
-  padding-top: 0.6rem;
+.tile-night .tile-frame { background: var(--night); }
+.tile-frame picture { display: contents; }
+.tile-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.3, 1), filter 0.22s ease;
 }
-.card-image {
-  width: calc(100% + 3rem);
-  margin: -1.4rem -1.5rem 0.4rem;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: var(--radius) var(--radius) 0 0;
-  border-bottom: 1px solid var(--line);
+.tile-cover .tile-frame img { object-fit: cover; }
+/* A project picture on white paper takes the colour of its tile, so that it does not float above it. */
+@media screen and (prefers-color-scheme: light) { .tile-cover:not(.tile-night) .tile-frame img { mix-blend-mode: multiply; } }
+.tile-number { display: grid; place-items: center; font-size: 2.6rem; font-weight: 600; color: var(--muted); }
+
+.tile-text { display: block; padding: 0.6rem 0.85rem 0.85rem; }
+.tile-kicker { display: block; font-size: 0.875rem; line-height: 1.4; color: var(--muted); }
+.tile-title { display: block; font-size: 1.0625rem; font-weight: 600; line-height: 1.28; letter-spacing: -0.012em; text-wrap: balance; transition: color 0.22s ease; }
+.tile-line { display: block; margin-top: 0.3rem; font-size: 1rem; line-height: 1.45; color: var(--ink-soft); text-wrap: pretty; }
+.tile-line.status { color: var(--warn); }
+.tile-go { display: block; margin-top: 0.6rem; color: var(--accent); font-weight: 600; }
+
+/* Awake. A finger has no hover: it gets the same light at the touch. */
+a.tile:focus-visible, a.tile:active { --grow: 0.4rem; z-index: 2; }
+a.tile:focus-visible::after, a.tile:active::after { opacity: 1; }
+a.tile:focus-visible .tile-frame img, a.tile:active .tile-frame img { transform: scale(1.07); }
+a.tile:focus-visible .tile-title, a.tile:active .tile-title { color: var(--lit); }
+@media (hover: hover) {
+  a.tile:hover { --grow: 0.4rem; z-index: 2; }
+  a.tile:hover::after { opacity: 1; }
+  a.tile:hover .tile-frame img { transform: scale(1.07); }
+  a.tile.tile-night:hover .tile-frame img { filter: brightness(1.15) saturate(1.08); }
+  a.tile:hover .tile-title { color: var(--lit); }
+  a.tile:hover .tile-go { text-decoration: underline; text-decoration-thickness: 2px; }
+}
+/* On the lit ground every word is a step stronger, so that it keeps 7 to 1. */
+:root { --lit: color-mix(in srgb, var(--accent) 62%, var(--ink)); --lit-warn: color-mix(in srgb, var(--warn) 62%, var(--ink)); }
+.tile-kicker, .tile-line, .tile-go { transition: color 0.22s ease; }
+a.tile:focus-visible .tile-text, a.tile:active .tile-text { --muted: var(--ink); --ink-soft: var(--ink); --warn: var(--lit-warn); --accent: var(--lit); }
+@media (hover: hover) { a.tile:hover .tile-text { --muted: var(--ink); --ink-soft: var(--ink); --warn: var(--lit-warn); --accent: var(--lit); } }
+/* The ring of the focus lies on the grown ground, not on the box that did not grow. */
+a.tile:focus-visible { outline: 3px solid transparent; outline-offset: 0.4rem; }
+a.tile:focus-visible::before { box-shadow: 0 0 0 5px var(--accent); }
+
+@media (prefers-reduced-motion: reduce) {
+  a.tile:hover, a.tile:focus-visible, a.tile:active { --grow: 0px; }
+  a.tile .tile-frame img { transform: none !important; }
 }
 
-.highlight-card { min-height: 11rem; }
-
-.tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: auto; padding-top: 0.6rem; }
-.tags span {
-  font-family: var(--sans);
-  font-size: 0.72rem;
-  color: var(--muted);
-  background: var(--wash);
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 0.15rem 0.55rem;
+/* Picture beside the words: the head of a course page, a film. */
+.tile-wide { flex-direction: row; align-items: stretch; height: auto; }
+.tile-wide .tile-picture { width: clamp(15rem, 27vw, 22rem); aspect-ratio: 16 / 10; }
+.tile-wide .tile-frame { inset: calc(-1 * var(--grow)) 0 calc(-1 * var(--grow)) calc(-1 * var(--grow)); border-radius: var(--round) 0 0 var(--round); }
+.tile-wide .tile-text { align-self: center; padding: 1rem clamp(1.25rem, 3vw, 2.25rem); }
+.tile-wide .tile-kicker, .tile-wide .tile-line { font-size: 1.0625rem; }
+.tile-wide h1.tile-title { font-size: var(--title-page); line-height: 1.08; letter-spacing: -0.03em; }
+.tile-wide h2.tile-title, .tile-words .tile-title { font-size: var(--title-section); line-height: 1.2; }
+/* A long tile is lit from its picture. */
+.tile-wide::after, .tile-words::after { background: radial-gradient(75% 170% at 14% 40%, color-mix(in srgb, var(--glow) var(--light), transparent), transparent); }
+/* Words only. */
+.tile-words .tile-text { padding: 1.4rem 1.6rem; }
+.tile-words .tile-line { font-size: 1.0625rem; }
+@media (max-width: 40rem) {
+  .tile-wide { flex-direction: column; }
+  .tile-wide .tile-picture { width: 100%; aspect-ratio: 16 / 9; }
+  .tile-wide .tile-frame { inset: calc(-1 * var(--grow)) calc(-1 * var(--grow)) 0; border-radius: var(--round) var(--round) 0 0; }
 }
-.tags-lg { margin: 0 0 2rem; padding: 0; }
-.tags-lg span { font-size: 0.8rem; padding: 0.25rem 0.7rem; }
 
-/* ------------------------------------------------------- home sections --- */
+/* -------------------------------------------------------------- courses -- */
 
-.home-section { margin: clamp(3rem, 6vw, 4.5rem) 0 0; }
+/* The groups share the columns: three and two in one row, five in the next. */
+.course-groups { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 20rem)); gap: 0.9rem var(--gap); }
+.course-group { grid-column: span var(--span); display: flex; flex-direction: column; }
+.course-group h2 { font-size: 1.125rem; letter-spacing: -0.012em; margin-bottom: 0.75rem; }
+.course-group .tiles { flex: 1; grid-template-columns: repeat(var(--span), minmax(0, 1fr)); }
 
-.section-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.25rem;
-  padding-bottom: 0.6rem;
-  border-bottom: 1px solid var(--line);
-}
-.section-head h2 { font-size: 1.35rem; }
-.section-head a {
-  font-family: var(--sans);
-  font-size: 0.85rem;
-  text-decoration: none;
-  white-space: nowrap;
-}
-.section-head a:hover { text-decoration: underline; }
+.course-words { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem 2rem; margin-top: var(--band); }
+.course-words .prose { max-width: var(--prose); }
+.course-words h2 { font-size: 1.125rem; }
 
-.news { list-style: none; margin: 0; padding: 0; }
-.news li {
-  display: grid;
-  grid-template-columns: 9.5rem 1fr;
-  gap: 0.25rem 1.5rem;
-  padding: 0.85rem 0;
-  border-bottom: 1px solid var(--line);
-}
-.news li:last-child { border-bottom: 0; }
-.news time {
-  font-family: var(--sans);
-  font-size: 0.82rem;
-  color: var(--muted);
-  padding-top: 0.2rem;
+@media (max-width: 64rem) {
+  .course-groups { display: block; }
+  .course-group + .course-group { margin-top: 1.5rem; }
+  .course-group h2.quiet { height: 0; margin: 0; overflow: hidden; }
+  .course-group + .course-group:has(.quiet) { margin-top: var(--gap); }
+  .course-group .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 40rem) {
-  .news li { grid-template-columns: 1fr; }
+  .tiles, .course-group .tiles { --gap: 0.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tile-text { padding: 0.5rem 0.65rem 0.7rem; }
+  .tile { hyphens: auto; }
+  .tile-title { text-wrap: wrap; overflow-wrap: break-word; }
+  a.tile:focus-visible, a.tile:active { --grow: 0.3rem; }
 }
 
-.home-prose { margin-top: clamp(3rem, 6vw, 4.5rem); }
+/* ----------------------------------------------------------------- home -- */
 
-/* -------------------------------------------------------------- prose ---- */
+/* Erfan's own layout: the large picture edge to edge, then portrait and work,
+   two projects, the courses he teaches as rows, news. The picture's left side
+   is black, and that is where the words stand. The whole picture is the link. */
+.hero {
+  --glow: #3d8bea;
+  position: relative;
+  margin-inline: 0 !important;
+  min-height: min(44rem, calc(100svh - 4rem));
+  display: flex;
+  align-items: center;
+  background: var(--night);
+  color: #fff;
+  text-decoration: none;
+  overflow: hidden;
+}
+.hero picture { position: absolute; inset: 0; }
+.hero picture img { width: 100%; height: 100%; object-fit: cover; object-position: 100% 50%; display: block; transform-origin: 74% 50%; transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.3, 1), filter 0.3s ease; }
+.hero-text { position: relative; width: 100%; padding: 3rem var(--gutter); }
+.hero h1 { font-size: clamp(2.9rem, 1.6rem + 5.2vw, 5.75rem); line-height: 0.98; letter-spacing: -0.045em; max-width: 9ch; }
+.hero .lede { color: #fff; max-width: 25ch; margin-top: 1.2rem; font-size: clamp(1.25rem, 1.05rem + 0.9vw, 1.7rem); line-height: 1.35; }
+.hero-role { color: #c9d1da; margin: 1.1rem 0 0; text-wrap: balance; }
+.hero-caption { position: absolute; z-index: 1; right: var(--gutter); bottom: 1.1rem; margin: 0; font-size: 0.875rem; background: rgb(5 7 10 / 0.78); padding: 0.2rem 0.6rem; border-radius: 6px; }
+.hero:focus-visible { outline: 4px solid #8fc1f7; outline-offset: -4px; border-radius: 0; }
+.hero:focus-visible picture img, .hero:active picture img { transform: scale(1.035); filter: brightness(1.14) saturate(1.06); }
+@media (hover: hover) { .hero:hover picture img { transform: scale(1.035); filter: brightness(1.14) saturate(1.06); } }
+
+@media (max-width: 64rem) {
+  .hero { display: block; min-height: 0; }
+  .hero picture { position: static; display: block; overflow: hidden; }
+  .hero picture img { aspect-ratio: 36 / 31; max-height: 62svh; object-position: 50% 50%; }
+  .hero-text { padding-block: 0.5rem 2.75rem; }
+  .hero-caption { position: static; background: none; padding: 0.5rem var(--gutter) 1.25rem; color: #c9d1da; }
+}
+
+.about { --band: clamp(3rem, 6vw, 5rem); display: grid; grid-template-columns: 17rem minmax(0, 1fr); gap: clamp(1.75rem, 5vw, 4.5rem); align-items: center; margin-top: var(--band); }
+/* The whole photo, never cropped. */
+.about img { display: block; width: 100%; height: auto; border-radius: var(--round); }
+.about p { font-size: clamp(1.2rem, 1.05rem + 0.75vw, 1.6rem); line-height: 1.5; max-width: 44rem; text-wrap: pretty; }
+@media (max-width: 44rem) { .about { grid-template-columns: minmax(0, 1fr); } .about img { width: 11rem; } }
+
+.home-section { margin-top: clamp(3rem, 6vw, 5rem); }
+.home-section .section-head { margin-bottom: 1rem; }
+.home-section .section-head h2 { font-size: clamp(1.55rem, 1.3rem + 1vw, 2.1rem); letter-spacing: -0.025em; }
+
+/* The two projects, large, the words under the picture on the bare page. */
+.tiles-large { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem clamp(1.5rem, 3vw, 2.5rem); }
+.tiles-large .tile::before { background: var(--paper); }
+.tiles-large .tile-picture { aspect-ratio: 16 / 10; }
+.tiles-large .tile-frame { border-radius: var(--round); }
+.tiles-large .tile-text { padding: 1.1rem 0.5rem 0.9rem; }
+.tiles-large .tile-title { font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.7rem); line-height: 1.15; letter-spacing: -0.018em; }
+.tiles-large .tile-line { margin-top: 0.55rem; font-size: 1.0625rem; line-height: 1.6; max-width: 36rem; }
+@media (max-width: 44rem) { .tiles-large { grid-template-columns: minmax(0, 1fr); } }
+
+/* The courses he teaches, one row each. A row lights up as a tile does. */
+.rows { border-bottom: 1px solid var(--line); }
+.row { --glow: #3d8bea; position: relative; z-index: 0; display: grid; grid-template-columns: 11rem minmax(0, 1fr) 13rem; gap: 0.5rem 1.5rem; align-items: start; padding: 1.5rem 0; border-top: 1px solid var(--line); color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.row::before {
+  content: "";
+  position: absolute;
+  inset: 0 -0.9rem;
+  z-index: -1;
+  border-radius: var(--round);
+  opacity: 0;
+  transition: opacity 0.22s ease;
+  background: radial-gradient(75% 170% at 86% 50%, color-mix(in srgb, var(--glow) var(--light), transparent), transparent) var(--tile);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--glow) 75%, transparent), 0 0.9rem 2.6rem -0.4rem color-mix(in srgb, var(--glow) var(--halo), transparent);
+}
+.row-meta { color: var(--muted); font-size: 0.95rem; margin: 0; padding-top: 0.25rem; }
+.row h3 { font-size: 1.4rem; transition: color 0.22s ease; }
+.row p { max-width: 38rem; text-wrap: pretty; }
+.row div p { color: var(--ink-soft); margin: 0.5rem 0 0; }
+.row div .status { color: var(--warn); font-size: 0.95rem; margin-top: 0.3rem; }
+.row-picture { grid-column: 3; aspect-ratio: 16 / 10; border-radius: var(--round); overflow: hidden; background: var(--tile); }
+.row-night { background: var(--night); }
+.row-picture img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.3, 1); }
+.row:focus-visible, .row:active { z-index: 2; --muted: var(--ink); --ink-soft: var(--ink); --warn: var(--lit-warn); }
+.row:focus-visible::before, .row:active::before { opacity: 1; }
+.row:focus-visible .row-picture img, .row:active .row-picture img { transform: scale(1.09); }
+.row:focus-visible h3, .row:active h3 { color: var(--lit); }
+.row:focus-visible { outline: 3px solid var(--accent); outline-offset: 0.3rem; border-radius: var(--round); }
+@media (hover: hover) {
+  .row:hover { z-index: 2; --muted: var(--ink); --ink-soft: var(--ink); --warn: var(--lit-warn); }
+  .row:hover::before { opacity: 1; }
+  .row:hover .row-picture { background: transparent; }
+  .row:hover .row-night { background: var(--night); }
+  .row:hover .row-picture img { transform: scale(1.09); }
+  .row:hover h3 { color: var(--lit); }
+}
+@media (max-width: 58rem) {
+  .row { grid-template-columns: minmax(0, 1fr) 9rem; }
+  .row-meta { grid-column: 1 / -1; }
+  .row-picture { grid-column: 2; }
+}
+@media (max-width: 38rem) {
+  .row { grid-template-columns: minmax(0, 1fr); }
+  .row-picture { grid-column: 1; grid-row: 1; margin-bottom: 0.4rem; }
+}
+@media (prefers-reduced-motion: reduce) { .hero picture img, .row-picture img { transform: none !important; } }
+
+
+.news { list-style: none; padding: 0; margin: 0; }
+.news li { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0.1rem 1.25rem; padding: 0.75rem 0; border-top: 1px solid var(--line); }
+.news li:first-child { border-top: 0; padding-top: 0.2rem; }
+.news time { color: var(--muted); }
+@media (max-width: 40rem) { .news li { grid-template-columns: 1fr; } }
+
+/* ---------------------------------------------------------------- prose -- */
 
 .prose { max-width: var(--prose); }
-
-/* A prose column sitting under full-width sections looks pushed into the
-   corner if it is flush left. Centring it keeps the comfortable measure and
-   loses the indent. Section headings stay left, aligned with the column. */
-.home-prose {
-  max-width: 46rem;
-  margin-inline: auto;
-}
-.prose h2 {
-  font-size: 1.45rem;
-  margin: 2.4rem 0 0.8rem;
-}
-.prose h3 { font-size: 1.15rem; margin: 1.8rem 0 0.6rem; }
+main > .prose { max-width: none; margin-right: max(var(--gutter), calc(100% - var(--gutter) - var(--prose))); }
+.prose h2 { font-size: var(--title-section); margin: 2.25rem 0 0.7rem; }
+.prose h3 { font-size: 1.2rem; margin: 1.75rem 0 0.5rem; }
 .prose h2:first-child, .prose h3:first-child { margin-top: 0; }
 .prose p { text-wrap: pretty; }
 .prose ul, .prose ol { padding-left: 1.3rem; margin: 0 0 1.1em; }
 .prose li { margin-bottom: 0.35em; }
-.prose li > ul, .prose li > ol { margin: 0.35em 0 0; }
-
-.prose blockquote {
-  margin: 1.5rem 0;
-  padding: 0.2rem 0 0.2rem 1.2rem;
-  border-left: 2px solid var(--accent-line);
-  color: var(--ink-soft);
-}
-
+.prose blockquote { margin: 1.5rem 0; padding-left: 1.2rem; border-left: 2px solid var(--line-strong); color: var(--ink-soft); }
 .prose hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
+.prose code { background: var(--tile); border-radius: 4px; padding: 0.1em 0.35em; }
+.prose pre { background: var(--tile); padding: 1rem 1.1rem; overflow-x: auto; line-height: 1.5; }
+.prose pre code { background: none; padding: 0; }
+.course-words .prose h2 { font-size: 1.125rem; margin: 0 0 0.35rem; }
+.tiles + .prose { margin-top: var(--band); }
 
-/* The permalink main.js hangs off every heading. Invisible until the heading
-   is hovered or the link itself is focused, so it is there for the reader who
-   wants it and absent for the one who is reading. */
-.heading-anchor {
-  margin-left: 0.4rem;
-  color: var(--muted);
-  text-decoration: none;
-  font-weight: 400;
-  opacity: 0;
-  transition: opacity 0.15s ease;
-}
-h2:hover > .heading-anchor,
-h3:hover > .heading-anchor,
-.heading-anchor:focus-visible { opacity: 1; }
+.heading-anchor { margin-left: 0.4rem; color: var(--muted); text-decoration: none; font-weight: 400; opacity: 0; transition: opacity 0.15s ease; }
+h2:hover > .heading-anchor, h3:hover > .heading-anchor, .heading-anchor:focus-visible { opacity: 1; }
 .heading-anchor:hover { color: var(--accent); }
 
-.prose code {
-  background: var(--wash);
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  padding: 0.1em 0.35em;
-}
-.prose pre {
-  background: var(--wash);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-sm);
-  padding: 1rem 1.1rem;
-  overflow-x: auto;
-  line-height: 1.5;
-}
-.prose pre code { background: none; border: 0; padding: 0; }
-
 .table-wrap { overflow-x: auto; margin: 1.5rem 0; }
-table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
-th, td { text-align: left; padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--line); }
-th { font-family: var(--sans); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
-
+table { border-collapse: collapse; width: 100%; font-size: 0.97rem; }
+th, td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--line); }
 .math-display { display: block; overflow-x: auto; margin: 1.2rem 0; }
 
-/* ----------------------------------------------------- split (courses) --- */
+/* -------------------------------------------------------------- figures -- */
 
-.split {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 19rem;
-  gap: clamp(2rem, 5vw, 3.5rem);
-  align-items: start;
-}
-@media (max-width: 56rem) {
-  .split { grid-template-columns: 1fr; }
+/* The figures were drawn for papers, on white, and their colours carry
+   meaning, so they keep their white ground in both themes. */
+.figure { margin: 0 0 2rem; }
+.figure img { display: block; width: 100%; border-radius: var(--round); }
+.figure img.diagram { background: #fff; }
+.figure figcaption { margin: 0.8rem 0 0; max-width: var(--prose); font-size: 0.95rem; line-height: 1.55; color: var(--muted); text-wrap: pretty; }
+.figures { margin-top: var(--band); }
+.figures h2 { margin-bottom: 1.25rem; }
+
+/* The picture under a project's title, with its caption beside it. */
+main > .lead { margin-inline: var(--gutter); }
+.lead { display: grid; grid-template-columns: minmax(0, 46rem) minmax(0, 1fr); gap: 0.8rem clamp(1.5rem, 3vw, 2.5rem); align-items: end; margin-bottom: var(--band); }
+.lead img { max-height: 30rem; object-fit: contain; }
+.lead-photo img { max-height: none; }
+.lead-diagram img { padding: clamp(0.5rem, 1.5vw, 1rem); }
+/* A figure from a paper: small lettering, so it gets more room than its caption. */
+.lead-paper { grid-template-columns: minmax(0, 60rem) minmax(16rem, 1fr); }
+.lead-paper img { max-height: 38rem; padding: 0; object-position: left center; }
+@media (max-width: 60rem) { .lead { grid-template-columns: minmax(0, 1fr); } }
+
+/* ------------------------------------------------- project and course page -- */
+
+.projects .tile-line { font-size: 1rem; }
+@media (max-width: 64rem) { .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.project-intro { margin-bottom: 1.5rem; }
+.project-intro .page-head { margin-bottom: 0; }
+.tags { color: var(--muted); font-size: 0.95rem; margin: 0.6rem 0 0; }
+main > .tile { width: auto; margin-bottom: var(--band); }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 21rem; gap: 2.5rem clamp(2.5rem, 6vw, 5rem); align-items: start; }
+.split-main { min-width: 0; }
+.split-main > .lede { margin: 0 0 1.5rem; max-width: var(--prose); }
+.split-side { display: flex; flex-direction: column; gap: 1.75rem; position: sticky; top: 4.5rem; }
+@media (max-width: 60rem) {
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .split-side { position: static; }
 }
 
-.split-side { display: flex; flex-direction: column; gap: 1rem; position: sticky; top: 5rem; }
-@media (max-width: 56rem) { .split-side { position: static; } }
-
-.factbox {
-  background: var(--wash);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 1.1rem 1.25rem 1.25rem;
-  font-size: 0.94rem;
-}
-.factbox h2 {
-  font-family: var(--sans);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin: 0 0 0.75rem;
-}
-.factbox dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 1rem; }
-.factbox dt { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
-.factbox dd { margin: 0; }
-
+.side-block h2 { font-size: 1.125rem; margin-bottom: 0.4rem; letter-spacing: -0.012em; }
+.side-block p { overflow-wrap: anywhere; }
+.side-block dl { margin: 0; }
+.side-block dt { color: var(--muted); font-size: 0.92rem; margin-top: 0.6rem; }
+.side-block dd { margin: 0; }
 .linklist { list-style: none; margin: 0; padding: 0; }
-.linklist li {
-  padding: 0.85rem 0;
-  border-bottom: 1px solid var(--line);
-}
-.linklist li:last-child { border-bottom: 0; }
-.linklist li:first-child { padding-top: 0; }
+.linklist li { padding: 0.55rem 0; border-top: 1px solid var(--line); }
+.linklist a { text-decoration: none; font-weight: 500; line-height: 1.4; display: block; padding-block: 0.7rem 0.2rem; margin-block: -0.3rem 0; }
+.linklist a:hover { text-decoration: underline; }
+.linklist span { display: block; color: var(--muted); font-size: 0.92rem; }
 
-/* The title carries the link. An underline under two wrapped lines of a paper
-   title is a lot of ink for no added meaning, so it arrives on hover and on
-   keyboard focus, where it is doing real work. */
-.linklist a {
-  display: inline-block;
-  font-weight: 600;
-  line-height: 1.4;
-  text-decoration: none;
-}
-.linklist a:hover, .linklist a:focus-visible {
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-}
-.linklist span {
-  display: block;
-  margin-top: 0.15rem;
-  font-family: var(--sans);
-  font-size: 0.85rem;
-  color: var(--muted);
-}
+.course-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; font-size: 0.95rem; }
+.course-toolbar a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.course-toolbar a:hover { text-decoration: underline; }
+.course-heading { margin-bottom: 1.1rem; }
+.course-heading .notice { margin: 0.6rem 0 0; }
 
-/* ------------------------------------------------------------ chapters --- */
+.contents-head { display: flex; align-items: baseline; gap: 0.9rem; margin-bottom: 0.6rem; }
+.contents-head span { color: var(--muted); }
 
-.chapter-list { margin-top: 3rem; }
-.chapter-list h2 { font-size: 1.35rem; margin-bottom: 0.4rem; }
-.chapters {
-  list-style: none;
-  margin: 1.2rem 0 0;
-  padding: 0;
-  counter-reset: chapter;
-}
-.chapters li { border-bottom: 1px solid var(--line); }
-.chapters a {
-  display: flex;
-  flex-direction: column;
-  padding: 0.7rem 0.6rem;
-  margin: 0 -0.6rem;
-  border-radius: var(--radius-sm);
-  color: inherit;
-  text-decoration: none;
-}
-.chapters a:hover { background: var(--wash); }
-.chapters strong { font-weight: 500; }
-.chapters span {
-  font-family: var(--sans);
-  font-size: 0.75rem;
-  color: var(--muted);
-  letter-spacing: 0.03em;
-}
+/* A course with sixteen chapters fits in three rows. */
+.chapters { list-style: none; margin: 0; padding: 0; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.chapters .tile-picture { aspect-ratio: 8 / 5; }
+.chapters .tile-title { font-size: 0.97rem; line-height: 1.3; }
+.chapters .tile-text { padding: 0.45rem 0.75rem 0.75rem; }
+@media (max-width: 75rem) { .chapters { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 60rem) { .chapters { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 52rem) { .chapters { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 40rem) { .chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-/* -------------------------------------------------------------- people --- */
+.course-preparation { background: var(--tile); border-radius: var(--round); padding: 1.25rem 1.5rem; margin-top: 1.75rem; }
+.course-preparation:first-child { margin-top: 0; }
+.course-preparation h2 { font-size: 1.125rem; margin-bottom: 0.35rem; }
+.course-details { margin-top: var(--band); }
 
-.people-group { margin-top: 3rem; }
-.people-group h2 {
-  font-family: var(--sans);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--muted);
-  padding-bottom: 0.6rem;
-  border-bottom: 1px solid var(--line);
-  margin-bottom: 1.5rem;
+/* --------------------------------------------------------------- people -- */
+
+.people-group { margin-top: var(--band); }
+.people-group > h2 { margin-bottom: 1rem; }
+.page-head + .people-group { margin-top: 0; }
+.people { display: grid; gap: 2.5rem; }
+.person { display: grid; grid-template-columns: 17rem minmax(0, var(--prose)); gap: clamp(1.5rem, 3vw, 2.5rem); align-items: center; }
+.avatar { width: 100%; height: auto; display: block; border-radius: var(--round); }
+.avatar-small { width: 15rem; }
+.avatar-initials { display: grid; aspect-ratio: 4 / 5; place-items: center; background: var(--tile); color: var(--muted); font-size: 2rem; font-weight: 600; }
+/* Top of the Group page: the PI (photo, then the text under it) on the left, "Joining the group" to the right of the photo. */
+.group-top { display: grid; gap: 1.5rem; }
+.group-top .people-group, .group-top .callout { margin-top: 0; }
+@media (min-width: 62rem) {
+  .group-top { grid-template-columns: 24rem minmax(0, 1fr); gap: 3rem; align-items: start; }
+  .group-top .person { grid-template-columns: 1fr; gap: 1.25rem; }
+  .group-top .avatar { width: 19rem; }
+  .group-top .callout { margin-top: 2.9rem; }
 }
+.collaborators { list-style: none; margin: 0; padding: 0; max-width: 64rem; border-bottom: 1px solid var(--line); }
+.collaborators li { display: grid; grid-template-columns: 15rem minmax(0, 1fr) minmax(0, 1fr); gap: 0.1rem 1.5rem; padding: 0.7rem 0; border-top: 1px solid var(--line); }
+.collaborators span { color: var(--ink-soft); }
+@media (max-width: 44rem) { .collaborators li { grid-template-columns: 1fr; } }
+.person h3 { font-size: 1.5rem; }
+.person-title { color: var(--muted); margin: 0.2rem 0 0.8rem; }
+.person-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+@media (max-width: 44rem) { .person { grid-template-columns: 1fr; } .avatar { width: 70%; } .avatar-small { width: 15rem; } }
 
-.people { display: grid; gap: 1.75rem; }
-.person { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1.25rem; align-items: start; }
-@media (max-width: 34rem) {
-  .person { grid-template-columns: 1fr; }
-}
+.callout { margin-top: var(--band); background: var(--tile); border-radius: var(--round); padding: clamp(1.25rem, 3vw, 2rem); }
+.callout > div { max-width: var(--prose); }
+.callout h2 { margin-bottom: 0.7rem; }
 
-.avatar {
-  width: 5.5rem;
-  height: 5.5rem;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 1px solid var(--line);
-}
-.avatar-initials {
-  display: grid;
-  place-items: center;
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-family: var(--sans);
-  font-size: 1.35rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  border-color: var(--accent-line);
-}
+/* ------------------------------------------------- publications and CV --- */
 
-.person h3 { font-size: 1.15rem; }
-.person-title { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin: 0.15rem 0 0.5rem; }
-.person-bio { color: var(--ink-soft); font-size: 0.98rem; margin-bottom: 0.5rem; }
-.person-links { font-family: var(--sans); font-size: 0.85rem; display: flex; flex-wrap: wrap; gap: 1rem; }
-.person-links a { text-decoration: none; }
-.person-links a:hover { text-decoration: underline; }
-
-.callout {
-  margin-top: 3.5rem;
-  padding: 1.75rem clamp(1.25rem, 3vw, 2rem);
-  background: var(--accent-soft);
-  border: 1px solid var(--accent-line);
-  border-radius: var(--radius);
-  max-width: calc(var(--prose) + 4rem);
-}
-.callout h2 { font-size: 1.3rem; margin-bottom: 0.8rem; }
-.callout p { color: var(--ink-soft); }
-
-/* -------------------------------------------------------- publications --- */
-
-.pub-group { margin-top: 3rem; }
-.pub-group h2 {
-  font-family: var(--sans);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--muted);
-  padding-bottom: 0.6rem;
-  border-bottom: 1px solid var(--line);
-}
-
-.pubs { list-style: none; margin: 0; padding: 0; counter-reset: pub; }
-.pub {
-  padding: 1.25rem 0;
-  border-bottom: 1px solid var(--line);
-  max-width: 48rem;
-}
-.pub:last-child { border-bottom: 0; }
+.pub-group, .cv-section { display: grid; grid-template-columns: 10rem minmax(0, 48rem); gap: 0.5rem 1.5rem; padding-top: 1.5rem; margin-top: 1.5rem; border-top: 1px solid var(--line); }
+.page-head + .pub-group, .page-head + .cv-section { border-top: 0; margin-top: 0; padding-top: 0; }
+.pub-group h2, .cv-section h2 { font-size: 1.35rem; line-height: 1.3; }
+.pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; }
 .pub p { margin: 0; }
-.pub-title { font-size: 1.05rem; font-weight: 600; line-height: 1.35; margin-bottom: 0.3rem !important; }
-.pub-authors { color: var(--ink-soft); font-size: 0.95rem; }
+.pub .pub-title { font-size: 1.125rem; font-weight: 600; line-height: 1.35; margin-bottom: 0.3rem; text-wrap: pretty; }
+.pub-authors { color: var(--ink-soft); }
 .pub-authors strong { color: var(--ink); }
-.pub-venue { color: var(--muted); font-size: 0.95rem; }
-.pub-note {
-  font-family: var(--sans);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--accent);
-}
-.pub-links { font-family: var(--sans); font-size: 0.82rem; display: flex; gap: 0.9rem; margin-top: 0.4rem !important; }
-.pub-links a { text-decoration: none; }
-.pub-links a:hover { text-decoration: underline; }
+.pub-venue { color: var(--muted); }
+.pub-links { display: flex; gap: 1.25rem; }
 .pub-links:empty { display: none; }
 
-/* ------------------------------------------------------------------ cv --- */
-
-.cv-section { margin-top: 3rem; max-width: 48rem; }
-.cv-section h2 {
-  font-family: var(--sans);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: var(--muted);
-  padding-bottom: 0.6rem;
-  border-bottom: 1px solid var(--line);
-  margin-bottom: 1.25rem;
-}
-
-.timeline { margin: 0; display: grid; grid-template-columns: 9rem 1fr; gap: 0 1.75rem; }
-.timeline dt {
-  font-family: var(--sans);
-  font-size: 0.85rem;
-  color: var(--muted);
-  padding: 0.55rem 0;
-  font-variant-numeric: tabular-nums;
-}
-.timeline dd { margin: 0; padding: 0.55rem 0; }
+.cv-section h2 { grid-column: 1 / -1; font-size: var(--title-section); }
+.timeline { grid-column: 1 / -1; margin: 0; display: grid; grid-template-columns: 11.5rem minmax(0, 48rem); gap: 0 1.5rem; }
+.timeline dt { color: var(--muted); padding: 0.5rem 0; }
+.timeline dd { margin: 0; padding: 0.5rem 0; }
 .cv-title { display: block; font-weight: 600; }
-.cv-org { display: block; color: var(--ink-soft); font-size: 0.95rem; }
-.cv-note { display: block; color: var(--muted); font-size: 0.9rem; margin-top: 0.15rem; }
-
-@media (max-width: 40rem) {
-  .timeline { grid-template-columns: 1fr; }
+.cv-org { display: block; color: var(--ink-soft); }
+.cv-note { display: block; color: var(--muted); }
+.cv-footnote { margin-top: var(--band); }
+@media (max-width: 44rem) {
+  .pub-group, .timeline { grid-template-columns: minmax(0, 1fr); }
   .timeline dt { padding-bottom: 0; }
-  .timeline dd { padding-top: 0.15rem; border-bottom: 1px solid var(--line); padding-bottom: 0.9rem; }
+  .timeline dd { padding-top: 0.1rem; }
 }
 
-/* ------------------------------------------------------------ buttons ---- */
+/* --------------------------------------------------------------- footer -- */
 
-.actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 0 0 2.5rem; }
-
-.button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-family: var(--sans);
-  font-size: 0.9rem;
-  font-weight: 500;
-  padding: 0.55rem 1.1rem;
-  border-radius: 999px;
-  border: 1px solid var(--line-strong);
-  color: var(--ink);
-  background: var(--paper);
-  text-decoration: none;
-  transition: border-color 0.18s ease, background 0.18s ease;
-}
-.button:hover { border-color: var(--accent); background: var(--wash); }
-
-.button-primary {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: var(--on-accent);
-}
-.button-primary:hover {
-  background: color-mix(in srgb, var(--accent) 88%, var(--ink));
-  border-color: transparent;
-  color: var(--on-accent);
-}
-
-/* ------------------------------------------------------------- footer ---- */
-
-.site-footer {
-  border-top: 1px solid var(--line);
-  background: var(--wash);
-  padding: 3rem clamp(1rem, 4vw, 2.5rem) 2.5rem;
-  font-family: var(--sans);
-  font-size: 0.9rem;
-}
-.footer-inner {
-  max-width: var(--page);
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-  justify-content: space-between;
-}
-.footer-name { font-weight: 600; color: var(--ink); margin: 0; }
-.footer-org, .footer-address { color: var(--muted); margin: 0.2rem 0 0; max-width: 26rem; }
-.footer-address { font-size: 0.85rem; }
-
-.footer-links { display: flex; flex-direction: column; gap: 0.5rem; }
-.footer-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  color: var(--ink-soft);
-  text-decoration: none;
-}
+.site-footer { padding: 2.5rem var(--gutter); background: var(--tile); font-size: 0.92rem; }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.75rem 4rem; }
+.footer-name { font-weight: 600; margin: 0; }
+.footer-org, .footer-address { color: var(--muted); margin: 0.2rem 0 0; max-width: 28rem; }
+.footer-links { display: grid; grid-template-columns: repeat(2, auto); gap: 0 2.25rem; align-content: start; }
+.footer-links a { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 44px; color: var(--ink-soft); text-decoration: none; }
 .footer-links a:hover { color: var(--accent); }
 .icon { width: 1.05rem; height: 1.05rem; flex: none; }
+.footer-legal { margin: 2rem 0 0; color: var(--muted); font-size: 0.88rem; max-width: 60rem; }
+@media (max-width: 30rem) { .footer-links { grid-template-columns: 1fr; } }
 
-.footer-legal {
-  max-width: var(--page);
-  margin: 2.5rem auto 0;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: 0.8rem;
-}
-
-/* ------------------------------------ recovered course-page layout layer -- */
-
-/* Generated 3D course illustrations are already on neutral backgrounds and
-   should not be dark-mode inverted like line-art diagrams. */
-.figure img.rendered-image {
-  mix-blend-mode: normal;
-  filter: none;
-  background: #edf4fa;
-  border-color: transparent;
-  border-radius: 24px;
-}
-
-main:has(.course-page) { padding-top: 0; }
-
-body:has(.course-page) .site-header {
-  position: relative;
-  top: auto;
-  padding-block: 0.65rem;
-  background: var(--paper);
-  backdrop-filter: none;
-}
-
-body:has(.course-page) .brand {
-  font-size: 1rem;
-  font-weight: 600;
-}
-
-body:has(.course-page) .top-nav {
-  font-size: 0.8125rem;
-}
-
-body:has(.course-page) .top-nav a {
-  padding-inline: 0.75rem;
-}
-
-body:has(.course-page) .top-nav a[aria-current="page"] {
-  background: transparent;
-  color: var(--ink);
-}
-
-body:has(.course-page) .top-nav a:hover {
-  background: transparent;
-  color: var(--accent);
-}
-
-.course-toolbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 4.25rem;
-  border-bottom: 1px solid var(--line);
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: color-mix(in srgb, var(--paper) 95%, transparent);
-  backdrop-filter: blur(16px);
-}
-
-.course-toolbar a { text-decoration: none; }
-
-.course-back {
-  color: var(--ink);
-  font-size: 1rem;
-  font-weight: 600;
-}
-
-.course-toolbar-actions {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1.25rem;
-}
-
-.course-toolbar-actions > a {
-  font-size: 0.8125rem;
-  min-height: 44px;
-  display: inline-flex;
-  align-items: center;
-}
-
-.course-toolbar-actions > a:not(.button) { color: var(--ink-soft); }
-.course-toolbar-actions > a:hover { color: var(--accent); }
-
-.course-toolbar-actions .button-primary {
-  padding: 0.45rem 1.2rem;
-  min-height: 36px;
-}
-
-.course-heading { padding: 2.5rem 0 2.25rem; }
-.course-heading .page-head { margin: 0; max-width: none; }
-
-.course-heading .kicker {
-  color: var(--ink);
-  text-transform: none;
-  letter-spacing: 0;
-  font-size: 1rem;
-  margin-bottom: 0.9rem;
-}
-
-.course-heading h1 {
-  max-width: 22ch;
-  font-size: var(--title-page);
-  font-weight: 650;
-  line-height: 1.06;
-  letter-spacing: -0.045em;
-  text-wrap: balance;
-  color: #123e5c;
-  background: linear-gradient(105deg, #082e46 4%, #326382 54%, #608eaf 94%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.course-heading .lede {
-  max-width: 47rem;
-  font-size: 1.12rem;
-  line-height: 1.5;
-  color: var(--ink-soft);
-  margin-top: 1.1rem;
-}
-
-.course-learning {
-  display: grid;
-  grid-template-columns: minmax(20rem, 0.82fr) minmax(0, 1.18fr);
-  column-gap: clamp(2rem, 4vw, 4rem);
-  align-items: start;
-}
-
-.course-learning > :only-child { grid-column: 1 / -1; }
-
-.course-learning .chapter-list { margin: 0; }
-
-.contents-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 0.65rem;
-}
-
-.contents-head h2 {
-  font-size: 1.375rem;
-  font-weight: 600;
-  margin: 0;
-  letter-spacing: -0.03em;
-}
-
-.contents-head > span {
-  font-size: 0.8125rem;
-  color: var(--muted);
-  white-space: nowrap;
-}
-
-.course-learning .chapters {
-  margin: 0;
-  border-top: 1px solid var(--line);
-}
-
-.course-learning .chapters li {
-  border-bottom: 1px solid var(--line);
-}
-
-.course-learning .chapters a {
-  display: grid;
-  grid-template-columns: 1.9rem minmax(0, 1fr) 1rem;
-  align-items: center;
-  column-gap: 0.7rem;
-  min-height: 3.45rem;
-  padding: 0.7rem 0.5rem;
-  margin: 0 -0.5rem;
-  border-radius: 8px;
-  transition: background 0.2s ease;
-}
-
-.course-learning .chapters a:hover { background: var(--wash); }
-
-.course-learning .chapters strong {
-  font-size: 0.9375rem;
-  line-height: 1.4;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-}
-
-.course-learning .chapters .chapter-index {
-  font-size: 0.8125rem;
-  font-variant-numeric: lining-nums tabular-nums;
-  color: var(--muted);
-}
-
-.course-learning .chapters .chapter-arrow {
-  font-size: 1rem;
-  color: var(--muted);
-}
-
-.course-learning .chapters a:hover .chapter-arrow,
-.course-learning .chapters a:focus-visible .chapter-arrow {
-  color: var(--accent);
-}
-
-.course-visual { min-width: 0; }
-.course-visual .course-concept { margin: 0; }
-
-.course-visual .course-concept img {
-  width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: contain;
-  border: 0;
-  border-radius: 24px;
-  background: #edf4fa;
-}
-
-.course-visual figcaption {
-  border: 0;
-  padding: 0;
-  margin: 1.5rem 1.25rem 0;
-  color: var(--ink-soft);
-  font-size: 1rem;
-  line-height: 1.6;
-}
-
-.course-visual figcaption strong { color: var(--ink); }
-
-.course-preparation {
-  padding: 1.5rem;
-  background: var(--wash);
-  border-radius: 20px;
-  margin-top: 1.75rem;
-}
-
-.course-preparation h2 {
-  font-size: 1rem;
-  margin-bottom: 0.65rem;
-}
-
-.course-preparation .prose {
-  font-size: 0.9375rem;
-  line-height: 1.6;
-  color: var(--ink-soft);
-}
-
-.course-details {
-  margin-top: 4rem;
-  padding-top: 2.5rem;
-  border-top: 1px solid var(--line);
-}
-
-.course-details .prose h2 {
-  font-size: 1.75rem;
-  font-weight: 600;
-  letter-spacing: -0.03em;
-}
-
-.course-details .prose { line-height: 1.75; }
-
-.course-details .factbox {
-  border: 0;
-  border-radius: 20px;
-  padding: 1.5rem;
-}
-
-.course-details .factbox h2 {
-  color: var(--ink);
-  letter-spacing: 0;
-  text-transform: none;
-  font-size: 1rem;
-}
-
-.course-details .split-side { position: static; }
-
-#course-contents,
-#course-details {
-  scroll-margin-top: 6rem;
-}
-
-@media (min-width: 64rem) {
-  .course-learning > .chapter-list:only-child .chapters {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 3rem;
-  }
-}
-
-@media (max-width: 60rem) {
-  .course-learning {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 1.5rem;
-  }
-
-  .course-heading {
-    padding-block: 2rem;
-  }
-
-  .course-heading h1 {
-    max-width: none;
-  }
-
-  .course-toolbar-actions {
-    gap: 1rem;
-  }
-}
-
-@media (max-width: 44rem) {
-  .course-learning {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-
-  .course-toolbar {
-    position: relative;
-    flex-wrap: wrap;
-    padding-block: 0.75rem;
-    gap: 0.35rem;
-  }
-
-  .course-toolbar-actions {
-    gap: 0.9rem;
-    width: 100%;
-  }
-
-  .course-toolbar-actions .button-primary {
-    margin-left: auto;
-  }
-
-  .course-heading h1 {
-    font-size: var(--title-page);
-  }
-
-  .course-heading .lede {
-    font-size: 1.0625rem;
-  }
-
-  .course-visual figcaption {
-    margin-inline: 0;
-  }
-
-  .course-details {
-    margin-top: 3rem;
-    padding-top: 2rem;
-  }
-
-  .course-learning .chapters a {
-    min-height: 3.4rem;
-  }
-}
-
-@media screen and (prefers-color-scheme: dark) {
-  .course-heading h1 {
-    background-image: linear-gradient(105deg, #e1f3ff, #8dbfe2);
-  }
-}
-
-/* Restored shared visual direction from the Apple-inspired revision. */
-.site-header {
-  position: relative;
-  padding-block: .65rem;
-  padding-inline: max(clamp(1rem, 4vw, 2.5rem), calc((100vw - var(--page)) / 2 + 2.5rem));
-  background: var(--paper);
-  backdrop-filter: none;
-}
-.brand { font-size: 1rem; font-weight: 600; letter-spacing: -.025em; }
-.brand-mark { width: 1.6rem; height: 1.6rem; }
-.top-nav { font-size: .8125rem; }
-.top-nav a { padding-inline: .75rem; }
-.top-nav a[aria-current="page"] { background: transparent; color: var(--ink); }
-.top-nav a:hover { background: transparent; color: var(--accent); }
-.page-head { max-width: 62rem; }
-.page-head .lede { max-width: 52rem; }
-.page-head h1 { letter-spacing: -.025em; }
-/* The same ramp a course page uses for its title (.course-heading h1), so that
-   arriving at Courses, Research, Group, Publications or the CV does not feel
-   like stepping down a level from the home page. These used to top out at
-   3.25rem -- 52px against a course page's 75px -- and the section pages read
-   as the small ones of the site. */
-.page-head h1.kicker-title {
-  font-family: var(--sans);
-  font-size: var(--title-page);
-  font-weight: 650;
-  line-height: 1.06;
-  letter-spacing: -.045em;
-  text-transform: none;
-  text-wrap: balance;
-}
-.hero { max-width: none; padding-block: 1rem 3.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--line); }
-.hero-with-portrait { grid-template-columns: minmax(0, 1fr) auto; gap: 3rem; }
-.hero-portrait { width: clamp(10rem, 19vw, 16rem); border-radius: 24px; }
-.hero h1 { font-size: var(--title-site); letter-spacing: -.045em; }
-.hero h1, .page-head h1.kicker-title {
-  color: #123e5c;
-  background: linear-gradient(105deg, #082e46, #608eaf);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.hero .lede { max-width: 44rem; font-size: 1.25rem; line-height: 1.6; }
-.cards { gap: 1.5rem; }
-.card { border-color: transparent; background: var(--wash); box-shadow: none; border-radius: 22px; padding: 1.6rem; overflow: hidden; }
-.card:hover { border-color: var(--line); background: var(--wash); box-shadow: none; }
-.card-image { width: calc(100% + 3.2rem); margin: -1.6rem -1.6rem .6rem; object-fit: contain; background: #fff; border-bottom: 0; border-radius: 22px 22px 0 0; }
-.course-card .card-image { aspect-ratio: 2 / 1; object-fit: cover; background: #edf4fa; }
-.course-card h3 { font-size: 1.45rem; }
-.card h2, .card h3 { letter-spacing: -.035em; }
-.card-text { line-height: 1.6; }
-.research-overview {
-  margin-bottom: clamp(3rem, 6vw, 4.5rem);
-}
-.research-context {
-  max-width: 52rem;
-  padding-top: clamp(2rem, 4vw, 3rem);
-  border-top: 1px solid var(--line);
-}
-.research-context h2 {
-  font-size: var(--title-section);
-  letter-spacing: -.035em;
-}
-.highlight-card { min-height: 0; padding: 1.5rem; border: 0; }
-.highlight-card:hover { background: var(--wash); }
-.card-meta { font-size: .8125rem; }
-.card-more { font-size: .875rem; font-weight: 600; padding-top: 1rem; }
-.card-more > span { float: right; }
-.section-head { border-bottom-width: 1px; padding-bottom: .85rem; }
-.section-head h2 { font-size: 1.65rem; }
-.home-prose { max-width: 46rem; }
-.home-prose h2 { font-size: 2rem; letter-spacing: -.04em; }
-.figure img.diagram { filter: none; mix-blend-mode: normal; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
-.figure figcaption { padding-left: 1rem; border-left: 2px solid var(--accent-line); margin-top: 1rem; }
-.course-visual figcaption { padding: 0; border: 0; }
-.split-main { min-width: 0; }
-.factbox p { overflow-wrap: anywhere; }
-.project-intro { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 4vw, 3.5rem); align-items: start; margin-bottom: 2.5rem; }
-.project-intro .page-head, .project-intro .hero-figure { margin: 0; }
-/* A project title is raised too, but not to the full section-page size: it
-   sits in the narrower left column of a two-column intro, and at 75px a title
-   like "Attosecond imaging of plasmonic near fields" breaks into five lines. */
-.project-intro .page-head h1 {
-  font-size: var(--title-page);
-  line-height: 1.06;
-  text-wrap: balance;
-}
-/* Widened from .9fr so the title above has room at the shared page size. */
-.project-intro { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); }
-.project-intro .lede { font-size: 1.125rem; line-height: 1.7; }
-.project-intro figcaption { font-size: .875rem; }
-.project-intro:has(> :only-child) { grid-template-columns: 1fr; }
-@media screen and (prefers-color-scheme: dark) {
-  :root { --accent: #80baff; --accent-soft: #18293c; --accent-line: #365579; }
-  .hero h1, .page-head h1.kicker-title { background-image: linear-gradient(105deg, #e1f3ff, #8dbfe2); }
-}
-@media (max-width: 64rem) { .project-intro { grid-template-columns: 1fr; } }
-@media (max-width: 44rem) {
-  .hero-with-portrait { grid-template-columns: 1fr; gap: 1.5rem; }
-  .hero-portrait { order: -1; width: 6rem; border-radius: 18px; }
-  .hero .lede { font-size: 1.0625rem; }
-}
-@media (forced-colors: active) {
-  .course-heading h1, .hero h1, .page-head h1.kicker-title { background: none; -webkit-text-fill-color: currentColor; }
-}
-
-
-/* ------------------------------------------------ layout proportion ------ */
-/* Three places where the pieces of a page were not in proportion with each
-   other. All three are the same fault in different clothes: two blocks that
-   sit side by side, or above one another, at widths that were never chosen
-   to relate. */
-
-/* 1. A project page. The intro is a two-column grid: heading and summary on
-   the left, figure and caption on the right. The right side is always the
-   taller of the two, so `align-items: start` left a void beside the picture.
-   Centring the short column against the tall one turns that gap into margin
-   above and below, which reads as deliberate. The tags now live in this
-   column too (see build_project_page), which shortens the gap to begin with. */
-.project-intro { align-items: center; }
-.project-intro-text { min-width: 0; }
-.project-intro-text .tags { margin-top: 1.5rem; }
-.project-intro .hero-figure img { width: 100%; }
-
-/* 2. Research cards. Two faults. The images are figures on white, dropped
-   into a card tinted with --wash, so every card had a hard white rectangle
-   glued to its top at whatever height the image happened to be. Fixing the
-   aspect ratio makes the images agree with each other, `contain` keeps the
-   whole figure visible, and the white is now an explicit panel with a rule
-   under it rather than an accident of the artwork. */
-.project-card .card-image {
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
-  object-position: center;
-  background: #fff;
-  padding: 0.5rem;
-  border-bottom: 1px solid var(--line);
-}
-/* A faint diagonal hatch, not a plain tint. A blank panel the same colour as
-   the card reads as an image that failed to load; a hatch reads as a space
-   deliberately left empty, which is what it is -- this project has no figure
-   yet. */
-.card-image-blank {
-  aspect-ratio: 16 / 9;
-  background:
-    repeating-linear-gradient(135deg,
-      var(--line) 0 1px,
-      transparent 1px 11px),
-    linear-gradient(135deg, var(--accent-soft), var(--wash));
-  border-bottom: 1px solid var(--line);
-}
-/* Four projects at 21rem minimum gave three across and one stranded on its
-   own row. A wider minimum gives two-by-two, which also makes each figure
-   twice the size. */
-.research-overview { grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr)); }
-
-/* 3. The group page. The bio ran the full width of the content column -- about
-   120 characters a line, far past comfortable reading -- while the joining box
-   below it was capped at the prose measure, so the two blocks shared an edge on
-   the left and nothing on the right. One width for both. */
-.person, .callout { max-width: calc(var(--prose) + 6rem); }
-.person-bio { max-width: none; }
-
-@media (max-width: 64rem) {
-  .project-intro { align-items: start; }
-}
-
-/* -------------------------------------------------------------- print ---- */
+/* ---------------------------------------------------------------- print -- */
 
 @media print {
-  .site-header, .site-footer, .skip-link, .actions, .back { display: none; }
-  body { background: #fff; color: #000; font-size: 11pt; }
-  main { max-width: none; padding: 0; }
-  .card, .factbox, .callout { break-inside: avoid; border: 1px solid #ccc; }
-  .split { display: block; }
-  .course-toolbar { display: none; }
-  .course-learning { display: block; }
-  .project-intro { display: block; }
-  .figure { break-inside: avoid; }
-  .course-heading h1, .hero h1, .page-head h1.kicker-title {
-    background: none;
-    -webkit-text-fill-color: #000;
-  }
-  a { color: #000; text-decoration: underline; }
+  .site-header, .site-footer, .course-toolbar, .hero picture { display: none; }
+  .hero, .hero .lede, .hero-role { color: #000; background: none; min-height: 0; }
+  .tile::before { background: none; }
 }

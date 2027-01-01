@@ -5,49 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chapter 3: Linear Algebra | Mathematical Methods in the Physical Sciences</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=a59c8a17">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=9838cff9">
   <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../assets/js/main.js?v=a59c8a17"></script>
+  <script defer src="../../assets/js/main.js?v=9838cff9"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../index.html">
+  <a class="brand" href="../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Mathematical Methods in the Physical Sciences</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../index.html">Home</a>
-    <a href="../../toc.html">Contents</a>
-    <a href="../../projects.html">Projects</a>
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/math-methods/index.html">&larr; Mathematical Methods</a></nav>
 <main class="layout" id="main">
   <aside class="sidebar">
   <div class="sidebar-inner">
-    <p class="sidebar-kicker">Chapter 3</p>
-    <h2>Linear Algebra</h2>
+    <h2>In this chapter</h2>
     <nav class="chapter-toc" aria-label="Chapter contents">
       <a class="toc-level-2" href="#sec-3-linear-equations"><span>3.1 Linear Equations</span></a>
 <a class="toc-level-2" href="#sec-3-system-of-linear-equations"><span>3.2 System of Linear Equations</span></a>
@@ -184,7 +170,7 @@
     <h2 id="sec-3-linear-equations"><span class="sec-number">3.1</span>Linear Equations</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=db0n02xO-fA&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 7, Part 1: Linear Equations and Matrix Representation (0:00)</span></a></p>
 <p>Many problems in physics, engineering, and applied mathematics reduce to solving <strong>systems of linear equations</strong>: examples include Kirchhoff’s circuit laws, equilibrium conditions in mechanics, and eigenvalue problems in quantum mechanics.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear Equation</span></header><p>A <strong>linear equation</strong> in the variables <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear Equation</span></header><p>A <strong>linear equation</strong> in the variables <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>x</mi>
     <mn>1</mn>
@@ -225,7 +211,7 @@
         </msub>
         <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>n</mi>
@@ -401,7 +387,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.2">(3.2)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Classification practice</span></header><p>Classify each equation as linear or not:</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Classification practice</span></header><p>Classify each equation as linear or not:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -527,7 +513,7 @@
 <p>The number of variables does not matter: an equation in ten variables can be linear, and an equation in one variable can fail to be — only the <em>powers</em> matter.</p></section>
 <h2 id="sec-3-system-of-linear-equations"><span class="sec-number">3.2</span>System of Linear Equations</h2>
 <p>For two variables, each linear equation is a line. The solution(s) of a system are the intersection point(s) of those lines.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">A system with a unique solution</span></header><p>Solve</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">A system with a unique solution</span></header><p>Solve</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -755,7 +741,7 @@
 <p>These do <em>not</em> change the solution set. That is the whole justification for row reduction: each operation is reversible, so the system you end up with has exactly the same solutions as the one you started with, while being far easier to read them off from.</p>
 <h3 id="sec-3-row-echelon-form-ref-and-reduced-row-echelon-form-rref"><span class="sec-number">3.2.3</span>Row Echelon Form (REF) and Reduced Row Echelon Form (RREF)</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=db0n02xO-fA&amp;t=304s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 7, Part 2: Row Echelon Form and RREF (5:04)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Row Echelon Form (REF)</span></header><p>A matrix is in <strong>row echelon form</strong> if:</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Row Echelon Form (REF)</span></header><p>A matrix is in <strong>row echelon form</strong> if:</p>
 <ol><li><p>all nonzero rows appear above any rows consisting entirely of zeros;</p></li><li><p>in each nonzero row, the first nonzero entry (called the <strong>leading entry</strong> or <strong>pivot</strong>) is to the right of the leading entry in the row above;</p></li><li><p>all entries <em>below</em> each leading entry are zero.</p></li></ol>
 <p><strong>Important:</strong> In REF, pivots <span class="underline">do not need</span> to be <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
@@ -846,7 +832,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.7">(3.7)</span></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Seeing the echelon</span></header><p>Circle the pivots <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Seeing the echelon</span></header><p>Circle the pivots <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
@@ -855,7 +841,7 @@
 </math></span> and ring the zeros below them: the pivots go down a staircase, one row down and at least one column right at each step. That staircase is the <em>echelon</em> the name refers to.</p>
 <div class="centered"><figure id="chapter-03-fig-2" class="figure"><img src="assets/img/ch03_fig8_ref_staircase.png" class="diagram" alt="The REF example: pivots circled, the zeros below them ringed, and the echelon staircase under the pivots." loading="lazy" style="--figure-width: 50%;"><figcaption>Figure 3.2. The REF example: pivots circled, the zeros below them ringed, and
 			the echelon staircase under the pivots.</figcaption></figure></div></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Reduced Row Echelon Form (RREF)</span></header><p>A matrix is in <strong>reduced row echelon form</strong> if:</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Reduced Row Echelon Form (RREF)</span></header><p>A matrix is in <strong>reduced row echelon form</strong> if:</p>
 <ol><li><p>it is already in REF;</p></li><li><p>each leading entry is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
 </math></span>;</p></li><li><p>each leading <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -992,10 +978,10 @@
 </math><span class="eqn-number" id="mjx-eqn:3.9">(3.9)</span></div>
 <p>Pivot in column 3 has nonzero entries <em>above</em> it, violating (iii).</p></section>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=db0n02xO-fA&amp;t=951s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 7, Part 4: Solutions of Linear Systems and Rank (15:51)</span></a></p>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Rank</span></header><p>of a matrix equals the number of pivots (nonzero rows) in its RREF.</p></section>
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Rank</span></header><p>of a matrix equals the number of pivots (nonzero rows) in its RREF.</p></section>
 <h2 id="sec-3-gauss-jordan-reduction"><span class="sec-number">3.3</span>Gauss–Jordan Reduction</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=db0n02xO-fA&amp;t=508s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 7, Part 3: Gauss-Jordan Reduction (8:28)</span></a></p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">I   (Unique solution)</span></header><p>System:</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">I   (Unique solution)</span></header><p>System:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1323,7 +1309,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.12">(3.12)</span></div>
-<p>This is RREF; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>This is RREF; <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-auto-op="false">rank</mi>
   </mrow>
@@ -1342,8 +1328,8 @@
   <mo>=</mo>
   <mi>n</mi>
   <mo stretchy="false">⇒</mo>
-</math></span> unique solution.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">The picture behind each row operation</span></header><p>The same system can be reduced along another path, as in the lecture: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> unique solution.</p></section>
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">The picture behind each row operation</span></header><p>The same system can be reduced along another path, as in the lecture: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
     <mn>2</mn>
@@ -1449,7 +1435,7 @@
   <mn>2</mn>
   <mo stretchy="false">)</mo>
 </math></span> does not.</figcaption></figure></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">II   (Infinitely many solutions)</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">II   (Infinitely many solutions)</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -1599,7 +1585,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.13">(3.13)</span></div>
-<p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-auto-op="false">rank</mi>
   </mrow>
@@ -1618,7 +1604,7 @@
   <mo>&lt;</mo>
   <mn>2</mn>
   <mo stretchy="false">⇒</mo>
-</math></span> infinitely many solutions. Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> infinitely many solutions. Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>x</mi>
     <mn>2</mn>
@@ -1669,7 +1655,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.14">(3.14)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">III   (Inconsistent)</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">III   (Inconsistent)</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -2043,7 +2029,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.17">(3.17)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">IV   (Unique solution)</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">IV   (Unique solution)</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -2873,7 +2859,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.22">(3.22)</span></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">The reduction path is not unique</span></header><p>Any valid sequence of row operations reaches the same RREF, so choose convenient ones. In Example IV the swap of step</p>
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">The reduction path is not unique</span></header><p>Any valid sequence of row operations reaches the same RREF, so choose convenient ones. In Example IV the swap of step</p>
 <div class="math-block"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mrow class="mml-boxed">
     <mrow data-mjx-texclass="ORD">
@@ -2950,14 +2936,14 @@
   <mn>1</mn>
   <mo stretchy="false">)</mo>
 </math></span> into all three original equations — is what guarantees that no arithmetic slip survived either path.</p></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Rank Conditions for Solutions of Linear Systems</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Rank Conditions for Solutions of Linear Systems</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span> be the number of unknowns, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
 </math></span> the coefficient matrix, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span> the augmented matrix of a linear system.</p>
-<ul><li><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ul><li><p>If <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-auto-op="false">rank</mi>
   </mrow>
@@ -2973,7 +2959,7 @@
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <mi>n</mi>
-</math></span>: <strong>Unique solution</strong></p></li><li><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: <strong>Unique solution</strong></p></li><li><p>If <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-auto-op="false">rank</mi>
   </mrow>
@@ -2989,9 +2975,9 @@
   <mo stretchy="false">)</mo>
   <mo>&lt;</mo>
   <mi>n</mi>
-</math></span>: <strong>Infinitely many solutions</strong> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: <strong>Infinitely many solutions</strong> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">⇒</mo>
-</math></span> at least one free variable)</p></li><li><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> at least one free variable)</p></li><li><p>If <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-auto-op="false">rank</mi>
   </mrow>
@@ -3005,8 +2991,8 @@
   <mo stretchy="false">(</mo>
   <mi>A</mi>
   <mo stretchy="false">)</mo>
-</math></span>: <strong>No solution (inconsistent system)</strong></p></li></ul></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Common mistake</span></header><p>In case (a) it is not enough that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: <strong>No solution (inconsistent system)</strong></p></li></ul></section>
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Common mistake</span></header><p>In case (a) it is not enough that <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-auto-op="false">rank</mi>
   </mrow>
@@ -3020,7 +3006,7 @@
   <mo stretchy="false">(</mo>
   <mi>A</mi>
   <mo stretchy="false">)</mo>
-</math></span>: the common rank must equal <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: the common rank must equal <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span>, the number of unknowns. Equal ranks <em>below</em> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
@@ -3160,7 +3146,7 @@
 <h2 id="sec-3-determinants"><span class="sec-number">3.4</span>Determinants</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=db0n02xO-fA&amp;t=1180s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 7, Part 5: Determinants (19:40)</span></a></p>
 <p>Determinants provide a compact way of associating a scalar quantity with a square matrix. They are especially useful for testing invertibility and for solving systems of linear equations.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Determinant of a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Determinant of a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mo>×</mo>
   <mn>2</mn>
@@ -3268,7 +3254,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.25">(3.25)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">A <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">A <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mo>×</mo>
   <mn>2</mn>
@@ -3344,7 +3330,7 @@
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mn>1</mn>
         <mo>×</mo>
         <mn>1</mn>
@@ -3390,7 +3376,7 @@
   <mo>=</mo>
   <mn>2</mn>
 </math></span>; the sign is negative because turning from the first column to the second is clockwise. A zero determinant would mean a flat parallelogram: parallel columns.</p>
-<div class="centered"><figure id="chapter-03-fig-7" class="figure"><img src="assets/img/ch03_fig10_det_area.png" class="diagram" alt="(M) = -2 as a signed area: the columns of M span a parallelogram of area 2, traversed clockwise." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 3.7. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-03-fig-7" class="figure"><img src="assets/img/ch03_fig10_det_area.png" class="diagram" alt="det (M) = -2 as a signed area: the columns of M span a parallelogram of area 2, traversed clockwise." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 3.7. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -3407,7 +3393,7 @@
 			parallelogram of area <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
 </math></span>, traversed clockwise.</figcaption></figure></div></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Determinant of a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Determinant of a <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3</mn>
   <mo>×</mo>
   <mn>3</mn>
@@ -3606,7 +3592,7 @@
     </mrow>
   </msup>
 </math></span>.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Cofactor</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Cofactor</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -3664,7 +3650,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.28">(3.28)</span></div></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Cofactor Expansion</span></header><p>Expanding along row <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Cofactor Expansion</span></header><p>Expanding along row <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
 </math></span>:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -3766,7 +3752,7 @@
 </math><span class="eqn-number" id="mjx-eqn:3.29">(3.29)</span></div>
 <p>Any row or column works the same way: expanding along row <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>i</mi>
-</math></span> gives the sum <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> gives the sum <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -3820,8 +3806,8 @@
     </msup>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span>.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">The signs form a checkerboard</span></header><p>The sign <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></section>
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">The signs form a checkerboard</span></header><p>The sign <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
@@ -3962,7 +3948,7 @@
   <mo stretchy="false">⟹</mo>
 </math></span> determinant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo>=</mo>
-</math></span> product of diagonal entries.</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> product of diagonal entries.</p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow class="mml-boxed">
     <mrow data-mjx-texclass="ORD">
       <mstyle displaystyle="true" scriptlevel="0">
@@ -3989,7 +3975,7 @@
       </mstyle>
     </mrow>
   </mrow>
-</math></span>.</p></li></ul></section>
+</math></span></span>.</p></li></ul></section>
 <section class="callout example"><header>Example</header><p>Compute the determinant:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -4157,7 +4143,7 @@
         <mo stretchy="false">(</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>4</mn>
         <mo stretchy="false">)</mo>
@@ -4165,7 +4151,7 @@
         <mn>0</mn>
         <mo stretchy="false">)</mo>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mn>2</mn>
         <mo stretchy="false">(</mo>
         <mo stretchy="false">(</mo>
@@ -4174,7 +4160,7 @@
         <mo stretchy="false">(</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>4</mn>
         <mo stretchy="false">)</mo>
@@ -4182,7 +4168,7 @@
         <mn>2</mn>
         <mo stretchy="false">)</mo>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mn>3</mn>
         <mo stretchy="false">(</mo>
         <mo stretchy="false">(</mo>
@@ -4191,7 +4177,7 @@
         <mo stretchy="false">(</mo>
         <mn>0</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>1</mn>
@@ -4214,13 +4200,13 @@
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mn>2</mn>
         <mo stretchy="false">(</mo>
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>8</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mn>3</mn>
         <mo stretchy="false">(</mo>
         <mn>2</mn>
@@ -4355,7 +4341,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.35">(3.35)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">A <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">A <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>4</mn>
   <mo>×</mo>
   <mn>4</mn>
@@ -4538,7 +4524,7 @@
   <mo form="prefix" lspace="0em" rspace="0em">+</mo>
   <mn>21</mn>
 </math></span>.</p>
-<div class="centered"><figure id="chapter-03-fig-8" class="figure"><img src="assets/img/ch03_fig11_cofactor_strike.png" class="diagram" alt="Expanding (N) along row 3: strike out row 3 and column 2; the minor left over is the 33 matrix of the previous example." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 3.8. Expanding <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-03-fig-8" class="figure"><img src="assets/img/ch03_fig11_cofactor_strike.png" class="diagram" alt="Expanding det (N) along row 3: strike out row 3 and column 2; the minor left over is the 3×3 matrix of the previous example." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 3.8. Expanding <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -4560,7 +4546,7 @@
 </math></span> matrix of the previous example.</figcaption></figure></div></section>
 <h2 id="sec-3-cramer-s-rule"><span class="sec-number">3.5</span>Cramer's Rule</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=db0n02xO-fA&amp;t=1568s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 7, Part 6: Cramer's Rule (26:08)</span></a></p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Cramer's Rule</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Cramer's Rule</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
 </math></span> be an <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
@@ -4894,7 +4880,7 @@
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
@@ -5004,7 +4990,7 @@
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
@@ -5040,7 +5026,7 @@
         <mo stretchy="false">(</mo>
         <mn>4</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>5</mn>
         <mo stretchy="false">)</mo>
@@ -5158,7 +5144,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.45">(3.45)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Cramer's rule on the system of Gauss–Jordan Example I</span></header><p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Cramer's rule on the system of Gauss–Jordan Example I</span></header><p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>x</mi>
     <mn>1</mn>
@@ -5261,7 +5247,7 @@
             <mo form="prefix" lspace="0em" rspace="0em">−</mo>
             <mn>1</mn>
             <mo stretchy="false">)</mo>
-            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mo>−</mo>
             <mn>1</mn>
             <mo>×</mo>
             <mn>1</mn>
@@ -5272,7 +5258,7 @@
             <mo form="prefix" lspace="0em" rspace="0em">−</mo>
             <mn>1</mn>
             <mo stretchy="false">)</mo>
-            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mo>−</mo>
             <mn>1</mn>
             <mo>×</mo>
             <mn>1</mn>
@@ -5415,7 +5401,7 @@
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
   <mo stretchy="false">)</mo>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -5458,7 +5444,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>x</mi>
     <mn>1</mn>
@@ -5488,7 +5474,7 @@
   <mo>,</mo>
   <mn>1</mn>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mn>2</mn>
   <mo stretchy="false">(</mo>
   <mn>1</mn>
@@ -5786,7 +5772,7 @@
   </msub>
 </math></span> are the components.</p>
 <h3 id="sec-3-magnitude-of-a-vector">Magnitude of a Vector</h3>
-<figure id="chapter-03-fig-10" class="figure"><img src="assets/img/vec_2.png" class="diagram" alt="A vector in two-dimensional space. Any vector a in the plane can be written as a = ax i + ay j, where i and j are unit vectors along the x- and y-axes, and ax, ay are the components." loading="lazy" style="--figure-width: 30%;"><figcaption>Figure 3.10. A vector in two-dimensional space. Any vector <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-03-fig-10" class="figure"><img src="assets/img/ch03_fig_vec_2.png" class="diagram" alt="A vector in two-dimensional space. Any vector a in the plane can be written as a = ax i + ay j, where i and j are unit vectors along the x- and y-axes, and ax, ay are the components." loading="lazy" style="--figure-width: 30%;"><figcaption>Figure 3.10. A vector in two-dimensional space. Any vector <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -5794,7 +5780,7 @@
     </mover>
   </mrow>
 </math></span> in the plane can be written as
-		<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+		<span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -5823,7 +5809,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span>,
+</math></span></span>,
 		where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -5928,7 +5914,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.51">(3.51)</span></div>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Components and angle in 2D</span></header><p>In the plane, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Components and angle in 2D</span></header><p>In the plane, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -5993,7 +5979,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>cos</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -6058,7 +6044,7 @@
   </msub>
   <mo>&gt;</mo>
   <mn>0</mn>
-</math></span>. For example <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. For example <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -6085,7 +6071,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span> has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <mo>=</mo>
   <mn>2</mn>
@@ -6693,7 +6679,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mrow data-mjx-texclass="ORD">
           <mover accent="true">
             <mi>c</mi>
@@ -6771,7 +6757,7 @@
     </mover>
   </mrow>
 </math></span>.</p>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">The dot product as a shadow</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">The dot product as a shadow</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>b</mi>
   <mspace width="0.167em" /><mi>cos</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
@@ -6842,7 +6828,7 @@
     </mover>
   </mrow>
 </math></span>.</p>
-<div class="centered"><figure id="chapter-03-fig-11" class="figure"><img src="assets/img/ch03_fig13_dot_projection.png" class="diagram" alt="The shadow b() of b on a; ab = a\,b()." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 3.11. The shadow <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-03-fig-11" class="figure"><img src="assets/img/ch03_fig13_dot_projection.png" class="diagram" alt="The shadow b cos (θ) of b on a; a·b = a b cos (θ)." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 3.11. The shadow <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>b</mi>
   <mspace width="0.167em" /><mi>cos</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
@@ -6865,7 +6851,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span>; <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>; <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -6892,7 +6878,7 @@
     <mi>θ</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span>.</figcaption></figure></div></section>
+</math></span></span>.</figcaption></figure></div></section>
 <h3 id="sec-3-component-formula">Component Formula</h3>
 <p>Write the vectors in components:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -7108,7 +7094,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>x</mi>
@@ -7132,7 +7118,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>x</mi>
@@ -7191,7 +7177,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>y</mi>
@@ -7215,7 +7201,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>y</mi>
@@ -7274,7 +7260,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>z</mi>
@@ -7298,7 +7284,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>z</mi>
@@ -7540,7 +7526,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.66">(3.66)</span></div>
-<p>is equivalent to the geometric definition <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>is equivalent to the geometric definition <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -7564,7 +7550,7 @@
     <mi>θ</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span>.</p>
+</math></span></span>.</p>
 <section class="callout example"><header>Example</header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -7621,14 +7607,14 @@
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
         <mo stretchy="false">(</mo>
         <mn>0</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mo stretchy="false">(</mo>
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>1</mn>
@@ -7648,7 +7634,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.67">(3.67)</span></div>
 <p>Since the dot product is negative, the angle between the vectors is obtuse.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Finding the angle between two vectors</span></header><p>Let</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Finding the angle between two vectors</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -7715,14 +7701,14 @@
         <mo stretchy="false">(</mo>
         <mn>3</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
         <mo stretchy="false">(</mo>
         <mn>0</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
@@ -7966,7 +7952,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.74">(3.74)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">An angle read off exactly</span></header><p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">An angle read off exactly</span></header><p>For <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -7997,7 +7983,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>b</mi>
@@ -8157,7 +8143,7 @@
   <mi>n</mi>
 </math></span>-Dimensional Space</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=BQSYPu0a8Ck&amp;t=1058s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 8, Part 5: Dot and Cross Products in n Dimensions (17:38)</span></a></p>
-<figure id="chapter-03-fig-12" class="figure"><img src="assets/img/vec_n.png" class="diagram" alt="A vector in n-dimensional space. Any vector a can be expressed as a linear combination of the basis vectors \e1,e2,,en\ with components (a1,a2,,an)." loading="lazy" style="--figure-width: 30%;"><figcaption>Figure 3.12. A vector in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-03-fig-12" class="figure"><img src="assets/img/ch03_fig_vec_n.png" class="diagram" alt="A vector in n-dimensional space. Any vector a can be expressed as a linear combination of the basis vectors \e1,e2,…,en\ with components (a1,a2,…,an)." loading="lazy" style="--figure-width: 30%;"><figcaption>Figure 3.12. A vector in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span>-dimensional space. Any vector <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
@@ -8166,7 +8152,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span> can be expressed as a linear combination of the basis vectors <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> can be expressed as a linear combination of the basis vectors <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">{</mo>
   <msub>
     <mrow data-mjx-texclass="ORD">
@@ -8200,7 +8186,7 @@
     <mi>n</mi>
   </msub>
   <mo fence="false" stretchy="false">}</mo>
-</math></span> with components <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> with components <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <msub>
     <mi>a</mi>
@@ -8318,7 +8304,7 @@
 <h3 id="sec-3-kronecker-delta-and-the-dot-product-in-n-dimensions">Kronecker Delta and the Dot Product in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span> Dimensions</h3>
-<p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Let <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">{</mo>
   <msub>
     <mrow data-mjx-texclass="ORD">
@@ -8352,7 +8338,7 @@
     <mi>n</mi>
   </msub>
   <mo fence="false" stretchy="false">}</mo>
-</math></span> be the standard orthonormal basis in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> be the standard orthonormal basis in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mrow data-mjx-texclass="ORD">
       <mi mathvariant="normal">ℝ</mi>
@@ -8715,7 +8701,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.82">(3.82)</span></div>
-<p>Using <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Using <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -8743,7 +8729,7 @@
       <mi>j</mi>
     </mrow>
   </msub>
-</math></span>:</p>
+</math></span></span>:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -8845,7 +8831,7 @@
 </math><span class="eqn-number" id="mjx-eqn:3.84">(3.84)</span></div>
 <h3 id="sec-3-cross-product">Cross Product</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=BQSYPu0a8Ck&amp;t=665s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 8, Part 4: The Cross Product (11:05)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Cross Product</span></header><p>For two vectors <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Cross Product</span></header><p>For two vectors <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -9007,7 +8993,7 @@
     </mover>
   </mrow>
 </math></span>.</p></li></ul>
-<div class="centered"><figure id="chapter-03-fig-13" class="figure"><img src="assets/img/ch03_fig14_cross_parallelogram.png" class="diagram" alt="|ab| = ab() is the area of the parallelogram of a and b; ab stands perpendicular to it (right-hand rule). Parallel or antiparallel vectors span no area, and ba = -ab points down." loading="lazy" style="--figure-width: 42%;"><figcaption>Figure 3.13. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-03-fig-13" class="figure"><img src="assets/img/ch03_fig14_cross_parallelogram.png" class="diagram" alt="|a×b| = ab sin (θ) is the area of the parallelogram of a and b; a×b stands perpendicular to it (right-hand rule). Parallel or antiparallel vectors span no area, and b×a = -a×b points down." loading="lazy" style="--figure-width: 42%;"><figcaption>Figure 3.13. <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -9033,7 +9019,7 @@
     <mi>θ</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span> is the area of the parallelogram of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is the area of the parallelogram of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -9063,7 +9049,7 @@
     </mover>
   </mrow>
 </math></span> stands perpendicular to it (right-hand rule). Parallel or
-		antiparallel vectors span no area, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+		antiparallel vectors span no area, and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>b</mi>
@@ -9092,7 +9078,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span> points down.</figcaption></figure></div>
+</math></span></span> points down.</figcaption></figure></div>
 <h3 id="sec-3-component-formula-for-the-cross-product">Component Formula for the Cross Product</h3>
 <p>Write the vectors in component form:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -9308,7 +9294,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>x</mi>
@@ -9332,7 +9318,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>x</mi>
@@ -9391,7 +9377,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>y</mi>
@@ -9415,7 +9401,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>y</mi>
@@ -9474,7 +9460,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>z</mi>
@@ -9498,7 +9484,7 @@
           </mover>
         </mrow>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>z</mi>
@@ -10036,7 +10022,7 @@
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
@@ -10126,7 +10112,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.98">(3.98)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">With the determinant, and a check</span></header><p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">With the determinant, and a check</span></header><p>For <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -10155,7 +10141,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>b</mi>
@@ -10185,7 +10171,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span>, expand along the first row:</p>
+</math></span></span>, expand along the first row:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -10273,7 +10259,7 @@
         <mo>+</mo>
         <mn>3</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mrow data-mjx-texclass="ORD">
           <mover accent="true">
             <mi>j</mi>
@@ -10286,7 +10272,7 @@
         <mo>+</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mrow data-mjx-texclass="ORD">
           <mover accent="true">
             <mi>k</mi>
@@ -10326,7 +10312,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.99">(3.99)</span></div>
-<p>The result must be perpendicular to both: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The result must be perpendicular to both: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -10357,7 +10343,7 @@
   <mn>5</mn>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -10388,7 +10374,7 @@
   <mn>10</mn>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>. The usual slip is the sign of the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The usual slip is the sign of the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>j</mi>
@@ -10411,7 +10397,7 @@
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
 </math></span>; this check catches it.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Order and brackets matter</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Order and brackets matter</span></header><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -10440,7 +10426,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span>, and the cross product is <em>not</em> associative: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, and the cross product is <em>not</em> associative: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -10465,7 +10451,7 @@
   </mrow>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> but <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> but <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>i</mi>
@@ -10510,7 +10496,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span>. So <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. So <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -10531,7 +10517,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span> needs brackets. Of the expressions <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> needs brackets. Of the expressions <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -10554,7 +10540,7 @@
     </mover>
   </mrow>
   <mo stretchy="false">)</mo>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -10577,7 +10563,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -10609,7 +10595,7 @@
     </mover>
   </mrow>
   <mo stretchy="false">)</mo>
-</math></span>, only the first is allowed: a number cannot be crossed.</p></section>
+</math></span></span>, only the first is allowed: a number cannot be crossed.</p></section>
 <h3 id="sec-3-levi-civita-symbol-and-the-cross-product">Levi-Civita Symbol and the Cross Product</h3>
 <p>In three dimensions, the cross product of the standard basis vectors is defined by</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -11357,7 +11343,7 @@
 <h3 id="sec-3-matrix-equations"><span class="sec-number">3.7.1</span>Matrix Equations</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=BQSYPu0a8Ck&amp;t=1258s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 8, Part 6: Matrices, Equality and Scalar Multiples (20:58)</span></a></p>
 <p>Two matrices are said to be <strong>equal</strong> if and only if they have the same size (same number of rows and columns) and each corresponding element is equal.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Equality of Matrices</span></header><p>Two matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Equality of Matrices</span></header><p>Two matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
@@ -11539,7 +11525,7 @@
 </math></span>. This operation means multiplying every entry of the matrix by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>λ</mi>
 </math></span>.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Scalar Multiplication of a Matrix</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Scalar Multiplication of a Matrix</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
   <mo>=</mo>
   <mo stretchy="false">(</mo>
@@ -11916,7 +11902,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.117">(3.117)</span></div></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Scalar Multiplication Entry-wise</span></header><p>For any matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Scalar Multiplication Entry-wise</span></header><p>For any matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
   <mo>=</mo>
   <mo stretchy="false">(</mo>
@@ -11963,7 +11949,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.118">(3.118)</span></div>
 <p>In other words, scalar multiplication acts on each entry of the matrix.</p></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Determinant of a Scalar Multiple</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Determinant of a Scalar Multiple</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span> be an <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
@@ -12010,7 +11996,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.119">(3.119)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Scalar multiplication</span></header><p>For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Scalar multiplication</span></header><p>For <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo>=</mo>
   <mrow data-mjx-texclass="INNER">
@@ -12035,7 +12021,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span>, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -12141,7 +12127,7 @@
         <mo stretchy="false">(</mo>
         <mn>8</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>4</mn>
         <mo stretchy="false">)</mo>
@@ -12162,7 +12148,7 @@
 <h3 id="sec-3-matrix-addition"><span class="sec-number">3.7.3</span>Matrix Addition</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=BQSYPu0a8Ck&amp;t=1498s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 8, Part 7: Adding and Multiplying Matrices (24:58)</span></a></p>
 <p>Two matrices of the same size can be added by adding their corresponding elements.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Matrix Addition</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Matrix Addition</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
   <mo>=</mo>
   <mo stretchy="false">(</mo>
@@ -12472,7 +12458,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.124">(3.124)</span></div></section>
 <section class="callout remark"><header>Remark</header><p>We can only add matrices if they have the same dimensions.</p></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Entry-wise Addition</span></header><p>For matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Entry-wise Addition</span></header><p>For matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
   <mo>=</mo>
   <mo stretchy="false">(</mo>
@@ -12533,7 +12519,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.125">(3.125)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Simple Example</span></header><p>Let</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Simple Example</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -12676,7 +12662,7 @@
                 <mi>A</mi>
                 <mo>+</mo>
                 <mo>⋯</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mi>A</mi>
               </mrow>
               <mo>⏟</mo>
@@ -12705,7 +12691,7 @@
 </math></span> equals the number of rows of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
 </math></span>.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Matrix Multiplication</span></header><p>Let</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Matrix Multiplication</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -12832,7 +12818,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.130">(3.130)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">a</span></header><p>Let</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">a</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -12940,7 +12926,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>1</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>2</mn>
                 <mo stretchy="false">)</mo>
@@ -12955,7 +12941,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>5</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>2</mn>
                 <mo stretchy="false">)</mo>
@@ -12970,7 +12956,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>3</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>2</mn>
                 <mo stretchy="false">)</mo>
@@ -12989,7 +12975,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>1</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>1</mn>
                 <mo stretchy="false">)</mo>
@@ -13005,7 +12991,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>5</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>1</mn>
                 <mo stretchy="false">)</mo>
@@ -13021,7 +13007,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>3</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>1</mn>
                 <mo stretchy="false">)</mo>
@@ -13086,7 +13072,7 @@
   <mi>B</mi>
   <mi>A</mi>
 </math></span> cannot be computed because the dimensions do not match.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">b</span></header><p>Let</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">b</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -13176,7 +13162,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>5</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mo form="prefix" lspace="0em" rspace="0em">−</mo>
                 <mn>1</mn>
@@ -13193,7 +13179,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>2</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mo form="prefix" lspace="0em" rspace="0em">−</mo>
                 <mn>1</mn>
@@ -13212,7 +13198,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>5</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>2</mn>
                 <mo stretchy="false">)</mo>
@@ -13229,7 +13215,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>2</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>2</mn>
                 <mo stretchy="false">)</mo>
@@ -13289,7 +13275,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>3</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>2</mn>
                 <mo stretchy="false">)</mo>
@@ -13306,7 +13292,7 @@
                 <mo form="prefix" lspace="0em" rspace="0em">−</mo>
                 <mn>1</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>2</mn>
                 <mo stretchy="false">)</mo>
@@ -13324,7 +13310,7 @@
                 <mo stretchy="false">(</mo>
                 <mn>3</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>3</mn>
                 <mo stretchy="false">)</mo>
@@ -13342,7 +13328,7 @@
                 <mo form="prefix" lspace="0em" rspace="0em">−</mo>
                 <mn>1</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mo stretchy="false">(</mo>
                 <mn>3</mn>
                 <mo stretchy="false">)</mo>
@@ -13399,7 +13385,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.137">(3.137)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Row times column, and a picture of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Row times column, and a picture of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mi>B</mi>
   <mo>≠</mo>
@@ -13477,7 +13463,7 @@
                 <mo form="prefix" lspace="0em" rspace="0em">−</mo>
                 <mn>1</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mn>1</mn>
                 <mo>×</mo>
                 <mn>1</mn>
@@ -13504,7 +13490,7 @@
                 <mo form="prefix" lspace="0em" rspace="0em">−</mo>
                 <mn>1</mn>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <mn>1</mn>
                 <mo>×</mo>
                 <mn>1</mn>
@@ -13543,7 +13529,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.138">(3.138)</span></div>
-<p>while in the other order the product is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>while in the other order the product is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnspacing="1em" rowspacing="4pt">
@@ -13567,7 +13553,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span>. Sending the unit square through each product gives two different parallelograms: doing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Sending the unit square through each product gives two different parallelograms: doing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
 </math></span> then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
@@ -13591,14 +13577,14 @@
     </mrow>
   </msub>
 </math></span>, is a common mistake.)</p>
-<div class="centered"><figure id="chapter-03-fig-14" class="figure"><img src="assets/img/ch03_fig15_ab_vs_ba.png" class="diagram" alt="The unit square (grey) through AB and through BA, for A = bmatrix 2 &amp;amp; 1 \\ -1 &amp;amp; 1 bmatrix, B = bmatrix 1 &amp;amp; -1 \\ 0 &amp;amp; 1 bmatrix." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 3.14. The unit square (grey) through <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-03-fig-14" class="figure"><img src="assets/img/ch03_fig15_ab_vs_ba.png" class="diagram" alt="The unit square (grey) through AB and through BA, for A = bmatrix 2 &amp; 1 \ -1 &amp; 1 bmatrix, B = bmatrix 1 &amp; -1 \ 0 &amp; 1 bmatrix." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 3.14. The unit square (grey) through <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mi>B</mi>
 </math></span> and through <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
   <mi>A</mi>
 </math></span>, for
-			<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+			<span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo>=</mo>
   <mrow data-mjx-texclass="INNER">
@@ -13624,7 +13610,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
   <mo>=</mo>
   <mrow data-mjx-texclass="INNER">
@@ -13650,8 +13636,8 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span>.</figcaption></figure></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Properties of Matrix Multiplication</span></header><ol><li><p>Associativity: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</figcaption></figure></div></section>
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Properties of Matrix Multiplication</span></header><ol><li><p>Associativity: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo stretchy="false">(</mo>
   <mi>B</mi>
@@ -13679,7 +13665,7 @@
 </math></span>.</p></li></ol></section>
 <h3 id="sec-3-commutators-and-anticommutators">Commutators and Anticommutators</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=9V2KDUnEXk0&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 9, Part 1: The Rules of Matrix Algebra (0:00)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Commutator of Matrices</span></header><p>For two square matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Commutator of Matrices</span></header><p>For two square matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
@@ -13772,7 +13758,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.141">(3.141)</span></div></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Anticommutator of Matrices</span></header><p>For two square matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Anticommutator of Matrices</span></header><p>For two square matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
@@ -13851,7 +13837,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.143">(3.143)</span></div></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Determinant of a Product</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Determinant of a Product</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
@@ -14048,7 +14034,7 @@
         <mo stretchy="false">(</mo>
         <mn>4</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
@@ -14076,7 +14062,7 @@
         <mo stretchy="false">(</mo>
         <mn>3</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>0</mn>
         <mo stretchy="false">)</mo>
@@ -14189,7 +14175,7 @@
         <mo stretchy="false">(</mo>
         <mn>12</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>6</mn>
         <mo stretchy="false">)</mo>
@@ -14277,7 +14263,7 @@
 <h2 id="sec-3-zero-identity-and-transpose-of-matrices"><span class="sec-number">3.8</span>Zero, Identity, and Transpose of Matrices</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=9V2KDUnEXk0&amp;t=298s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 9, Part 2: Zero, Identity, Transpose and Hermitian Conjugate (4:58)</span></a></p>
 <h3 id="sec-3-zero-matrix"><span class="sec-number">3.8.1</span>Zero Matrix</h3>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Zero (Null) Matrix</span></header><p>A <strong>zero matrix</strong>, denoted <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Zero (Null) Matrix</span></header><p>A <strong>zero matrix</strong>, denoted <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0</mn>
 </math></span>, is a matrix in which every entry is zero. For any matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
@@ -14349,7 +14335,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.153">(3.153)</span></div></section>
 <h3 id="sec-3-identity-matrix"><span class="sec-number">3.8.2</span>Identity Matrix</h3>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Identity Matrix</span></header><p>The <strong>identity matrix</strong>, denoted <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Identity Matrix</span></header><p>The <strong>identity matrix</strong>, denoted <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>I</mi>
 </math></span>, is a square matrix with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
@@ -14516,7 +14502,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.157">(3.157)</span></div></section>
 <h3 id="sec-3-transpose-of-a-matrix"><span class="sec-number">3.8.3</span>Transpose of a Matrix</h3>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Transpose</span></header><p>The <strong>transpose</strong> of a matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Transpose</span></header><p>The <strong>transpose</strong> of a matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo>=</mo>
   <mo stretchy="false">(</mo>
@@ -14563,7 +14549,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.158">(3.158)</span></div></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Transpose of a Product</span></header><p>For any matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Transpose of a Product</span></header><p>For any matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>B</mi>
@@ -15211,7 +15197,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.171">(3.171)</span></div>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Inverse Matrix</span></header><p>A square matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Inverse Matrix</span></header><p>A square matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span> is <strong>invertible</strong> (or <strong>nonsingular</strong>) if there exists a matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
@@ -15261,7 +15247,7 @@
 </math></span> is called the <strong>inverse</strong> of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span>.</p></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Inverse via Cofactors (Adjugate Formula)</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Inverse via Cofactors (Adjugate Formula)</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span> is an <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
@@ -15423,7 +15409,7 @@
 </math></span> of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span>.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">2×2 inverse</span></header><p>If</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">2×2 inverse</span></header><p>If</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -15509,7 +15495,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.177">(3.177)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">3×3 inverse</span></header><p>Let</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">3×3 inverse</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -15996,7 +15982,7 @@
         <mo stretchy="false">(</mo>
         <mn>6</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mn>0</mn>
         <mo>+</mo>
         <mo stretchy="false">(</mo>
@@ -16100,7 +16086,7 @@
       <mn>1</mn>
     </mrow>
   </msup>
-</math></span> is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>2</mn>
   <mo>−</mo>
@@ -16124,7 +16110,7 @@
   <mo>,</mo>
   <mn>0</mn>
   <mo stretchy="false">)</mo>
-</math></span>, the second <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the second <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>4</mn>
@@ -16151,7 +16137,7 @@
   <mo>,</mo>
   <mn>0</mn>
   <mo stretchy="false">)</mo>
-</math></span> and the third <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and the third <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>2</mn>
   <mo>−</mo>
@@ -16181,7 +16167,7 @@
   <mo>,</mo>
   <mn>1</mn>
   <mo stretchy="false">)</mo>
-</math></span>: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <msup>
     <mi>A</mi>
@@ -16353,7 +16339,7 @@
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
@@ -16834,7 +16820,7 @@
         <mo stretchy="false">(</mo>
         <mn>5</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mstyle displaystyle="false" scriptlevel="0">
           <mfrac>
             <mn>1</mn>
@@ -16871,7 +16857,7 @@
         <mo stretchy="false">(</mo>
         <mn>5</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mstyle displaystyle="false" scriptlevel="0">
           <mfrac>
             <mn>1</mn>
@@ -16927,7 +16913,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.192">(3.192)</span></div></section>
 <h3 id="sec-3-complex-conjugate-of-a-matrix"><span class="sec-number">3.8.5</span>Complex Conjugate of a Matrix</h3>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Complex Conjugate</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Complex Conjugate</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo>=</mo>
   <mo stretchy="false">(</mo>
@@ -17066,7 +17052,7 @@
 </math><span class="eqn-number" id="mjx-eqn:3.194">(3.194)</span></div></section>
 <h3 id="sec-3-hermitian-conjugate-adjoint"><span class="sec-number">3.8.6</span>Hermitian Conjugate (Adjoint)</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=9V2KDUnEXk0&amp;t=298s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 9, Part 2: Zero, Identity, Transpose and Hermitian Conjugate (4:58)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Hermitian Conjugate (Adjoint)</span></header><p>The <strong>Hermitian conjugate</strong> of a matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Hermitian Conjugate (Adjoint)</span></header><p>The <strong>Hermitian conjugate</strong> of a matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
 </math></span>, denoted <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
@@ -17441,7 +17427,7 @@
       <mo stretchy="false">¯</mo>
     </mover>
   </mrow>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnalign="center center" columnspacing="1em" rowspacing="4pt">
@@ -17465,14 +17451,14 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td></tr><tr><td>Symmetric</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td></tr><tr><td>Symmetric</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo>=</mo>
   <msup>
     <mi>A</mi>
     <mi>T</mi>
   </msup>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnalign="center center" columnspacing="1em" rowspacing="4pt">
@@ -17496,7 +17482,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td></tr><tr><td>Anti-symmetric</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td></tr><tr><td>Anti-symmetric</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -17504,7 +17490,7 @@
     <mi>A</mi>
     <mi>T</mi>
   </msup>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnalign="center center" columnspacing="1em" rowspacing="4pt">
@@ -17528,7 +17514,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td></tr><tr><td>Orthogonal</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td></tr><tr><td>Orthogonal</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>A</mi>
     <mrow data-mjx-texclass="ORD">
@@ -17541,7 +17527,7 @@
     <mi>A</mi>
     <mi>T</mi>
   </msup>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnalign="center center" columnspacing="1em" rowspacing="4pt">
@@ -17565,7 +17551,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td></tr><tr><td>Purely imaginary</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td></tr><tr><td>Purely imaginary</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover>
       <mi>A</mi>
@@ -17575,7 +17561,7 @@
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mi>A</mi>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnalign="center center" columnspacing="1em" rowspacing="4pt">
@@ -17599,14 +17585,14 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td></tr><tr><td>Hermitian</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td></tr><tr><td>Hermitian</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>A</mi>
     <mo>†</mo>
   </msup>
   <mo>=</mo>
   <mi>A</mi>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnalign="center center" columnspacing="1em" rowspacing="4pt">
@@ -17633,7 +17619,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td></tr><tr><td>Anti-Hermitian</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td></tr><tr><td>Anti-Hermitian</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>A</mi>
     <mo>†</mo>
@@ -17641,7 +17627,7 @@
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mi>A</mi>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnalign="center center" columnspacing="1em" rowspacing="4pt">
@@ -17666,7 +17652,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td></tr><tr><td>Unitary</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td></tr><tr><td>Unitary</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>A</mi>
     <mrow data-mjx-texclass="ORD">
@@ -17679,7 +17665,7 @@
     <mi>A</mi>
     <mo>†</mo>
   </msup>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
       <mn>1</mn>
@@ -17710,7 +17696,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td></tr><tr><td>Normal</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td></tr><tr><td>Normal</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <msup>
     <mi>A</mi>
@@ -17722,7 +17708,7 @@
     <mo>†</mo>
   </msup>
   <mi>A</mi>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnalign="center center" columnspacing="1em" rowspacing="4pt">
@@ -17746,7 +17732,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span></td></tr></table></div></div>
+</math></span></span></td></tr></table></div></div>
 <h3 id="sec-3-functions-of-matrices"><span class="sec-number">3.8.8</span>Functions of Matrices</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=9V2KDUnEXk0&amp;t=1162s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 9, Part 5: Functions of Matrices (19:22)</span></a></p>
 <p>We can extend the notion of a function of a number to a function of a matrix. In general, a function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -17783,10 +17769,10 @@
         <mo stretchy="false">(</mo>
         <mn>0</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msup>
           <mi>f</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mn>0</mn>
@@ -17797,7 +17783,7 @@
           <mrow>
             <msup>
               <mi>f</mi>
-              <mo data-mjx-alternate="1">″</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
             </msup>
             <mo stretchy="false">(</mo>
             <mn>0</mn>
@@ -17861,7 +17847,7 @@
         <mo>+</mo>
         <msup>
           <mi>f</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mn>0</mn>
@@ -17872,7 +17858,7 @@
           <mrow>
             <msup>
               <mi>f</mi>
-              <mo data-mjx-alternate="1">″</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
             </msup>
             <mo stretchy="false">(</mo>
             <mn>0</mn>
@@ -18502,7 +18488,7 @@
   <mi>A</mi>
 </math></span> in the role of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>i</mi>
-</math></span>. Check: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. Check: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -18531,7 +18517,7 @@
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mi>I</mi>
-</math></span>, like <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, like <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -18635,7 +18621,7 @@
 </math><span class="eqn-number" id="mjx-eqn:3.214">(3.214)</span></div></section>
 <h2 id="sec-3-linear-combinations-and-linear-functions"><span class="sec-number">3.9</span>Linear Combinations and Linear Functions</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=9V2KDUnEXk0&amp;t=1459s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 9, Part 6: Linear Functions and Operators (24:19)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear Combination</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear Combination</span></header><p>Let <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover accent="true">
@@ -18662,7 +18648,7 @@
     </mrow>
     <mi>n</mi>
   </msup>
-</math></span> (or <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> (or <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mrow data-mjx-texclass="ORD">
       <mi mathvariant="normal">ℂ</mi>
@@ -18724,7 +18710,7 @@
     <mn>2</mn>
   </msub>
 </math></span>.</p></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear Scalar Function</span></header><p>A function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear Scalar Function</span></header><p>A function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo>:</mo>
   <msup>
@@ -18811,7 +18797,7 @@
           <mn>1</mn>
         </msub>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>b</mi>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -18834,7 +18820,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.216">(3.216)</span></div>
 <p>Such functions are also called <strong>linear functionals</strong>.</p></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear Vector Function</span></header><p>A vector-valued function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear Vector Function</span></header><p>A vector-valued function <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>F</mi>
@@ -18855,7 +18841,7 @@
     </mrow>
     <mi>m</mi>
   </msup>
-</math></span> is <strong>linear</strong> if, for all scalars <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is <strong>linear</strong> if, for all scalars <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <mo>,</mo>
   <mi>b</mi>
@@ -18935,7 +18921,7 @@
           <mn>1</mn>
         </msub>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>b</mi>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -19031,7 +19017,7 @@
   <mo>=</mo>
   <mn>2</mn>
 </math></span>.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">A straight graph is not enough</span></header><p>A linear function of one variable is a straight line <em>through the origin</em>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">A straight graph is not enough</span></header><p>A linear function of one variable is a straight line <em>through the origin</em>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -19076,7 +19062,7 @@
   </msub>
   <mo>+</mo>
   <mn>1</mn>
-</math></span> while <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> while <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <msub>
@@ -19084,7 +19070,7 @@
     <mn>1</mn>
   </msub>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <msub>
@@ -19106,7 +19092,7 @@
   </msub>
   <mo>+</mo>
   <mn>2</mn>
-</math></span>.</p>
+</math></span></span>.</p>
 <div class="centered"><figure id="chapter-03-fig-15" class="figure"><img src="assets/img/ch03_fig16_linear_or_not.png" class="diagram" alt="Only 2x, a straight line through the origin, is linear; 2x + 1 misses the origin and e^x bends." loading="lazy" style="--figure-width: 38%;"><figcaption>Figure 3.15. Only <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mi>x</mi>
@@ -19122,7 +19108,7 @@
     <mi>x</mi>
   </msup>
 </math></span> bends.</figcaption></figure></div></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear Operator</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear Operator</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">𝒪</mi>
   </mrow>
@@ -19168,7 +19154,7 @@
         <mo stretchy="false">(</mo>
         <mi>A</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>b</mi>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -19214,7 +19200,7 @@
         <mo stretchy="false">(</mo>
         <mi>x</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>b</mi>
         <mi>g</mi>
         <mo stretchy="false">(</mo>
@@ -19301,7 +19287,7 @@
           <mo stretchy="false">(</mo>
           <mi>x</mi>
           <mo stretchy="false">)</mo>
-          <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+          <mo>+</mo>
           <mi>b</mi>
           <mi>g</mi>
           <mo stretchy="false">(</mo>
@@ -19341,7 +19327,7 @@
 <h2 id="sec-3-matrix-operators-and-linear-transformations"><span class="sec-number">3.10</span>Matrix Operators and Linear Transformations</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=9V2KDUnEXk0&amp;t=1459s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 9, Part 6: Linear Functions and Operators (24:19)</span></a></p>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=qWDwWDQkCaY&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 10, Part 1: Linear and Orthogonal Transformations (0:00)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear Transformation</span></header><p>A <strong>linear transformation</strong> (or <strong>linear mapping</strong>) is a function</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear Transformation</span></header><p>A <strong>linear transformation</strong> (or <strong>linear mapping</strong>) is a function</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -19454,7 +19440,7 @@
           <mn>1</mn>
         </msub>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>b</mi>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -19699,12 +19685,12 @@
   <mo stretchy="false">(</mo>
   <msup>
     <mi>x</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>,</mo>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">)</mo>
 </math></span>.</p></li></ul>
@@ -19719,7 +19705,7 @@
               <mtd style="text-align: left">
                 <msup>
                   <mi>x</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msup>
                 <mo>=</mo>
                 <mi>a</mi>
@@ -19734,7 +19720,7 @@
               <mtd style="text-align: left">
                 <msup>
                   <mi>y</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msup>
                 <mo>=</mo>
                 <mi>c</mi>
@@ -19758,7 +19744,7 @@
               <mtd>
                 <msup>
                   <mi>x</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msup>
               </mtd>
             </mtr>
@@ -19766,7 +19752,7 @@
               <mtd>
                 <msup>
                   <mi>y</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msup>
               </mtd>
             </mtr>
@@ -19823,7 +19809,7 @@
               <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
             </mover>
           </mrow>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mi>M</mi>
@@ -19840,7 +19826,7 @@
 </math><span class="eqn-number" id="mjx-eqn:3.227">(3.227)</span></div>
 <h2 id="sec-3-orthogonal-transformations"><span class="sec-number">3.11</span>Orthogonal Transformations</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=qWDwWDQkCaY&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 10, Part 1: Linear and Orthogonal Transformations (0:00)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Orthogonal Matrix</span></header><p>A real square matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Orthogonal Matrix</span></header><p>A real square matrix <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
 </math></span> is called <strong>orthogonal</strong> if</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -20191,7 +20177,7 @@
   <mi>d</mi>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>: the rows are perpendicular unit vectors too. Orthogonal matrices keep lengths, since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>: the rows are perpendicular unit vectors too. Orthogonal matrices keep lengths, since <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
   <mi>M</mi>
   <mrow data-mjx-texclass="ORD">
@@ -20253,9 +20239,9 @@
     <mo stretchy="false">|</mo>
     <mn>2</mn>
   </msup>
-</math></span>.</p>
+</math></span></span>.</p>
 <h3 id="sec-3-determinant-property">Determinant Property</h3>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Determinant of an Orthogonal Matrix</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Determinant of an Orthogonal Matrix</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
 </math></span> is an orthogonal matrix, then</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -20425,7 +20411,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.239">(3.239)</span></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Seeing the determinant</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Seeing the determinant</span></header><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnspacing="1em" rowspacing="4pt">
@@ -20449,7 +20435,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo>=</mo>
   <mn>1</mn>
@@ -20458,7 +20444,7 @@
     <mn>90</mn>
     <mo>∘</mo>
   </msup>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnspacing="1em" rowspacing="4pt">
@@ -20482,7 +20468,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -20491,7 +20477,7 @@
   <mi>x</mi>
 </math></span>-axis: both keep the unit circle, but the reflection turns an asymmetric shape over. A determinant of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
-</math></span> alone does not make a matrix orthogonal: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> alone does not make a matrix orthogonal: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnspacing="1em" rowspacing="4pt">
@@ -20517,7 +20503,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span> has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo>=</mo>
   <mn>1</mn>
@@ -20534,7 +20520,7 @@
 			stretch with determinant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
 </math></span> that is not orthogonal.</figcaption></figure></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">What rotation and reflection mean</span></header><p>A <strong>rotation</strong> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">What rotation and reflection mean</span></header><p>A <strong>rotation</strong> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">+</mo>
@@ -20832,7 +20818,7 @@
     <mn>90</mn>
     <mo>∘</mo>
   </msup>
-</math></span> the product is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> the product is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
     <mtable columnspacing="1em" rowspacing="4pt">
@@ -20855,7 +20841,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span>, the mirror <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the mirror <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <mi>x</mi>
@@ -21064,7 +21050,7 @@
               <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
             </mover>
           </mrow>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mi>r</mi>
@@ -21215,7 +21201,7 @@
               <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
             </mover>
           </mrow>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mrow data-mjx-texclass="ORD">
@@ -21350,7 +21336,7 @@
               <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
             </mover>
           </mrow>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mo stretchy="false">(</mo>
@@ -21423,7 +21409,7 @@
       <mtd>
         <msup>
           <mi>x</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mi>x</mi>
@@ -21449,7 +21435,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mi>x</mi>
@@ -21487,7 +21473,7 @@
               <mtd>
                 <msup>
                   <mi>x</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msup>
               </mtd>
             </mtr>
@@ -21495,7 +21481,7 @@
               <mtd>
                 <msup>
                   <mi>y</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msup>
               </mtd>
             </mtr>
@@ -21633,7 +21619,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.251">(3.251)</span></div>
 <p>is called the <strong>rotation matrix in 2D</strong>.</p>
-<figure id="chapter-03-fig-18" class="figure"><img src="assets/img/ch03_fig5_vector_rotation.png" class="diagram" alt="Active rotation of a vector by angle ." loading="lazy" style="--figure-width: 50%;"><figcaption>Figure 3.18. Active rotation of a vector by angle <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-03-fig-18" class="figure"><img src="assets/img/ch03_fig5_vector_rotation.png" class="diagram" alt="Active rotation of a vector by angle θ." loading="lazy" style="--figure-width: 50%;"><figcaption>Figure 3.18. Active rotation of a vector by angle <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>θ</mi>
 </math></span>.</figcaption></figure>
 <h3 id="sec-3-passive-rotation">Passive Rotation</h3>
@@ -21644,12 +21630,12 @@
   <mo stretchy="false">(</mo>
   <msup>
     <mi>x</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>,</mo>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">)</mo>
 </math></span>. In this case, the relation between old and new coordinates is</p>
@@ -21664,7 +21650,7 @@
               <mtd>
                 <msup>
                   <mi>x</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msup>
               </mtd>
             </mtr>
@@ -21672,7 +21658,7 @@
               <mtd>
                 <msup>
                   <mi>y</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msup>
               </mtd>
             </mtr>
@@ -22168,7 +22154,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.257">(3.257)</span></div>
-<p>The lecture writes the product in the other order, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The lecture writes the product in the other order, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>r</mi>
@@ -22179,7 +22165,7 @@
     <mstyle scriptlevel="0">
       <mspace width="0.167em" />
     </mstyle>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <msub>
@@ -22212,7 +22198,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span>: also a general rotation, but a different one for the same three angles, because rotations do not commute. For example <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: also a general rotation, but a different one for the same three angles, because rotations do not commute. For example <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
     <mi>x</mi>
@@ -22263,7 +22249,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span>, while <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, while <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
     <mi>z</mi>
@@ -22314,7 +22300,7 @@
       <mo stretchy="false" style="padding-bottom:0.06em">ˆ</mo>
     </mover>
   </mrow>
-</math></span>. Note also where the minus sign sits in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Note also where the minus sign sits in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>R</mi>
     <mi>y</mi>
@@ -22329,7 +22315,7 @@
 </math></span> toward <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span>.</p>
-<section class="callout remark"><header>Remark</header><ul><li><p>Each rotation preserves vector length: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header>Remark</header><ul><li><p>Each rotation preserves vector length: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" symmetric="true" form="prefix" lspace="0em" rspace="0em">‖</mo>
     <mrow data-mjx-texclass="ORD">
@@ -22352,7 +22338,7 @@
     </mrow>
     <mo data-mjx-texclass="CLOSE" symmetric="true" form="postfix" lspace="0em" rspace="0em">‖</mo>
   </mrow>
-</math></span>.</p></li><li><p>The determinant distinguishes between a pure rotation (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></li><li><p>The determinant distinguishes between a pure rotation (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">+</mo>
@@ -22366,7 +22352,7 @@
 <h2 id="sec-3-linear-independence"><span class="sec-number">3.14</span>Linear Independence</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=qWDwWDQkCaY&amp;t=843s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 10, Part 4: Linear Independence of Vectors (14:03)</span></a></p>
 <h3 id="sec-3-vectors-61">Vectors</h3>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear Dependence</span></header><p>A set of vectors <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear Dependence</span></header><p>A set of vectors <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">{</mo>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -22391,7 +22377,7 @@
   <mo>,</mo>
   <mo>…</mo>
   <mo fence="false" stretchy="false">}</mo>
-</math></span> is called <strong>linearly dependent</strong> if there exist scalars <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is called <strong>linearly dependent</strong> if there exist scalars <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>k</mi>
     <mn>1</mn>
@@ -22459,7 +22445,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.258">(3.258)</span></div></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear Independence</span></header><p>A set of vectors is <strong>linearly independent</strong> if the <strong>only</strong> solution to</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear Independence</span></header><p>A set of vectors is <strong>linearly independent</strong> if the <strong>only</strong> solution to</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -22766,7 +22752,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span> systematically, write <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> systematically, write <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>k</mi>
     <mn>1</mn>
@@ -22801,7 +22787,7 @@
   </mrow>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> component by component:</p>
+</math></span></span> component by component:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -22925,7 +22911,7 @@
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
   <mo stretchy="false">)</mo>
-</math></span> is a nontrivial solution. Equivalently, the determinant of the components vanishes: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is a nontrivial solution. Equivalently, the determinant of the components vanishes: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">|</mo>
     <mtable columnspacing="1em" rowspacing="4pt">
@@ -22974,7 +22960,7 @@
   <mn>0</mn>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>. Geometrically, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Geometrically, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>c</mi>
@@ -23034,7 +23020,7 @@
   </mrow>
 </math></span>: the three vectors lie in one plane, so they are linearly dependent.</figcaption></figure></div></section>
 <h3 id="sec-3-functions-and-linear-dependence">Functions and Linear Dependence</h3>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear Dependence of Functions</span></header><p>Functions <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear Dependence of Functions</span></header><p>Functions <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>f</mi>
     <mn>1</mn>
@@ -23095,7 +23081,7 @@
         <mo stretchy="false">(</mo>
         <mi>x</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>k</mi>
           <mn>2</mn>
@@ -23107,9 +23093,9 @@
         <mo stretchy="false">(</mo>
         <mi>x</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>k</mi>
           <mi>n</mi>
@@ -23159,7 +23145,7 @@
 </math></span>.</p></section>
 <h3 id="sec-3-wronskian-test-for-independence">Wronskian Test for Independence</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=qWDwWDQkCaY&amp;t=1040s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 10, Part 5: Linear Independence and the Wronskian (17:20)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Wronskian</span></header><p>Given functions <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Wronskian</span></header><p>Given functions <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>f</mi>
     <mn>1</mn>
@@ -23232,7 +23218,7 @@
                 <msubsup>
                   <mi>f</mi>
                   <mn>1</mn>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msubsup>
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
@@ -23242,7 +23228,7 @@
                 <msubsup>
                   <mi>f</mi>
                   <mn>2</mn>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msubsup>
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
@@ -23255,7 +23241,7 @@
                 <msubsup>
                   <mi>f</mi>
                   <mi>n</mi>
-                  <mo data-mjx-alternate="1">′</mo>
+                  <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
                 </msubsup>
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
@@ -23343,7 +23329,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.266">(3.266)</span></div></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Wronskian Test</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Wronskian Test</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>W</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -23372,7 +23358,7 @@
 </math></span> are <strong>linearly independent</strong> on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>I</mi>
 </math></span>.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">The test works in one direction only</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">The test works in one direction only</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>W</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -23718,7 +23704,7 @@
   <mo>≠</mo>
   <mn>0</mn>
 </math></span>.</p>
-<div class="centered"><figure id="chapter-03-fig-21" class="figure"><img src="assets/img/ch03_fig19_wronskian.png" class="diagram" alt="W(1, x, (x)) = -(x) vanishes only at the isolated points x = n (open circles); one point such as x = /2, where W = -1, is enough for independence." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 3.21. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-03-fig-21" class="figure"><img src="assets/img/ch03_fig19_wronskian.png" class="diagram" alt="W(1, x, sin (x)) = - sin (x) vanishes only at the isolated points x = nπ (open circles); one point such as x = π/2, where W = -1, is enough for independence." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 3.21. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>W</mi>
   <mo stretchy="false">(</mo>
   <mn>1</mn>
@@ -23845,21 +23831,21 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span> always exists.</p></li><li><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> always exists.</p></li><li><p>If <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>rank</mi>
   <mo stretchy="false">(</mo>
   <mi>M</mi>
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <mtext>Number of unknowns</mtext>
-</math></span>, the system has only the trivial solution.</p></li><li><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the system has only the trivial solution.</p></li><li><p>If <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>rank</mi>
   <mo stretchy="false">(</mo>
   <mi>M</mi>
   <mo stretchy="false">)</mo>
   <mo>&lt;</mo>
   <mtext>Number of unknowns</mtext>
-</math></span>, then there are infinitely many solutions.</p></li></ul>
+</math></span></span>, then there are infinitely many solutions.</p></li></ul>
 <section class="callout example"><header>Example</header><p>Consider the system</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -23960,7 +23946,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.274">(3.274)</span></div>
-<p>Here <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Here <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>rank</mi>
   <mo stretchy="false">(</mo>
   <mi>M</mi>
@@ -23969,7 +23955,7 @@
   <mn>2</mn>
   <mo>=</mo>
   <mtext>Number unknowns</mtext>
-</math></span>. Thus, the only solution is the trivial one: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Thus, the only solution is the trivial one: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>x</mi>
@@ -24085,7 +24071,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.276">(3.276)</span></div>
-<p>Here <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Here <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>rank</mi>
   <mo stretchy="false">(</mo>
   <mi>M</mi>
@@ -24096,7 +24082,7 @@
   <mtext>Number unknowns</mtext>
   <mo>=</mo>
   <mn>2</mn>
-</math></span>. Thus, the system has infinitely many non-trivial solutions, e.g.</p>
+</math></span></span>. Thus, the system has infinitely many non-trivial solutions, e.g.</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -24110,7 +24096,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.277">(3.277)</span></div></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Non-Trivial Solutions of Homogeneous Systems</span></header><p>A homogeneous system of linear equations</p>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Non-Trivial Solutions of Homogeneous Systems</span></header><p>A homogeneous system of linear equations</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -24210,7 +24196,7 @@
   <mn>0</mn>
 </math></span>, then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
-</math></span> has an inverse and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> has an inverse and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>x</mi>
@@ -24238,7 +24224,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span> is the only solution. If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is the only solution. If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -24427,7 +24413,7 @@
   <mo>=</mo>
   <mn>0</mn>
 </math></span>.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">A <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">A <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mo>×</mo>
   <mn>2</mn>
@@ -24523,7 +24509,7 @@
         <mo>−</mo>
         <mi>λ</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mn>4.</mn>
       </mtd>
     </mtr>
@@ -24636,7 +24622,7 @@
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo stretchy="false">(</mo>
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
         <mn>2</mn>
@@ -26332,7 +26318,7 @@
 </math></span>. The spring constant is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>k</mi>
 </math></span>.</p>
-<figure id="chapter-03-fig-22" class="figure"><img src="assets/img/linearTriatomicMolecul.png" class="diagram" alt="Model of a linear triatomic molecule with masses m, M, m connected by springs." loading="lazy" style="--figure-width: 60%;"><figcaption>Figure 3.22. Model of a linear triatomic molecule with masses <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-03-fig-22" class="figure"><img src="assets/img/ch03_fig_triatomic.png" class="diagram" alt="Model of a linear triatomic molecule with masses m, M, m connected by springs." loading="lazy" style="--figure-width: 60%;"><figcaption>Figure 3.22. Model of a linear triatomic molecule with masses <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>m</mi>
   <mo>,</mo>
   <mi>M</mi>
@@ -27108,7 +27094,7 @@
   <mi>M</mi>
   <mo>=</mo>
   <mn>12</mn>
-</math></span> for carbon. Putting those numbers in gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> for carbon. Putting those numbers in gives <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ω</mi>
     <mo>+</mo>
@@ -27133,7 +27119,7 @@
   </msqrt>
   <mo>=</mo>
   <mn>1.92</mn>
-</math></span>, against the measured ratio <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, against the measured ratio <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2349</mn>
   <mrow data-mjx-texclass="ORD">
     <mo>/</mo>
@@ -27162,7 +27148,7 @@
     <mo>∘</mo>
   </msup>
 </math></span>, and a bent molecule needs the two-dimensional problem.</p>
-<figure id="chapter-03-fig-23" class="figure animation"><img src="assets/img/ch03_anim_co2_modes.gif" class="diagram" alt="The three normal modes of a linear triatomic molecule, drawn for CO2. Faint uprights mark the rest positions. In the symmetric stretch the carbon does not move at all and the two oxygens swing out and back together, so both bonds lengthen and shorten in step. In the antisymmetric stretch the oxygens move the same way as each other and the carbon recoils the other way, so one bond stretches while the other compresses — which is why it is the faster of the two. The translation is the eigenvector with =0: the molecule drifts and no bond changes length at all, which is why it stores no energy and is not a vibration. This model allows motion only along the axis, so a real molecule&#x27;s bending mode does not appear." loading="lazy"><figcaption>Figure 3.23. The three normal modes of a linear triatomic molecule, drawn for
+<figure id="chapter-03-fig-23" class="figure animation"><img src="assets/img/ch03_anim_co2_modes.gif" class="diagram" alt="The three normal modes of a linear triatomic molecule, drawn for CO2. Faint uprights mark the rest positions. In the symmetric stretch the carbon does not move at all and the two oxygens swing out and back together, so both bonds lengthen and shorten in step. In the antisymmetric stretch the oxygens move the same way as each other and the carbon recoils the other way, so one bond stretches while the other compresses — which is why it is the faster of the two. The translation is the eigenvector with ω=0: the molecule drifts and no bond changes length at all, which is why it stores no energy and is not a vibration. This model allows motion only along the axis, so a real molecule&#x27;s bending mode does not appear." loading="lazy"><figcaption>Figure 3.23. The three normal modes of a linear triatomic molecule, drawn for
    <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <msub>
@@ -27187,7 +27173,7 @@
 <h2 id="sec-3-general-vector-spaces"><span class="sec-number">3.17</span>General Vector Spaces</h2>
 <p>Up to now, we have mostly thought of vectors as arrows in 2D or 3D space. However, the concept of a vector is much broader. Many mathematical objects (functions, polynomials, matrices, sequences) behave like vectors as long as they satisfy the same algebraic rules of addition and scalar multiplication. Such collections of objects are called <strong>vector spaces</strong>.</p>
 <h3 id="sec-3-definition-of-a-vector-space">Definition of a Vector Space</h3>
-<section class="callout definition"><header>Definition</header><p>A <strong>vector space</strong> over the real (or complex) numbers is a set of objects <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header>Definition</header><p>A <strong>vector space</strong> over the real (or complex) numbers is a set of objects <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">𝒱</mi>
   </mrow>
@@ -27201,7 +27187,7 @@
   <mo>,</mo>
   <mo>…</mo>
   <mo fence="false" stretchy="false">}</mo>
-</math></span>, called <strong>vectors</strong>, together with two operations:</p>
+</math></span></span>, called <strong>vectors</strong>, together with two operations:</p>
 <ol><li><p>Vector addition: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>U</mi>
   <mo>+</mo>
@@ -27259,9 +27245,9 @@
   <mo>+</mo>
   <mi>V</mi>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mi>W</mi>
-</math></span>.</p></li><li><p>Zero vector: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</p></li><li><p>Zero vector: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">∃</mi>
   <mstyle scriptlevel="0">
     <mspace width="0.167em" />
@@ -27276,7 +27262,7 @@
   <mrow data-mjx-texclass="ORD">
     <mi data-mjx-variant="-tex-calligraphic" mathvariant="normal">𝒱</mi>
   </mrow>
-</math></span> such that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> such that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>V</mi>
   <mo>+</mo>
   <mrow data-mjx-texclass="ORD">
@@ -27416,7 +27402,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.326">(3.326)</span></div></li></ol></section>
 <h3 id="sec-3-examples-of-vector-spaces">Examples of Vector Spaces</h3>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Polynomials</span></header><p>The set of all polynomials of degree <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Polynomials</span></header><p>The set of all polynomials of degree <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo>≤</mo>
   <mn>3</mn>
 </math></span>,</p>
@@ -27491,7 +27477,7 @@
   <mo>≤</mo>
   <mn>3</mn>
 </math></span> can be written as a linear combination of these basis elements.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Functions</span></header><p>The set <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Functions</span></header><p>The set <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">{</mo>
   <msup>
     <mi>e</mi>
@@ -27526,7 +27512,7 @@
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
   <mo fence="false" stretchy="false">}</mo>
-</math></span> spans a vector space of functions. A basis is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> spans a vector space of functions. A basis is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">{</mo>
   <mi>sin</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
@@ -27564,7 +27550,7 @@
   </msup>
   <mo fence="false" stretchy="false">}</mo>
 </math></span>.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Matrices</span></header><p>The set of all <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Matrices</span></header><p>The set of all <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mo>×</mo>
   <mn>2</mn>
@@ -28274,7 +28260,7 @@
   <mo fence="false" stretchy="false">⟨</mo>
   <mi>b</mi>
   <mo stretchy="false">|</mo>
-</math></span> = outer product (matrix).</p></li><li><p>Completeness: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> = outer product (matrix).</p></li><li><p>Completeness: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <munder>
     <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
     <mi>i</mi>
@@ -28293,7 +28279,7 @@
   <mo stretchy="false">|</mo>
   <mo>=</mo>
   <mi>I</mi>
-</math></span>.</p></li></ul>
+</math></span></span>.</p></li></ul>
 <h2 id="sec-3-hilbert-spaces-inner-product-norm-and-orthogonality"><span class="sec-number">3.19</span>Hilbert Spaces: Inner Product, Norm, and Orthogonality</h2>
 <h3 id="sec-3-inner-product">Inner Product</h3>
 <p>For functions <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -28449,7 +28435,7 @@
 </math><span class="eqn-number" id="mjx-eqn:3.341">(3.341)</span></div>
 <h3 id="sec-3-properties-of-inner-product-spaces">Properties of Inner Product Spaces</h3>
 <p>An inner product space is a vector space with an additional inner product that satisfies:</p>
-<ol><li><p>Conjugate symmetry: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ol><li><p>Conjugate symmetry: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">⟨</mo>
   <mi>A</mi>
   <mo>,</mo>
@@ -28464,7 +28450,7 @@
   <mo>,</mo>
   <mi>A</mi>
   <mo fence="false" stretchy="false">⟩</mo>
-</math></span>.</p></li><li><p>Linearity in the second argument:</p>
+</math></span></span>.</p></li><li><p>Linearity in the second argument:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -28485,7 +28471,7 @@
         <mo>,</mo>
         <mi>B</mi>
         <mo fence="false" stretchy="false">⟩</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>β</mi>
         <mo fence="false" stretchy="false">⟨</mo>
         <mi>A</mi>
@@ -28520,7 +28506,7 @@
         <mo>,</mo>
         <mi>C</mi>
         <mo fence="false" stretchy="false">⟩</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msup>
           <mi>β</mi>
           <mo>∗</mo>
@@ -29067,14 +29053,14 @@
         <msubsup>
           <mi>e</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <mo fence="false" stretchy="false">⟩</mo>
         <mo>=</mo>
         <mo stretchy="false">|</mo>
         <mi>B</mi>
         <mo fence="false" stretchy="false">⟩</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo fence="false" stretchy="false">⟨</mo>
         <msub>
           <mi>e</mi>
@@ -29106,7 +29092,7 @@
             <msubsup>
               <mi>e</mi>
               <mn>2</mn>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msubsup>
             <mo fence="false" stretchy="false">⟩</mo>
           </mrow>
@@ -29115,13 +29101,13 @@
             <msubsup>
               <mi>e</mi>
               <mn>2</mn>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msubsup>
             <mo stretchy="false">|</mo>
             <msubsup>
               <mi>e</mi>
               <mn>2</mn>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msubsup>
             <mo fence="false" stretchy="false">⟩</mo>
           </msqrt>
@@ -29157,14 +29143,14 @@
         <msubsup>
           <mi>e</mi>
           <mn>3</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <mo fence="false" stretchy="false">⟩</mo>
         <mo>=</mo>
         <mo stretchy="false">|</mo>
         <mi>C</mi>
         <mo fence="false" stretchy="false">⟩</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo fence="false" stretchy="false">⟨</mo>
         <msub>
           <mi>e</mi>
@@ -29179,7 +29165,7 @@
           <mn>1</mn>
         </msub>
         <mo fence="false" stretchy="false">⟩</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo fence="false" stretchy="false">⟨</mo>
         <msub>
           <mi>e</mi>
@@ -29211,7 +29197,7 @@
             <msubsup>
               <mi>e</mi>
               <mn>3</mn>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msubsup>
             <mo fence="false" stretchy="false">⟩</mo>
           </mrow>
@@ -29220,13 +29206,13 @@
             <msubsup>
               <mi>e</mi>
               <mn>3</mn>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msubsup>
             <mo stretchy="false">|</mo>
             <msubsup>
               <mi>e</mi>
               <mn>3</mn>
-              <mo data-mjx-alternate="1">′</mo>
+              <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
             </msubsup>
             <mo fence="false" stretchy="false">⟩</mo>
           </msqrt>
@@ -29237,7 +29223,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:3.357">(3.357)</span></div></li></ol>
 <p>At each step, we subtract projections to guarantee orthogonality, and then normalize to guarantee unit length.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Gram–Schmidt orthonormalization</span></header><p>Suppose we start with</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Gram–Schmidt orthonormalization</span></header><p>Suppose we start with</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -29432,7 +29418,7 @@
         <msubsup>
           <mi>e</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <mo fence="false" stretchy="false">⟩</mo>
         <mo>=</mo>
@@ -29442,7 +29428,7 @@
           <mn>2</mn>
         </msub>
         <mo fence="false" stretchy="false">⟩</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mo fence="false" stretchy="false">⟨</mo>
         <msub>
           <mi>e</mi>
@@ -29524,7 +29510,7 @@
         <msubsup>
           <mi>e</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <mo fence="false" stretchy="false">⟩</mo>
         <mo>=</mo>
@@ -29655,7 +29641,7 @@
         <msubsup>
           <mi>e</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <mo fence="false" stretchy="false">⟩</mo>
         <mo>=</mo>
@@ -29725,7 +29711,7 @@
   <msubsup>
     <mi>e</mi>
     <mn>2</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mo fence="false" stretchy="false">⟩</mo>
   <mo data-mjx-texclass="ORD" lspace="0em" rspace="0em">∥</mo>
@@ -29925,7 +29911,7 @@
         <msubsup>
           <mi>e</mi>
           <mn>3</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <mo fence="false" stretchy="false">⟩</mo>
         <mo>=</mo>
@@ -30200,7 +30186,7 @@
   </msub>
   <mo fence="false" stretchy="false">⟩</mo>
   <mo fence="false" stretchy="false">}</mo>
-</math></span> form an orthonormal basis: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> form an orthonormal basis: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo fence="false" stretchy="false">⟨</mo>
   <msub>
     <mi>e</mi>
@@ -30220,7 +30206,7 @@
       <mi>j</mi>
     </mrow>
   </msub>
-</math></span>.</p></li><li><p>The construction is the reason an orthonormal basis can always be assumed to exist, which is used freely in quantum mechanics.</p></li></ul></section>
+</math></span></span>.</p></li><li><p>The construction is the reason an orthonormal basis can always be assumed to exist, which is used freely in quantum mechanics.</p></li></ul></section>
 <h2 id="sec-3-applications-of-linear-algebra"><span class="sec-number">3.21</span>Applications of Linear Algebra</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=S_JhzFDUx-c&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 12, Part 1: Circuits as Matrices (0:00)</span></a></p>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=S_JhzFDUx-c&amp;t=264s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 12, Part 2: Coupled Pendulums (4:24)</span></a></p>
@@ -30297,7 +30283,7 @@
 </math></span>.</td></tr><tr><td>RREF</td><td>Pivots <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo>=</mo>
   <mn>1</mn>
-</math></span>, zeros above and below</td><td>Reads off the solution set directly.</td></tr><tr><td>Determinant</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, zeros above and below</td><td>Reads off the solution set directly.</td></tr><tr><td>Determinant</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0.167em">⁡</mo>
   <mi>M</mi>
@@ -30335,7 +30321,7 @@
       <mo stretchy="false">)</mo>
     </mrow>
   </msup>
-</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>det</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0.167em">⁡</mo>
   <mi>M</mi>
@@ -30381,7 +30367,7 @@
       <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
     </mover>
   </mrow>
-</math></span>.</td></tr><tr><td>Dot product</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td>Dot product</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
       <mi>a</mi>
@@ -30418,7 +30404,7 @@
     <mi>b</mi>
     <mi>i</mi>
   </msub>
-</math></span></td><td>Projection, work, orthogonality test.</td></tr><tr><td>Cross product</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Projection, work, orthogonality test.</td></tr><tr><td>Cross product</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
   <mrow data-mjx-texclass="ORD">
     <mover accent="true">
@@ -30444,7 +30430,7 @@
     <mi>θ</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span></td><td>Area, torque, angular momentum.</td></tr><tr><td>Transpose</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Area, torque, angular momentum.</td></tr><tr><td>Transpose</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <msup>
     <mi>M</mi>
@@ -30590,15 +30576,15 @@
 <a class="video-preview" href="https://www.youtube.com/watch?v=kYB8IZa5AuE" target="_blank" rel="noopener" aria-label="Watch Linear transformations and matrices — Essence of Linear Algebra, Chapter 3 on YouTube"><img src="https://img.youtube.com/vi/kYB8IZa5AuE/hqdefault.jpg" alt="Video thumbnail for Linear transformations and matrices — Essence of Linear Algebra, Chapter 3" loading="lazy"><span class="video-preview-play" aria-hidden="true"></span><span class="video-preview-label">Watch on YouTube</span></a>
 <p><a href="https://www.youtube.com/watch?v=kYB8IZa5AuE" target="_blank" rel="noopener">Open video on YouTube</a></p></section>
 <p>The series happens to run almost section-for-section alongside this chapter. Watch each episode when you reach the matching topic here:</p>
-<ul><li><p><a href="https://www.youtube.com/watch?v=fNk_zzaMoSs">Ch 1 — Vectors</a>  (our  Vectors)</p></li><li><p><a href="https://www.youtube.com/watch?v=k7RM-ot2NWY">Ch 2 — Linear combinations, span and basis</a>  (Linear Independence)</p></li><li><p><a href="https://www.youtube.com/watch?v=kYB8IZa5AuE">Ch 3 — Linear transformations and matrices</a>  (Matrix Operators)</p></li><li><p><a href="https://www.youtube.com/watch?v=XkY2DOUCWMU">Ch 4 — Matrix multiplication as composition</a>  (Matrix Multiplication)</p></li><li><p><a href="https://www.youtube.com/watch?v=rHLEWRxRGiM">Ch 5 — Three-dimensional linear transformations</a>  (Rotations in 3D)</p></li><li><p><a href="https://www.youtube.com/watch?v=Ip3X9LOh2dk">Ch 6 — The determinant</a>  (Determinants)</p></li><li><p><a href="https://www.youtube.com/watch?v=uQhTuRlWMxw">Ch 7 — Inverse matrices, column space and null space</a>  (Inverse of a Matrix; Homogeneous Equations)</p></li><li><p><a href="https://www.youtube.com/watch?v=v8VSDg_WQlA">Ch 8 — Nonsquare matrices as transformations between dimensions</a></p></li><li><p><a href="https://www.youtube.com/watch?v=LyGKycYT2v0">Ch 9 — Dot products and duality</a>  (Dot Product)</p></li><li><p><a href="https://www.youtube.com/watch?v=eu6i7WJeinw">Ch 10 — Cross products</a>  (Cross Product)</p></li><li><p><a href="https://www.youtube.com/watch?v=BaM7OCEm3G0">Ch 11 — Cross products via linear transformations</a></p></li><li><p><a href="https://www.youtube.com/watch?v=P2LTAUO1TdA">Ch 13 — Change of basis</a>  (Diagonalization)</p></li><li><p><a href="https://www.youtube.com/watch?v=PFDu9oVAE-g">Ch 14 — Eigenvectors and eigenvalues</a>  (Eigenvalues, Eigenvectors)</p></li><li><p><a href="https://www.youtube.com/watch?v=e50Bj7jn9IQ">Ch 15 — A quick trick for computing eigenvalues</a>  (Eigenvalues)</p></li><li><p><a href="https://www.youtube.com/watch?v=TgKwz5Ikpc8">Ch 16 — Abstract vector spaces</a>  (General Vector Spaces)</p></li></ul>
-<p>One more, from the same author's <em>Differential Equations</em> series rather than <em>Essence of Linear Algebra</em>, is the natural companion to our  Functions of Matrices:</p>
+<ul><li><p><a href="https://www.youtube.com/watch?v=fNk_zzaMoSs">Ch 1 — Vectors</a>  (our § Vectors)</p></li><li><p><a href="https://www.youtube.com/watch?v=k7RM-ot2NWY">Ch 2 — Linear combinations, span and basis</a>  (Linear Independence)</p></li><li><p><a href="https://www.youtube.com/watch?v=kYB8IZa5AuE">Ch 3 — Linear transformations and matrices</a>  (Matrix Operators)</p></li><li><p><a href="https://www.youtube.com/watch?v=XkY2DOUCWMU">Ch 4 — Matrix multiplication as composition</a>  (Matrix Multiplication)</p></li><li><p><a href="https://www.youtube.com/watch?v=rHLEWRxRGiM">Ch 5 — Three-dimensional linear transformations</a>  (Rotations in 3D)</p></li><li><p><a href="https://www.youtube.com/watch?v=Ip3X9LOh2dk">Ch 6 — The determinant</a>  (Determinants)</p></li><li><p><a href="https://www.youtube.com/watch?v=uQhTuRlWMxw">Ch 7 — Inverse matrices, column space and null space</a>  (Inverse of a Matrix; Homogeneous Equations)</p></li><li><p><a href="https://www.youtube.com/watch?v=v8VSDg_WQlA">Ch 8 — Nonsquare matrices as transformations between dimensions</a></p></li><li><p><a href="https://www.youtube.com/watch?v=LyGKycYT2v0">Ch 9 — Dot products and duality</a>  (Dot Product)</p></li><li><p><a href="https://www.youtube.com/watch?v=eu6i7WJeinw">Ch 10 — Cross products</a>  (Cross Product)</p></li><li><p><a href="https://www.youtube.com/watch?v=BaM7OCEm3G0">Ch 11 — Cross products via linear transformations</a></p></li><li><p><a href="https://www.youtube.com/watch?v=P2LTAUO1TdA">Ch 13 — Change of basis</a>  (Diagonalization)</p></li><li><p><a href="https://www.youtube.com/watch?v=PFDu9oVAE-g">Ch 14 — Eigenvectors and eigenvalues</a>  (Eigenvalues, Eigenvectors)</p></li><li><p><a href="https://www.youtube.com/watch?v=e50Bj7jn9IQ">Ch 15 — A quick trick for computing eigenvalues</a>  (Eigenvalues)</p></li><li><p><a href="https://www.youtube.com/watch?v=TgKwz5Ikpc8">Ch 16 — Abstract vector spaces</a>  (General Vector Spaces)</p></li></ul>
+<p>One more, from the same author's <em>Differential Equations</em> series rather than <em>Essence of Linear Algebra</em>, is the natural companion to our § Functions of Matrices:</p>
 <section class="callout context"><header>Video</header><p><strong>How (and why) to raise <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>e</mi>
 </math></span> to the power of a matrix — 3Blue1Brown</strong></p>
 <a class="video-preview" href="https://www.youtube.com/watch?v=O85OWBJ2ayo" target="_blank" rel="noopener" aria-label="Watch How (and why) to raise e to the power of a matrix — 3Blue1Brown on YouTube"><img src="https://img.youtube.com/vi/O85OWBJ2ayo/hqdefault.jpg" alt="Video thumbnail for How (and why) to raise e to the power of a matrix — 3Blue1Brown" loading="lazy"><span class="video-preview-play" aria-hidden="true"></span><span class="video-preview-label">Watch on YouTube</span></a>
 <p><a href="https://www.youtube.com/watch?v=O85OWBJ2ayo" target="_blank" rel="noopener">Open video on YouTube</a></p></section>
 <h3 id="sec-3-websites">Websites</h3>
-<ul><li><p><strong>Hefferon and Margalit–Rabinoff, <em>Interactive Linear Algebra</em>.</strong> <a href="https://textbooks.math.gatech.edu/ila/">A free online textbook</a> with figures you can drag and manipulate in the browser — the same visual spirit as the videos, but where you do the moving. Good for the geometric meaning of span, independence and eigenspaces.</p></li><li><p><strong>Paul's Online Math Notes — Linear Algebra.</strong> <a href="https://tutorial.math.lamar.edu/Classes/LinAlg/LinAlg.aspx">Notes and worked problems</a> — the quick reference when you want more practice with a specific technique rather than a narrative.</p></li></ul>
+<ul><li><p><strong>Hefferon and Margalit–Rabinoff, <em>Interactive Linear Algebra</em>.</strong> <a href="https://textbooks.math.gatech.edu/ila/">A free online textbook</a> with figures you can drag and manipulate in the browser — the same visual spirit as the videos, but where you do the moving. Good for the geometric meaning of span, independence and eigenspaces.</p></li><li><p><strong>Paul's Online Math Notes — Linear Algebra.</strong> <a href="https://tutorial.math.lamar.edu/Classes/DE/LA_Matrix.aspx">Matrices</a> and <a href="https://tutorial.math.lamar.edu/Classes/DE/LA_Eigen.aspx">eigenvalues</a> — the quick reference when you want more practice with a specific technique rather than a narrative.</p></li></ul>
 <section class="callout remark"><header>Remark</header><p>A note on how to use these. Watch for the geometry first — what a determinant, an eigenvector or a change of basis <em>does</em> to space — and let that picture carry the algebra. In this course we mainly want to diagonalise a matrix to find normal modes, and to recognise when a physical problem is secretly a linear one; the eigenvalue episodes and the change-of-basis episode are the most directly useful for that.</p></section>
 <h3 id="sec-3-video-lectures">Video lectures</h3>
 <p>Each section of this chapter links to the part of a lecture that teaches it. The full lectures are below, and all of them are in the <a href="https://www.youtube.com/playlist?list=PLMf1SoafIGr0">course playlist</a>.</p>
@@ -30610,15 +30596,29 @@
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=S_JhzFDUx-c&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 12: Linear Algebra at Work (full lecture)</span></a></p>
     <nav class="chapter-nav" aria-label="Chapter navigation">
       <a href="../chapter-02/index.html">Previous: Complex Numbers</a>
-      <a href="../../toc.html">Contents</a>
+      <a href="../../../../../courses/math-methods/index.html#course-contents">All chapters</a>
       <a href="../chapter-04/index.html">Next: Partial Differentiation</a>
     </nav>
   </article>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

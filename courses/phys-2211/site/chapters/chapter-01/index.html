@@ -1,0 +1,4728 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chapter 1: Physics and Measurement | Principles of Physics I</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=9064d550">
+  <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
+  <script defer src="../../assets/js/main.js?v=9064d550"></script>
+
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="../../../../../index.html">
+    <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <span>Saydanzad Group</span>
+  </a>
+  <nav class="top-nav" aria-label="Primary">
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
+  </nav>
+</header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/phys-2211/index.html">&larr; Principles of Physics I</a></nav>
+<main class="layout" id="main">
+  <aside class="sidebar">
+  <div class="sidebar-inner">
+    <h2>In this chapter</h2>
+    <nav class="chapter-toc" aria-label="Chapter contents">
+      <a class="toc-level-2" href="#sec-1-what-this-chapter-is-for"><span>1.1 What This Chapter Is For</span></a>
+<a class="toc-level-2" href="#sec-1-what-is-physics"><span>1.2 What Is Physics?</span></a>
+<a class="toc-level-2" href="#sec-1-domains-of-physical-theories"><span>1.3 Domains of Physical Theories</span></a>
+<a class="toc-level-2" href="#sec-1-physical-quantities-and-laws"><span>1.4 Physical Quantities and Laws</span></a>
+<a class="toc-level-3" href="#sec-1-scalars-and-vectors"><span>1.4.1 Scalars and vectors</span></a>
+<a class="toc-level-3" href="#sec-1-laws-as-mathematical-relationships"><span>1.4.2 Laws as mathematical relationships</span></a>
+<a class="toc-level-2" href="#sec-1-measurement"><span>1.5 Measurement</span></a>
+<a class="toc-level-2" href="#sec-1-standards-and-units"><span>1.6 Standards and Units</span></a>
+<a class="toc-level-3" href="#sec-1-a-playful-example-measuring-a-table-with-markers"><span>1.6.1 A playful example: measuring a table with markers</span></a>
+<a class="toc-level-3" href="#sec-1-the-international-system-of-units-si"><span>1.6.2 The International System of Units (SI)</span></a>
+<a class="toc-level-2" href="#sec-1-powers-of-ten-and-unit-prefixes"><span>1.7 Powers of Ten and Unit Prefixes</span></a>
+<a class="toc-level-3" href="#sec-1-scientific-notation"><span>1.7.1 Scientific notation</span></a>
+<a class="toc-level-3" href="#sec-1-prefixes"><span>1.7.2 Prefixes</span></a>
+<a class="toc-level-2" href="#sec-1-time-length-and-mass-the-si-base-units"><span>1.8 Time, Length and Mass: the SI Base Units</span></a>
+<a class="toc-level-2" href="#sec-1-base-and-derived-quantities-dimensions"><span>1.9 Base and Derived Quantities; Dimensions</span></a>
+<a class="toc-level-3" href="#sec-1-dimensions"><span>1.9.1 Dimensions</span></a>
+<a class="toc-level-3" href="#sec-1-derived-quantities"><span>1.9.2 Derived quantities</span></a>
+<a class="toc-level-2" href="#sec-1-density"><span>1.10 Density</span></a>
+<a class="toc-level-2" href="#sec-1-dimensional-analysis"><span>1.11 Dimensional Analysis</span></a>
+<a class="toc-level-3" href="#sec-1-basic-rules"><span>1.11.1 Basic rules</span></a>
+<a class="toc-level-3" href="#sec-1-example-checking-an-equation"><span>1.11.2 Example: checking an equation</span></a>
+<a class="toc-level-3" href="#sec-1-example-the-falling-time-of-an-apple"><span>1.11.3 Example: the falling time of an apple</span></a>
+<a class="toc-level-2" href="#sec-1-conversion-of-units"><span>1.12 Conversion of Units</span></a>
+<a class="toc-level-2" href="#sec-1-error-and-significant-figures"><span>1.13 Error and Significant Figures</span></a>
+<a class="toc-level-3" href="#sec-1-what-is-error-in-a-measurement"><span>1.13.1 What is error in a measurement?</span></a>
+<a class="toc-level-3" href="#sec-1-significant-figures"><span>1.13.2 Significant figures</span></a>
+<a class="toc-level-3" href="#sec-1-calculations-with-significant-figures"><span>1.13.3 Calculations with significant figures</span></a>
+<a class="toc-level-2" href="#sec-1-summary"><span>1.14 Summary</span></a>
+<a class="toc-level-2" href="#sec-1-exercises"><span>1.15 Exercises</span></a>
+<a class="toc-level-3" href="#sec-1-answers"><span>Answers</span></a>
+    </nav>
+  </div>
+</aside>
+
+  <article class="content">
+    <header class="chapter-hero">
+      <p>Chapter 1</p>
+      <h1>Physics and Measurement</h1>
+    </header>
+    <h2 id="sec-1-what-this-chapter-is-for"><span class="sec-number">1.1</span>What This Chapter Is For</h2>
+<p>Physics is the quantitative study of nature. To describe motion, forces and energy we must decide</p>
+<ul><li><p><strong>what</strong> to measure (physical quantities),</p></li><li><p><strong>how</strong> to measure it (standards and units),</p></li><li><p><strong>how</strong> to check whether a formula makes sense (dimensions).</p></li></ul>
+<p>We will use these tools in every later chapter. They are already strong: before you know any law of motion, the units alone will tell you most of the answer to “how long does an apple take to fall from its branch?”</p>
+<section class="callout alert"><header>What you will learn</header><p>Tick each goal when you can do it without looking. After this chapter you can</p>
+<ul><li><p>explain what physics studies, from atoms to galaxies, and where classical mechanics applies (Sections <a class="xref" href="../chapter-01/index.html#sec-1-what-is-physics">1.2</a> and <a class="xref" href="../chapter-01/index.html#sec-1-domains-of-physical-theories">1.3</a>);</p></li><li><p>tell a scalar from a vector, and read a law as a relation between quantities (Section <a class="xref" href="../chapter-01/index.html#sec-1-physical-quantities-and-laws">1.4</a>);</p></li><li><p>write a measurement as a number, a unit and an uncertainty, and say what makes a good standard (Sections <a class="xref" href="../chapter-01/index.html#sec-1-measurement">1.5</a> and <a class="xref" href="../chapter-01/index.html#sec-1-standards-and-units">1.6</a>);</p></li><li><p>write very large and very small numbers with powers of ten and unit prefixes (Section <a class="xref" href="../chapter-01/index.html#sec-1-powers-of-ten-and-unit-prefixes">1.7</a>);</p></li><li><p>name the SI units of length, mass and time, and say how each one is defined today (Section <a class="xref" href="../chapter-01/index.html#sec-1-time-length-and-mass-the-si-base-units">1.8</a>);</p></li><li><p>write the dimension of a quantity, such as <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>v</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>a</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span></span> (Section <a class="xref" href="../chapter-01/index.html#sec-1-base-and-derived-quantities-dimensions">1.9</a>);</p></li><li><p>find a density, a mass or a volume with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ρ</mi>
+  <mo>=</mo>
+  <mi>m</mi>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mi>V</mi>
+</math></span>, in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <msup>
+      <mi mathvariant="normal">m</mi>
+      <mrow data-mjx-texclass="ORD">
+        <mn>3</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span> (Section <a class="xref" href="../chapter-01/index.html#sec-1-density">1.10</a>);</p></li><li><p>check whether an equation is dimensionally consistent, and find the form of a relation from dimensions alone, such as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>t</mi>
+  <mo>=</mo>
+  <mi>C</mi>
+  <msqrt>
+    <mi>h</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi>g</mi>
+  </msqrt>
+</math></span> (Section <a class="xref" href="../chapter-01/index.html#sec-1-dimensional-analysis">1.11</a>);</p></li><li><p>convert units by replacing the old unit with what it equals (Section <a class="xref" href="../chapter-01/index.html#sec-1-conversion-of-units">1.12</a>);</p></li><li><p>write a result as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+  <mo>±</mo>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>A</mi>
+</math></span>, count significant figures, and round an answer to the right number of them (Section <a class="xref" href="../chapter-01/index.html#sec-1-error-and-significant-figures">1.13</a>).</p></li></ul></section>
+<h2 id="sec-1-what-is-physics"><span class="sec-number">1.2</span>What Is Physics?</h2>
+<p><em>Physics</em> is a Greek word that means knowledge of nature. It looks for the <em>basic rules of the Universe</em>. It studies matter, energy, space and time, from the smallest particles to the whole Universe.</p>
+<ul><li><p>At the <strong>microscopic</strong> scale: atoms, nuclei and elementary particles.</p></li><li><p>At the <strong>everyday</strong> scale: moving objects, fluids, sound, heat and light.</p></li><li><p>At the <strong>astronomical</strong> scale: planets, stars and galaxies.</p></li></ul>
+<p>Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-1">1.1</a> puts these on one ruler of powers of ten. A person (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.7</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span>) is about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>10</mn>
+    </mrow>
+  </msup>
+</math></span> times bigger than an atom (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.1</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>10</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span>). If an atom were drawn <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mm</mi>
+  </mrow>
+</math></span> wide, a person on the same drawing would be <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>15</mn>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mn>000</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">km</mi>
+  </mrow>
+</math></span> tall, taller than the Earth is wide. The Earth is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.27</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>7</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span> across, and the Andromeda galaxy about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>21</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span> (Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-2">1.2</a>).</p>
+<figure id="chapter-01-fig-1" class="figure"><img src="assets/img/ch01_scales.png" class="diagram" alt="Physics on one ruler of powers of ten, in meters, from a proton to the part of the Universe we can see. From one labeled tick to the next the size is multiplied by 100 000. From an atom to a person there are ten powers of ten." loading="lazy" style="--figure-width: 94%;"><figcaption>Figure 1.1. Physics on one ruler of powers of ten, in meters, from a proton to the part of the Universe we can see. From one
+		labeled tick to the next the size is multiplied by 100 000. From an atom to a person there are ten powers of ten.</figcaption></figure>
+<figure id="chapter-01-fig-2" class="figure"><img src="assets/img/ch01_earth_blue_marble.jpg" alt="The Earth (photo: NASA, Apollo 17 crew, public domain) and the Andromeda galaxy (photo: NASA/JPL-Caltech, public domain). Andromeda is a neighbor of our own galaxy, the Milky Way, which we cannot photograph from outside because we live in it." loading="lazy" style="--figure-width: 42%;"><img src="assets/img/ch01_andromeda.jpg" alt="The Earth (photo: NASA, Apollo 17 crew, public domain) and the Andromeda galaxy (photo: NASA/JPL-Caltech, public domain). Andromeda is a neighbor of our own galaxy, the Milky Way, which we cannot photograph from outside because we live in it." loading="lazy" style="--figure-width: 42%;"><figcaption>Figure 1.2. The Earth (photo: NASA, Apollo 17 crew, public domain) and the Andromeda
+		galaxy (photo: NASA/JPL-Caltech, public domain). Andromeda is a neighbor of our own galaxy, the Milky Way, which
+		we cannot photograph from outside because we live in it.</figcaption></figure>
+<h2 id="sec-1-domains-of-physical-theories"><span class="sec-number">1.3</span>Domains of Physical Theories</h2>
+<p>No single simple theory handles all situations with equal ease. Physicists use several <em>theories</em>, each valid in its own range of size and speed (Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-3">1.3</a>).</p>
+<ul><li><p><strong>Classical mechanics</strong> (Newton's mechanics): objects much larger than atoms that move much slower than light. The speed of light is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>c</mi>
+  <mo>=</mo>
+  <mn>3.00</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>8</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span></span>.</p></li><li><p><strong>Relativistic mechanics</strong> (relativity): speeds comparable to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>c</mi>
+</math></span>.</p></li><li><p><strong>Quantum mechanics</strong>: matter and light at the size of atoms and below.</p></li><li><p><strong>Quantum field theory</strong>: quantum mechanics and relativity together, for tiny and very fast particles.</p></li></ul>
+<p>A car at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>30</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span> moves at only one ten-millionth of the speed of light. So in this course we use classical mechanics, but we always keep in mind where its limits are.</p>
+<figure id="chapter-01-fig-3" class="figure"><img src="assets/img/ch01_theory_map.png" class="diagram" alt="The figure shows which theory applies where. Size is on the vertical axis and speed on the horizontal axis, both in powers of ten. A person walking, a car and even a GPS satellite are deep in the classical region. The electron in an atom needs quantum mechanics; a proton in the Large Hadron Collider (LHC), tiny and almost as fast as light, needs quantum field theory. In nature the borders are not sharp: one theory fades into the next." loading="lazy" style="--figure-width: 78%;"><figcaption>Figure 1.3. The figure shows which theory applies where. Size is on the vertical axis and speed on the horizontal axis, both in powers of ten.
+		A person walking, a car and even a GPS satellite are deep in the classical region. The electron in an atom needs
+		quantum mechanics; a proton in the Large Hadron Collider (LHC), tiny and almost as fast as light, needs quantum
+		field theory. In nature the borders are not sharp: one theory fades into the next.</figcaption></figure>
+<h2 id="sec-1-physical-quantities-and-laws"><span class="sec-number">1.4</span>Physical Quantities and Laws</h2>
+<p>Physics describes nature using <strong>physical quantities</strong> (properties we can measure, such as a mass or a time) and <strong>laws</strong> that connect them.</p>
+<h3 id="sec-1-scalars-and-vectors"><span class="sec-number">1.4.1</span>Scalars and vectors</h3>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Scalar and vector</span></header><p>A <strong>scalar</strong> has only a <em>magnitude</em>: a number and a unit. Examples: a temperature, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>T</mi>
+  <mo>=</mo>
+  <mn>21.0</mn>
+  <msup>
+    <mtext> </mtext>
+    <mo>∘</mo>
+  </msup>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">C</mi>
+  </mrow>
+</math></span>; a mass, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+  <mo>=</mo>
+  <mn>2.00</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+  </mrow>
+</math></span>.</p>
+<p>A <strong>vector</strong> has a magnitude <em>and a direction</em>. Examples: a displacement <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi mathvariant="normal">Δ</mi>
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>r</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span> to the north), a velocity <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>v</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>30</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span> to the east), a force <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>F</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span> (a push to the left).</p></section>
+<p>Ask of each quantity: <em>does it point?</em> A mass does not point anywhere. A push does. We write a vector with an arrow over its letter. Chapter 2 is about vectors.</p>
+<h3 id="sec-1-laws-as-mathematical-relationships"><span class="sec-number">1.4.2</span>Laws as mathematical relationships</h3>
+<p>Laws of physics are found and checked by experiment, and written as <em>mathematical relationships</em> among physical quantities. For example, Newton's second law of motion (Chapter 5) relates force, mass and acceleration:</p>
+<div class="math-block math-block--numbered" id="eq-eq-newton-second-law"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mrow data-mjx-texclass="ORD">
+          <mover accent="true">
+            <mi>F</mi>
+            <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+          </mover>
+        </mrow>
+        <mo>=</mo>
+        <mi>m</mi>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mrow data-mjx-texclass="ORD">
+          <mover accent="true">
+            <mi>a</mi>
+            <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+          </mover>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:newton-second-law">(1.1)</span></div>
+<p>Here <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+</math></span> is the mass of the object, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>a</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span> its acceleration (how fast its velocity changes), and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>F</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span> the net force on it (the total of all the forces on it). Equation <a class="xref" href="../chapter-01/index.html#eq-eq-newton-second-law">(1.1)</a> is a <em>vector equation</em>. Its two sides have the same magnitude and the same direction. The object accelerates in the direction of the net force.</p>
+<h2 id="sec-1-measurement"><span class="sec-number">1.5</span>Measurement</h2>
+<p>Experiments require us to <strong>measure</strong> physical quantities (Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-4">1.4</a>).</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Measurement</span></header><p>To <strong>measure</strong> a quantity is to compare it with an agreed amount of the same kind. The result has three parts:</p>
+<ul><li><p>a <strong>number</strong> (how many),</p></li><li><p>a <strong>unit</strong> (what we compare with),</p></li><li><p>an <strong>uncertainty</strong> (how precise the comparison is).</p></li></ul>
+<p>For example, in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.82</mn>
+  <mo>±</mo>
+  <mn>0.01</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span> the number is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.82</mn>
+</math></span>, the unit is the meter, and the uncertainty is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.01</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span>.</p></section>
+<figure id="chapter-01-fig-4" class="figure"><img src="assets/img/ch01_tape_measure.jpg" alt="Instruments for the three quantities of mechanics: a tape measure for length (photo: Evan-Amos, public domain), a stopwatch for time (photo: Stefan Pohl, public domain) and a balance for mass (photo: U.S. DEA, public domain)." loading="lazy" style="--figure-width: 44%;"><img src="assets/img/ch01_stopwatch.jpg" alt="Instruments for the three quantities of mechanics: a tape measure for length (photo: Evan-Amos, public domain), a stopwatch for time (photo: Stefan Pohl, public domain) and a balance for mass (photo: U.S. DEA, public domain)." loading="lazy" style="--figure-width: 23%;"><img src="assets/img/ch01_balance.jpg" alt="Instruments for the three quantities of mechanics: a tape measure for length (photo: Evan-Amos, public domain), a stopwatch for time (photo: Stefan Pohl, public domain) and a balance for mass (photo: U.S. DEA, public domain)." loading="lazy" style="--figure-width: 22%;"><figcaption>Figure 1.4. Instruments for the three quantities of mechanics: a tape measure for length (photo: Evan-Amos, public
+		domain), a stopwatch for time (photo: Stefan Pohl, public domain) and a balance for mass (photo: U.S. DEA, public
+		domain).</figcaption></figure>
+<p>A number without its unit is not an answer. “The car goes <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>33</mn>
+</math></span>” is slow in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">km</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">h</mi>
+  </mrow>
+</math></span> and very fast in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span>.</p>
+<h2 id="sec-1-standards-and-units"><span class="sec-number">1.6</span>Standards and Units</h2>
+<p>To report a measurement so that others can repeat it, we must agree on <strong>standards</strong> and <strong>units</strong>.</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Standard and unit</span></header><p>A <strong>unit</strong> is an agreed amount of a quantity, with a name: the meter, the kilogram, the second. A <strong>standard</strong> is the object or the physical process that fixes exactly how much one unit is, so that anyone can reproduce it.</p></section>
+<p>By defining standards and units, we can give a physical quantity a number.</p>
+<h3 id="sec-1-a-playful-example-measuring-a-table-with-markers"><span class="sec-number">1.6.1</span>A playful example: measuring a table with markers</h3>
+<p>I can define my own system of standards and units. Let my unit of length be one whiteboard marker:</p>
+<div class="math-block math-block--numbered" id="eq-eq-marker-unit"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mtext>marker</mtext>
+        <mo>≡</mo>
+        <mtext>the length of this particular marker</mtext>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:marker-unit">(1.2)</span></div>
+<p>The sign <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo>≡</mo>
+</math></span> means “is defined to be”. How can I measure the length, height and width of the table? I lay the marker along each edge and count (Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-5">1.5</a>):</p>
+<div class="math-block math-block--numbered" id="eq-eq-marker-length"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>L</mi>
+        <mo>=</mo>
+        <mn>6.5</mn>
+        <mtext> </mtext>
+        <mtext>markers</mtext>
+        <mo>,</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="2em" />
+        </mstyle>
+        <mi>H</mi>
+        <mo>=</mo>
+        <mn>3.8</mn>
+        <mtext> </mtext>
+        <mtext>markers</mtext>
+        <mo>,</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="2em" />
+        </mstyle>
+        <mi>W</mi>
+        <mo>=</mo>
+        <mn>3.0</mn>
+        <mtext> </mtext>
+        <mtext>markers</mtext>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:marker-length">(1.3)</span></div>
+<figure id="chapter-01-fig-5" class="figure"><img src="assets/img/ch01_table_markers.png" class="diagram" alt="Measuring a table with a whiteboard marker. The table is 6.5 markers along the length, 3.0 along the width and 3.8 up the height. With ten marks on the marker, the table can be read to the nearest 0.1 marker." loading="lazy" style="--figure-width: 94%;"><figcaption>Figure 1.5. Measuring a table with a whiteboard marker. The table is 6.5 markers along the length, 3.0 along the width and 3.8 up the
+		height. With ten marks on the marker, the table can be read to the nearest 0.1 marker.</figcaption></figure>
+<p>With ten marks on the marker I can read to the nearest <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.1</mn>
+</math></span> marker, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>L</mi>
+  <mo>=</mo>
+  <mn>6.5</mn>
+  <mo>±</mo>
+  <mn>0.1</mn>
+</math></span> markers. This system is <em>legal</em> in our classroom but not useful anywhere else. What is wrong with it? A good standard must</p>
+<ul><li><p>be readily accessible,</p></li><li><p>be measurable with high reliability,</p></li><li><p>give the same result for all observers,</p></li><li><p>not change with time.</p></li></ul>
+<p>My marker fails the first and the third tests: nobody outside our classroom has it, and another marker has another length. Many standards pass all four tests, and we are free to pick any of them; what matters is that everybody uses the same one.</p>
+<h3 id="sec-1-the-international-system-of-units-si"><span class="sec-number">1.6.2</span>The International System of Units (SI)</h3>
+<p>The most widely used system is the <strong>International System of Units</strong>, SI (from the French <em>Système International</em>). It has seven base quantities (Table <a class="xref" href="../chapter-01/index.html#tab-si-base-quantities">1.1</a>). In mechanics we need the first three: length, mass and time.</p>
+<figure id="tab-si-base-quantities" class="table-figure"><div class="table-wrap"><table><tr><td>
+		Base quantity</td><td>Symbol</td><td>SI base unit</td><td>U.S. unit</td></tr><tr><td>
+		Length</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+</math></span></td><td>meter (m)</td><td>foot (ft)</td></tr><tr><td>Mass</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-M">
+    <mi mathvariant="normal">M</mi>
+  </mrow>
+</math></span></td><td>kilogram (kg)</td><td>slug</td></tr><tr><td>Time</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-T">
+    <mi mathvariant="normal">T</mi>
+  </mrow>
+</math></span></td><td>second (s)</td><td>second (s)</td></tr><tr><td>Electric current</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">I</mi>
+  </mrow>
+</math></span></td><td>ampere (A)</td><td></td></tr><tr><td>Thermodynamic temperature</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi mathvariant="normal">Θ</mi>
+</math></span></td><td>kelvin (K)</td><td></td></tr><tr><td>Amount of substance</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">N</mi>
+  </mrow>
+</math></span></td><td>mole (mol)</td><td></td></tr><tr><td>Luminous intensity</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">J</mi>
+  </mrow>
+</math></span></td><td>candela (cd)</td><td></td></tr><tr><td></td></tr></table></div><figcaption>Table 1.1. The seven SI base quantities. The symbols are used in Section <a class="xref" href="../chapter-01/index.html#sec-1-base-and-derived-quantities-dimensions">1.9</a>; the last column is the
+		U.S. customary unit as used in this course (for mass, the slug; see the box below).</figcaption></figure>
+<section class="callout misreading"><header>A common misreading</header><p><em>“The pound is the U.S. unit of mass.”</em> The word is used for two things. By U.S. law the pound in a store is a mass, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.4536</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+  </mrow>
+</math></span>. In mechanics the pound (lb) is a <em>force</em>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4.448</mn>
+</math></span> newtons (the newton is the SI unit of force, Chapter 5): it is the weight of that mass on the Earth. In this course the pound is always a force, and the U.S. unit of mass is the slug, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">slug</mi>
+  </mrow>
+  <mo>=</mo>
+  <mn>14.59</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+  </mrow>
+</math></span></span>.</p></section>
+<h2 id="sec-1-powers-of-ten-and-unit-prefixes"><span class="sec-number">1.7</span>Powers of Ten and Unit Prefixes</h2>
+<p>Physics spans an enormous range of sizes. Scientific notation and prefixes let us write numbers in a short form.</p>
+<h3 id="sec-1-scientific-notation"><span class="sec-number">1.7.1</span>Scientific notation</h3>
+<p>A number is written as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>a</mi>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mi>n</mi>
+    </mrow>
+  </msup>
+</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mo>≤</mo>
+  <mi>a</mi>
+  <mo>&lt;</mo>
+  <mn>10</mn>
+</math></span>. The power <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>n</mi>
+</math></span> counts how many digits the decimal point moves (Figure <a class="xref" href="../chapter-00/index.html#chapter-00-fig-5">0.5</a> of Chapter 0). Here the decimal point moves <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>6</mn>
+</math></span> digits:</p>
+<div class="math-block math-block--numbered" id="eq-eq-ex-scientific"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" columnalign="right left" columnspacing="0em" rowspacing="3pt">
+    <mtr>
+      <mtd>
+        <mn>0.000</mn>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mn>005</mn>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>5</mn>
+        <mo>×</mo>
+        <msup>
+          <mn>10</mn>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>6</mn>
+          </mrow>
+        </msup>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mn>5</mn>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mn>000</mn>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mn>000</mn>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>5</mn>
+        <mo>×</mo>
+        <msup>
+          <mn>10</mn>
+          <mrow data-mjx-texclass="ORD">
+            <mn>6</mn>
+          </mrow>
+        </msup>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:ex-scientific">(1.4)</span></div>
+<p>And <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>0</mn>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>1</mn>
+</math></span>.</p>
+<h3 id="sec-1-prefixes"><span class="sec-number">1.7.2</span>Prefixes</h3>
+<p>A <strong>prefix</strong> is a letter in front of a unit that stands for a power of ten (Table <a class="xref" href="../chapter-01/index.html#tab-si-prefixes">1.2</a>, Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-6">1.6</a>). To use it, replace the letter by its power of ten:</p>
+<div class="math-block math-block--numbered" id="eq-eq-ch01-prefix-examples"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" columnalign="right left" columnspacing="0em" rowspacing="3pt">
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">kg</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>1</mn>
+        <mo>×</mo>
+        <msup>
+          <mn>10</mn>
+          <mrow data-mjx-texclass="ORD">
+            <mn>3</mn>
+          </mrow>
+        </msup>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">g</mi>
+        </mrow>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mn>2.3</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">nm</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>2.3</mn>
+        <mo>×</mo>
+        <msup>
+          <mn>10</mn>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>9</mn>
+          </mrow>
+        </msup>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">m</mi>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:ch01-prefix-examples">(1.5)</span></div>
+<p>Capitals matter. M is mega (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>6</mn>
+    </mrow>
+  </msup>
+</math></span>), but m in front of a unit is milli (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span>). Standing alone, m is the meter.</p>
+<figure id="tab-si-prefixes" class="table-figure"><div class="table-wrap"><table><tr><td>
+		Prefix</td><td>Symbol</td><td>Factor</td></tr><tr><td>
+		giga</td><td>G</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>9</mn>
+    </mrow>
+  </msup>
+</math></span></td></tr><tr><td>mega</td><td>M</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>6</mn>
+    </mrow>
+  </msup>
+</math></span></td></tr><tr><td>kilo</td><td>k</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span></td></tr><tr><td>centi</td><td>c</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span></td></tr><tr><td>milli</td><td>m</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span></td></tr><tr><td>micro</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>μ</mi>
+</math></span></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>6</mn>
+    </mrow>
+  </msup>
+</math></span></td></tr><tr><td>nano</td><td>n</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>9</mn>
+    </mrow>
+  </msup>
+</math></span></td></tr><tr><td>pico</td><td>p</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>12</mn>
+    </mrow>
+  </msup>
+</math></span></td></tr><tr><td></td></tr></table></div><figcaption>Table 1.2. Common prefixes for powers of ten.</figcaption></figure>
+<figure id="chapter-01-fig-6" class="figure"><img src="assets/img/ch01_prefix_ladder.png" class="diagram" alt="The prefixes on a ruler of meters, a factor of 1000 between neighbors. Each dot is a real length: the width of DNA (2 nanometers), a red blood cell (8 micrometers), a grain of sand (1 millimeter), a person (1.7 meters), Mount Everest (8.8 kilometers), Atlanta to New York (1.2 megameters), the Earth to the Moon (0.384 gigameters)." loading="lazy" style="--figure-width: 94%;"><figcaption>Figure 1.6. The prefixes on a ruler of meters, a factor of 1000 between neighbors. Each dot is a real length: the width
+		of DNA (2 nanometers), a red blood cell (8 micrometers), a grain of sand (1 millimeter), a person (1.7 meters),
+		Mount Everest (8.8 kilometers), Atlanta to New York (1.2 megameters), the Earth to the Moon (0.384 gigameters).</figcaption></figure>
+<h2 id="sec-1-time-length-and-mass-the-si-base-units"><span class="sec-number">1.8</span>Time, Length and Mass: the SI Base Units</h2>
+<p>Today every base unit is defined by a physical process or a constant of nature, not by an object stored in a lab. These definitions are the same everywhere in the Universe. Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-8">1.8</a> shows a cesium clock and a Kibble balance, which use two of these definitions, and the old kilogram cylinder.</p>
+<p class="paragraph-title">Time: the second.</p>
+<p>An atom of cesium-133 is a very regular clock. Its lowest energy level is split into two very close levels. When the atom jumps from the upper one to the lower one, it emits radiation, a wave (Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-7">1.7</a>). The time of one complete cycle of the radiation is called its <strong>period</strong>, and</p>
+<div class="math-block math-block--numbered" id="eq-eq-second-def"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">s</mi>
+        </mrow>
+        <mo>=</mo>
+        <mn>9</mn>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mn>192</mn>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mn>631</mn>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mn>770</mn>
+        <mtext> periods of this radiation</mtext>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:second-def">(1.6)</span></div>
+<figure id="chapter-01-fig-7" class="figure"><img src="assets/img/ch01_cesium_period.png" class="diagram" alt="How the second is defined (not to scale). An atom of cesium-133 jumps between two close energy levels and emits radiation, a wave. One complete cycle of the wave takes one period, and 9 192 631 770 periods make one second." loading="lazy" style="--figure-width: 85%;"><figcaption>Figure 1.7. How the second is defined (not to scale). An atom of cesium-133 jumps between two close energy levels and
+		emits radiation, a wave. One complete cycle of the wave takes one period, and 9 192 631 770 periods make
+		one second.</figcaption></figure>
+<p class="paragraph-title">Length: the meter.</p>
+<p>A <strong>length</strong> is the distance between two points in space. The meter is the distance light travels in vacuum in</p>
+<div class="math-block math-block--numbered" id="eq-eq-meter-def"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mfrac>
+          <mn>1</mn>
+          <mrow>
+            <mn>299</mn>
+            <mstyle scriptlevel="0">
+              <mspace width="0.167em" />
+            </mstyle>
+            <mn>792</mn>
+            <mstyle scriptlevel="0">
+              <mspace width="0.167em" />
+            </mstyle>
+            <mn>458</mn>
+          </mrow>
+        </mfrac>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">s</mi>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:meter-def">(1.7)</span></div>
+<p>So the speed of light is exactly <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>c</mi>
+  <mo>=</mo>
+  <mn>299</mn>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mn>792</mn>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mn>458</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span>.</p>
+<p class="paragraph-title">Mass: the kilogram.</p>
+<p>Until 2019 the kilogram was the mass of one platinum–iridium cylinder kept near Paris. Since 20 May 2019 it is defined by fixing a constant of nature, the <em>Planck constant</em>, at exactly</p>
+<div class="math-block math-block--numbered" id="eq-eq-planck-def"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>h</mi>
+        <mo>=</mo>
+        <mn>6.626</mn>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mn>070</mn>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mn>15</mn>
+        <mo>×</mo>
+        <msup>
+          <mn>10</mn>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>34</mn>
+          </mrow>
+        </msup>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">kg</mi>
+          <mo>⋅</mo>
+          <msup>
+            <mi mathvariant="normal">m</mi>
+            <mn>2</mn>
+          </msup>
+          <mrow data-mjx-texclass="ORD">
+            <mo>/</mo>
+          </mrow>
+          <mi mathvariant="normal">s</mi>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:planck-def">(1.8)</span></div>
+<p>(This <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>h</mi>
+</math></span> is not a height.) Its unit contains the kilogram, the meter and the second. The meter and the second are already defined, so fixing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>h</mi>
+</math></span> fixes the kilogram.</p>
+<figure id="chapter-01-fig-8" class="figure"><img src="assets/img/ch01_nist_f2_clock.jpg" alt="Three standards. The cesium clock NIST-F2, which keeps the second (photo: NIST, public domain). The platinum–iridium cylinder that was the kilogram until 2019, under its glass covers (photo: BIPM, CC BY-SA 3.0 IGO). The Kibble balance NIST-4, which measures a mass using the Planck constant (photo: J. L. Lee, NIST, public domain)." loading="lazy" style="--figure-width: 43%;"><img src="assets/img/ch01_le_grand_k.jpg" alt="Three standards. The cesium clock NIST-F2, which keeps the second (photo: NIST, public domain). The platinum–iridium cylinder that was the kilogram until 2019, under its glass covers (photo: BIPM, CC BY-SA 3.0 IGO). The Kibble balance NIST-4, which measures a mass using the Planck constant (photo: J. L. Lee, NIST, public domain)." loading="lazy" style="--figure-width: 25%;"><img src="assets/img/ch01_kibble_balance.jpg" alt="Three standards. The cesium clock NIST-F2, which keeps the second (photo: NIST, public domain). The platinum–iridium cylinder that was the kilogram until 2019, under its glass covers (photo: BIPM, CC BY-SA 3.0 IGO). The Kibble balance NIST-4, which measures a mass using the Planck constant (photo: J. L. Lee, NIST, public domain)." loading="lazy" style="--figure-width: 22%;"><figcaption>Figure 1.8. Three standards. The cesium clock NIST-F2, which keeps the second (photo: NIST, public domain). The
+		platinum–iridium cylinder that was the kilogram until 2019, under its glass covers (photo: BIPM,
+		CC BY-SA 3.0 IGO). The Kibble balance NIST-4, which measures a mass using the Planck constant (photo: J. L. Lee,
+		NIST, public domain).</figcaption></figure>
+<h2 id="sec-1-base-and-derived-quantities-dimensions"><span class="sec-number">1.9</span>Base and Derived Quantities; Dimensions</h2>
+<h3 id="sec-1-dimensions"><span class="sec-number">1.9.1</span>Dimensions</h3>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Dimension</span></header><p>The <strong>dimension</strong> of a quantity is its physical nature, whatever unit we measure it in. In mechanics there are three base dimensions: length <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+</math></span>, mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-M">
+    <mi mathvariant="normal">M</mi>
+  </mrow>
+</math></span> and time <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-T">
+    <mi mathvariant="normal">T</mi>
+  </mrow>
+</math></span>.</p></section>
+<p>A height is a length in meters, in feet or in markers. We write the dimension of a quantity <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>Q</mi>
+</math></span> as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>Q</mi>
+  <mo stretchy="false">]</mo>
+</math></span>:</p>
+<div class="math-block math-block--numbered" id="eq-eq-dim-position"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mo stretchy="false">[</mo>
+        <mi>x</mi>
+        <mo stretchy="false">]</mo>
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mtext> </mtext>
+        <mtext>(a position)</mtext>
+        <mo>,</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="2em" />
+        </mstyle>
+        <mo stretchy="false">[</mo>
+        <mi>t</mi>
+        <mo stretchy="false">]</mo>
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-T">
+          <mi mathvariant="normal">T</mi>
+        </mrow>
+        <mtext> </mtext>
+        <mtext>(a time)</mtext>
+        <mo>,</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="2em" />
+        </mstyle>
+        <mo stretchy="false">[</mo>
+        <mi>m</mi>
+        <mo stretchy="false">]</mo>
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-M">
+          <mi mathvariant="normal">M</mi>
+        </mrow>
+        <mtext> </mtext>
+        <mtext>(a mass)</mtext>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:dim-position">(1.9)</span></div>
+<h3 id="sec-1-derived-quantities"><span class="sec-number">1.9.2</span>Derived quantities</h3>
+<p>Length, mass and time are <em>base</em> quantities. A <strong>derived quantity</strong> is made from them by multiplying and dividing, and its dimension is built in the same way:</p>
+<div class="math-block math-block--numbered" id="eq-eq-accel-dimension"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" columnalign="right left right left right left" columnspacing="0em 2em 0em 2em 0em" rowspacing="3pt 0.3em 0.7em 0.3em">
+    <mtr>
+      <mtd>
+        <mtext>area:</mtext>
+        <mstyle scriptlevel="0">
+          <mspace width="1em" />
+        </mstyle>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi>A</mi>
+        <mo>=</mo>
+        <mi>ℓ</mi>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mi>w</mi>
+        <mo>,</mo>
+      </mtd>
+      <mtd>
+        <mi />
+        <mo stretchy="false">[</mo>
+        <mi>A</mi>
+        <mo stretchy="false">]</mo>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mo>⋅</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mo>=</mo>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mo>,</mo>
+      </mtd>
+      <mtd />
+      <mtd style="text-align: left">
+        <mrow data-mjx-texclass="ORD">
+          <msup>
+            <mi mathvariant="normal">m</mi>
+            <mn>2</mn>
+          </msup>
+        </mrow>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mtext>volume:</mtext>
+        <mstyle scriptlevel="0">
+          <mspace width="1em" />
+        </mstyle>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi>V</mi>
+        <mo>=</mo>
+        <mi>ℓ</mi>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mi>w</mi>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mi>h</mi>
+        <mo>,</mo>
+      </mtd>
+      <mtd>
+        <mi />
+        <mo stretchy="false">[</mo>
+        <mi>V</mi>
+        <mo stretchy="false">]</mo>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mo>⋅</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mo>⋅</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mo>=</mo>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mn>3</mn>
+          </mrow>
+        </msup>
+        <mo>,</mo>
+      </mtd>
+      <mtd />
+      <mtd style="text-align: left">
+        <mrow data-mjx-texclass="ORD">
+          <msup>
+            <mi mathvariant="normal">m</mi>
+            <mn>3</mn>
+          </msup>
+        </mrow>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mtext>speed:</mtext>
+        <mstyle scriptlevel="0">
+          <mspace width="1em" />
+        </mstyle>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi>v</mi>
+        <mo>=</mo>
+        <mfrac>
+          <mi>d</mi>
+          <mi>t</mi>
+        </mfrac>
+        <mo>,</mo>
+      </mtd>
+      <mtd>
+        <mi />
+        <mo stretchy="false">[</mo>
+        <mi>v</mi>
+        <mo stretchy="false">]</mo>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mfrac>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+        </mfrac>
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>1</mn>
+          </mrow>
+        </msup>
+        <mo>,</mo>
+      </mtd>
+      <mtd />
+      <mtd style="text-align: left">
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">m</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mo>/</mo>
+          </mrow>
+          <mi mathvariant="normal">s</mi>
+        </mrow>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mtext>acceleration:</mtext>
+        <mstyle scriptlevel="0">
+          <mspace width="1em" />
+        </mstyle>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi>a</mi>
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mi mathvariant="normal">Δ</mi>
+            <mi>v</mi>
+          </mrow>
+          <mrow>
+            <mi mathvariant="normal">Δ</mi>
+            <mi>t</mi>
+          </mrow>
+        </mfrac>
+        <mo>,</mo>
+      </mtd>
+      <mtd>
+        <mi />
+        <mo stretchy="false">[</mo>
+        <mi>a</mi>
+        <mo stretchy="false">]</mo>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mrow data-mjx-texclass="ORD" class="dim-L">
+              <mi mathvariant="normal">L</mi>
+            </mrow>
+            <mrow data-mjx-texclass="ORD">
+              <mo>/</mo>
+            </mrow>
+            <mrow data-mjx-texclass="ORD" class="dim-T">
+              <mi mathvariant="normal">T</mi>
+            </mrow>
+          </mrow>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+        </mfrac>
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mo>,</mo>
+      </mtd>
+      <mtd />
+      <mtd style="text-align: left">
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">m</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mo>/</mo>
+          </mrow>
+          <msup>
+            <mi mathvariant="normal">s</mi>
+            <mn>2</mn>
+          </msup>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:accel-dimension">(1.10)</span></div>
+<p>The last column is the SI unit. Here <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ℓ</mi>
+</math></span> is a length, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>w</mi>
+</math></span> a width, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>h</mi>
+</math></span> a height, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>d</mi>
+</math></span> a distance, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi mathvariant="normal">Δ</mi>
+</math></span> (the Greek letter delta) means “the change in”. The power <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mn>1</mn>
+</math></span> means “divided by”: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>1</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mrow data-mjx-texclass="ORD" class="dim-T">
+    <mi mathvariant="normal">T</mi>
+  </mrow>
+</math></span></span>.</p>
+<p>Why is a volume <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-L">
+      <mi mathvariant="normal">L</mi>
+    </mrow>
+    <mn>3</mn>
+  </msup>
+</math></span>? Count the cubes in Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-9">1.9</a>.</p>
+<figure id="chapter-01-fig-9" class="figure"><img src="assets/img/ch01_box_volume.png" class="diagram" alt="A box 3 m long, 2 m wide and 2 m high, cut into cubes of one cubic meter: 3 along the length, 2 along the width, 2 layers, so 12 cubes. Three lengths are multiplied." loading="lazy" style="--figure-width: 61%;"><figcaption>Figure 1.9. A box 3 m long, 2 m wide and 2 m high, cut into cubes of one cubic meter: 3 along the length, 2 along the
+		width, 2 layers, so 12 cubes. Three lengths are multiplied.</figcaption></figure>
+<p>Every volume formula multiplies three lengths (Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-10">1.10</a>). The numbers <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>π</mi>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>3</mn>
+    </mfrac>
+  </mstyle>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>4</mn>
+      <mn>3</mn>
+    </mfrac>
+  </mstyle>
+</math></span> have no dimension.</p>
+<figure id="chapter-01-fig-10" class="figure"><img src="assets/img/ch01_volume_shapes.png" class="diagram" alt="Volume formulas for problems: a box, a cylinder, a sphere, a pyramid whose base has area A, and a cone. Each one multiplies three lengths; in the pyramid the area A already contains two of them." loading="lazy" style="--figure-width: 92%;"><figcaption>Figure 1.10. Volume formulas for problems: a box, a cylinder, a sphere, a pyramid whose base has area <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+</math></span>, and a cone. Each
+		one multiplies three lengths; in the pyramid the area <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+</math></span> already contains two of them.</figcaption></figure>
+<h2 id="sec-1-density"><span class="sec-number">1.10</span>Density</h2>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Density</span></header><p>The <strong>density</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ρ</mi>
+</math></span> (the Greek letter rho) of a substance is its mass per unit volume:</p>
+<div class="math-block math-block--numbered" id="eq-eq-density-def"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>ρ</mi>
+        <mo>≡</mo>
+        <mfrac>
+          <mi>m</mi>
+          <mi>V</mi>
+        </mfrac>
+        <mo>,</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="2em" />
+        </mstyle>
+        <mo stretchy="false">[</mo>
+        <mi>ρ</mi>
+        <mo stretchy="false">]</mo>
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mo stretchy="false">[</mo>
+            <mi>m</mi>
+            <mo stretchy="false">]</mo>
+          </mrow>
+          <mrow>
+            <mo stretchy="false">[</mo>
+            <mi>V</mi>
+            <mo stretchy="false">]</mo>
+          </mrow>
+        </mfrac>
+        <mo>=</mo>
+        <mfrac>
+          <mrow data-mjx-texclass="ORD" class="dim-M">
+            <mi mathvariant="normal">M</mi>
+          </mrow>
+          <msup>
+            <mrow data-mjx-texclass="ORD" class="dim-L">
+              <mi mathvariant="normal">L</mi>
+            </mrow>
+            <mrow data-mjx-texclass="ORD">
+              <mn>3</mn>
+            </mrow>
+          </msup>
+        </mfrac>
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-M">
+          <mi mathvariant="normal">M</mi>
+        </mrow>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>3</mn>
+          </mrow>
+        </msup>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:density-def">(1.11)</span></div>
+<p>Its SI unit is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <msup>
+      <mi mathvariant="normal">m</mi>
+      <mrow data-mjx-texclass="ORD">
+        <mn>3</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span>.</p></section>
+<p>Density says how much mass is packed into each cubic meter. For fresh water at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4</mn>
+  <msup>
+    <mtext> </mtext>
+    <mo>∘</mo>
+  </msup>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">C</mi>
+  </mrow>
+</math></span>,</p>
+<div class="math-block math-block--numbered" id="eq-eq-water-density-example"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <msub>
+          <mi>ρ</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mtext>water</mtext>
+          </mrow>
+        </msub>
+        <mo>=</mo>
+        <mn>1.00</mn>
+        <mo>×</mo>
+        <msup>
+          <mn>10</mn>
+          <mrow data-mjx-texclass="ORD">
+            <mn>3</mn>
+          </mrow>
+        </msup>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">kg</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mo>/</mo>
+          </mrow>
+          <msup>
+            <mi mathvariant="normal">m</mi>
+            <mrow data-mjx-texclass="ORD">
+              <mn>3</mn>
+            </mrow>
+          </msup>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:water-density-example">(1.12)</span></div>
+<p>Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-11">1.11</a> shows a cube of plastic foam (Styrofoam) and a cube of lead, both <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5.00</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+  <mo>=</mo>
+  <mn>0.0500</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span></span> on a side. They have the same volume, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>V</mi>
+  <mo>=</mo>
+  <mo stretchy="false">(</mo>
+  <mn>0.0500</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mn>3</mn>
+  </msup>
+  <mo>=</mo>
+  <mn>1.25</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>4</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi mathvariant="normal">m</mi>
+      <mn>3</mn>
+    </msup>
+  </mrow>
+</math></span></span>. Solve <a class="xref" href="../chapter-01/index.html#eq-eq-density-def">(1.11)</a> for the mass, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+  <mo>=</mo>
+  <mi>ρ</mi>
+  <mi>V</mi>
+</math></span>:</p>
+<div class="math-block math-block--numbered" id="eq-eq-ch01-two-cubes"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" columnalign="right left" columnspacing="0em" rowspacing="3pt">
+    <mtr>
+      <mtd>
+        <msub>
+          <mi>m</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mtext>lead</mtext>
+          </mrow>
+        </msub>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mrow data-mjx-texclass="INNER">
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
+          <mn>1.134</mn>
+          <mo>×</mo>
+          <msup>
+            <mn>10</mn>
+            <mrow data-mjx-texclass="ORD">
+              <mn>4</mn>
+            </mrow>
+          </msup>
+          <mtext> </mtext>
+          <mfrac>
+            <mrow data-mjx-texclass="ORD">
+              <mi data-mjx-auto-op="false">kg</mi>
+            </mrow>
+            <mrow data-mjx-texclass="ORD">
+              <msup>
+                <mi mathvariant="normal">m</mi>
+                <mn>3</mn>
+              </msup>
+            </mrow>
+          </mfrac>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
+        </mrow>
+        <mrow data-mjx-texclass="INNER">
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
+          <mn>1.25</mn>
+          <mo>×</mo>
+          <msup>
+            <mn>10</mn>
+            <mrow data-mjx-texclass="ORD">
+              <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+              <mn>4</mn>
+            </mrow>
+          </msup>
+          <mtext> </mtext>
+          <mrow data-mjx-texclass="ORD">
+            <msup>
+              <mi mathvariant="normal">m</mi>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
+        </mrow>
+        <mo>=</mo>
+        <mn>1.42</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">kg</mi>
+        </mrow>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <msub>
+          <mi>m</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mtext>foam</mtext>
+          </mrow>
+        </msub>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>≈</mo>
+        <mrow data-mjx-texclass="INNER">
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
+          <mn>25</mn>
+          <mtext> </mtext>
+          <mfrac>
+            <mrow data-mjx-texclass="ORD">
+              <mi data-mjx-auto-op="false">kg</mi>
+            </mrow>
+            <mrow data-mjx-texclass="ORD">
+              <msup>
+                <mi mathvariant="normal">m</mi>
+                <mn>3</mn>
+              </msup>
+            </mrow>
+          </mfrac>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
+        </mrow>
+        <mrow data-mjx-texclass="INNER">
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
+          <mn>1.25</mn>
+          <mo>×</mo>
+          <msup>
+            <mn>10</mn>
+            <mrow data-mjx-texclass="ORD">
+              <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+              <mn>4</mn>
+            </mrow>
+          </msup>
+          <mtext> </mtext>
+          <mrow data-mjx-texclass="ORD">
+            <msup>
+              <mi mathvariant="normal">m</mi>
+              <mn>3</mn>
+            </msup>
+          </mrow>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
+        </mrow>
+        <mo>=</mo>
+        <mn>0.0031</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">kg</mi>
+        </mrow>
+        <mo>=</mo>
+        <mn>3.1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">g</mi>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:ch01-two-cubes">(1.13)</span></div>
+<p>The cubic meters cancel and leave kilograms, as a mass must.</p>
+<figure id="chapter-01-fig-11" class="figure"><img src="assets/img/ch01_density_cubes.png" class="diagram" alt="Two cubes of the same size, 5.00 cm on a side: plastic foam, about 3.1 g, and lead, 1.42 kg. The masses are very different because their densities differ." loading="lazy" style="--figure-width: 63%;"><figcaption>Figure 1.11. Two cubes of the same size, 5.00 cm on a side: plastic foam, about 3.1 g, and lead, 1.42 kg. The masses are very
+		different because their densities differ.</figcaption></figure>
+<p><strong>Concept check.</strong> Two objects have the same volume but different masses. Which one has the greater density? The one with the larger mass: in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ρ</mi>
+  <mo>=</mo>
+  <mi>m</mi>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mi>V</mi>
+</math></span> the volume is the same, so the larger <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+</math></span> gives the larger <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ρ</mi>
+</math></span>. It is the one that feels heavier when you lift it.</p>
+<h2 id="sec-1-dimensional-analysis"><span class="sec-number">1.11</span>Dimensional Analysis</h2>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Dimensional analysis</span></header><p><strong>Dimensional analysis</strong> is the study of how physical quantities can be related, based on their dimensions. We use it to</p>
+<ul><li><p>check whether an equation could possibly be correct,</p></li><li><p>find the form of a new relationship when we know which quantities matter,</p></li><li><p>convert between units (Section <a class="xref" href="../chapter-01/index.html#sec-1-conversion-of-units">1.12</a>).</p></li></ul></section>
+<h3 id="sec-1-basic-rules"><span class="sec-number">1.11.1</span>Basic rules</h3>
+<ol><li><p>You may only <strong>add or subtract</strong> quantities with the same dimensions. (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+  <mo>+</mo>
+  <mn>2</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span> means nothing.)</p></li><li><p>In any correct equation, the <strong>dimensions on both sides must match</strong>.</p></li><li><p>Dimensions behave like algebraic symbols: they multiply, divide and take powers, following the laws of exponents in Section <a class="xref" href="../chapter-00/index.html#sec-0-the-laws-of-exponents">0.3.2</a>.</p></li></ol>
+<h3 id="sec-1-example-checking-an-equation"><span class="sec-number">1.11.2</span>Example: checking an equation</h3>
+<section class="callout example" id="example-ex-ch01-check"><header><span class="callout-kind">Example 1.11.1</span> <span class="callout-title">Can this formula be right?</span></header><p> A car starts from rest at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>x</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span> and moves with constant acceleration <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>a</mi>
+</math></span>. Someone proposes <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>x</mi>
+  <mo>=</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+  <mi>a</mi>
+  <msup>
+    <mi>t</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span> for its position at time <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>t</mi>
+</math></span>. Check the dimensions.</p></section>
+<section class="callout solution"><header>Solution</header><p>The left side is a position, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>x</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+</math></span>. On the right, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+</math></span> has no dimension and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>a</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span></span> from <a class="xref" href="../chapter-01/index.html#eq-eq-accel-dimension">(1.10)</a>:</p>
+<div class="math-block math-block--numbered" id="eq-eq-at2-dim"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mrow data-mjx-texclass="INNER">
+          <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">[</mo>
+          <mstyle displaystyle="false" scriptlevel="0">
+            <mfrac>
+              <mn>1</mn>
+              <mn>2</mn>
+            </mfrac>
+          </mstyle>
+          <mi>a</mi>
+          <msup>
+            <mi>t</mi>
+            <mrow data-mjx-texclass="ORD">
+              <mn>2</mn>
+            </mrow>
+          </msup>
+          <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
+        </mrow>
+        <mo>=</mo>
+        <mo stretchy="false">[</mo>
+        <mi>a</mi>
+        <mo stretchy="false">]</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mo stretchy="false">[</mo>
+        <mi>t</mi>
+        <msup>
+          <mo stretchy="false">]</mo>
+          <mrow data-mjx-texclass="ORD">
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mn>0</mn>
+          </mrow>
+        </msup>
+        <mo>=</mo>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:at2-dim">(1.14)</span></div>
+<p>Both sides have dimension <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+</math></span>, so the equation is <em>dimensionally consistent</em>.</p></section>
+<p>This does not prove that the formula is correct: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>x</mi>
+  <mo>=</mo>
+  <mi>a</mi>
+  <msup>
+    <mi>t</mi>
+    <mn>2</mn>
+  </msup>
+</math></span> would pass too. But an equation that fails the test <em>must</em> be wrong. For example, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>x</mi>
+  <mo>=</mo>
+  <mi>a</mi>
+  <mi>t</mi>
+</math></span> has <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mrow data-mjx-texclass="ORD" class="dim-T">
+    <mi mathvariant="normal">T</mi>
+  </mrow>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+</math></span></span> on the right, a speed, not a length.</p>
+<h3 id="sec-1-example-the-falling-time-of-an-apple"><span class="sec-number">1.11.3</span>Example: the falling time of an apple</h3>
+<p>An apple breaks off its branch and falls to the ground (Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-12">1.12</a>). How long does it take? You have not yet met the equations of falling motion; they come in Chapter 3. But the dimensions alone give most of the answer.</p>
+<figure id="chapter-01-fig-12" class="figure"><img src="assets/img/ch01_apple_tree.png" class="diagram" alt="An apple of mass m falls from a height h. Gravity pulls it down with acceleration g. The falling time t can depend only on h, m and g." loading="lazy" style="--figure-width: 52%;"><figcaption>Figure 1.12. An apple of mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+</math></span> falls from a height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>h</mi>
+</math></span>. Gravity pulls it down with acceleration <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>g</mi>
+</math></span>. The falling time
+		<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>t</mi>
+</math></span> can depend only on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>h</mi>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>g</mi>
+</math></span>.</figcaption></figure>
+<p class="paragraph-title">Assumption.</p>
+<p>The height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>h</mi>
+</math></span>, the mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+</math></span> and the gravitational acceleration <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>g</mi>
+</math></span> may affect the time <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>t</mi>
+</math></span> of the fall, each with some power that we do not know yet:</p>
+<div class="math-block math-block--numbered" id="eq-eq-fall-guess"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>t</mi>
+        <mo>=</mo>
+        <mi>C</mi>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mi>h</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mi>α</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mi>m</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mi>β</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mi>g</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mi>γ</mi>
+          </mrow>
+        </msup>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:fall-guess">(1.15)</span></div>
+<p>How do we find <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>β</mi>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>γ</mi>
+</math></span> (alpha, beta, gamma)? The constant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>C</mi>
+</math></span> is a pure number, such as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+</math></span> or <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+</math></span>. It has no dimension, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>C</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mn>1</mn>
+</math></span>.</p>
+<p class="paragraph-title">Write the dimensions of both sides.</p>
+<p>We know <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>t</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-T">
+    <mi mathvariant="normal">T</mi>
+  </mrow>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>h</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>m</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-M">
+    <mi mathvariant="normal">M</mi>
+  </mrow>
+</math></span>, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>g</mi>
+</math></span> is an acceleration, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>g</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span></span>:</p>
+<div class="math-block math-block--numbered" id="eq-eq-fall-dims"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" columnalign="right left" columnspacing="0em" rowspacing="3pt">
+    <mtr>
+      <mtd>
+        <mo stretchy="false">[</mo>
+        <mi>t</mi>
+        <mo stretchy="false">]</mo>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mo stretchy="false">[</mo>
+        <mi>C</mi>
+        <mo stretchy="false">]</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mo stretchy="false">[</mo>
+        <mi>h</mi>
+        <msup>
+          <mo stretchy="false">]</mo>
+          <mrow data-mjx-texclass="ORD">
+            <mi>α</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mo stretchy="false">[</mo>
+        <mi>m</mi>
+        <msup>
+          <mo stretchy="false">]</mo>
+          <mrow data-mjx-texclass="ORD">
+            <mi>β</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mo stretchy="false">[</mo>
+        <mi>g</mi>
+        <msup>
+          <mo stretchy="false">]</mo>
+          <mrow data-mjx-texclass="ORD">
+            <mi>γ</mi>
+          </mrow>
+        </msup>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mrow data-mjx-texclass="ORD" class="dim-T">
+          <mi mathvariant="normal">T</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>α</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-M">
+            <mi mathvariant="normal">M</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>β</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mrow data-mjx-texclass="ORD">
+          <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">(</mo>
+        </mrow>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <msup>
+          <mrow data-mjx-texclass="ORD">
+            <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">)</mo>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>γ</mi>
+          </mrow>
+        </msup>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:fall-dims">(1.16)</span></div>
+<p class="paragraph-title">Simplify the right side.</p>
+<p>The power <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>γ</mi>
+</math></span> acts on each letter in the bracket, and a power of a power multiplies, so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">(</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mi>γ</mi>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-L">
+      <mi mathvariant="normal">L</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mi>γ</mi>
+    </mrow>
+  </msup>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+      <mi>γ</mi>
+    </mrow>
+  </msup>
+</math></span></span>:</p>
+<div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mrow data-mjx-texclass="ORD" class="dim-T">
+          <mi mathvariant="normal">T</mi>
+        </mrow>
+        <mo>=</mo>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>α</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-M">
+            <mi mathvariant="normal">M</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>β</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>γ</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>2</mn>
+            <mi>γ</mi>
+          </mrow>
+        </msup>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:1.17">(1.17)</span></div>
+<p>There are two <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+</math></span>'s. Multiplying the same letter adds the powers:</p>
+<div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mrow data-mjx-texclass="ORD" class="dim-T">
+          <mi mathvariant="normal">T</mi>
+        </mrow>
+        <mo>=</mo>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>α</mi>
+            <mo>+</mo>
+            <mi>γ</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-M">
+            <mi mathvariant="normal">M</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>β</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>2</mn>
+            <mi>γ</mi>
+          </mrow>
+        </msup>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:1.18">(1.18)</span></div>
+<p class="paragraph-title">Match the powers.</p>
+<p>There is no <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+</math></span> and no <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-M">
+    <mi mathvariant="normal">M</mi>
+  </mrow>
+</math></span> on the left side. That means power zero:</p>
+<div class="math-block math-block--numbered" id="eq-eq-fall-tidy"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mn>0</mn>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-M">
+            <mi mathvariant="normal">M</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mn>0</mn>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mn>1</mn>
+          </mrow>
+        </msup>
+        <mo>=</mo>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-L">
+            <mi mathvariant="normal">L</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>α</mi>
+            <mo>+</mo>
+            <mi>γ</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-M">
+            <mi mathvariant="normal">M</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi>β</mi>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mrow data-mjx-texclass="ORD" class="dim-T">
+            <mi mathvariant="normal">T</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>2</mn>
+            <mi>γ</mi>
+          </mrow>
+        </msup>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:fall-tidy">(1.19)</span></div>
+<p>Each letter must have the same power on both sides:</p>
+<div class="math-block math-block--numbered" id="eq-eq-fall-match"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" columnalign="right left" columnspacing="0em" rowspacing="3pt">
+    <mtr>
+      <mtd>
+        <mrow data-mjx-texclass="ORD" class="dim-L">
+          <mi mathvariant="normal">L</mi>
+        </mrow>
+        <mo>:</mo>
+      </mtd>
+      <mtd style="text-align: left">
+        <mstyle scriptlevel="0">
+          <mspace width="1em" />
+        </mstyle>
+        <mi>α</mi>
+        <mo>+</mo>
+        <mi>γ</mi>
+        <mo>=</mo>
+        <mn>0</mn>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mrow data-mjx-texclass="ORD" class="dim-M">
+          <mi mathvariant="normal">M</mi>
+        </mrow>
+        <mo>:</mo>
+      </mtd>
+      <mtd style="text-align: left">
+        <mstyle scriptlevel="0">
+          <mspace width="1em" />
+        </mstyle>
+        <mi>β</mi>
+        <mo>=</mo>
+        <mn>0</mn>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mrow data-mjx-texclass="ORD" class="dim-T">
+          <mi mathvariant="normal">T</mi>
+        </mrow>
+        <mo>:</mo>
+      </mtd>
+      <mtd style="text-align: left">
+        <mstyle scriptlevel="0">
+          <mspace width="1em" />
+        </mstyle>
+        <mo>−</mo>
+        <mn>2</mn>
+        <mi>γ</mi>
+        <mo>=</mo>
+        <mn>1.</mn>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:fall-match">(1.20)</span></div>
+<p class="paragraph-title">Solve.</p>
+<p>Start with the equation that has one unknown. The last line of <a class="xref" href="../chapter-01/index.html#eq-eq-fall-match">(1.20)</a> gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>γ</mi>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+</math></span>. Substitute it into the first line: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+  <mo>−</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+  <mo>=</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+</math></span>. And <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>β</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>. Put the powers back into <a class="xref" href="../chapter-01/index.html#eq-eq-fall-guess">(1.15)</a>, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>m</mi>
+    <mn>0</mn>
+  </msup>
+  <mo>=</mo>
+  <mn>1</mn>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>h</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mn>1</mn>
+      <mrow data-mjx-texclass="ORD">
+        <mo>/</mo>
+      </mrow>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <msqrt>
+    <mi>h</mi>
+  </msqrt>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>g</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+      <mrow data-mjx-texclass="ORD">
+        <mo>/</mo>
+      </mrow>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>1</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <msqrt>
+    <mi>g</mi>
+  </msqrt>
+</math></span>:</p>
+<div class="math-block math-block--numbered" id="eq-eq-fall-result"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>t</mi>
+        <mo>=</mo>
+        <mi>C</mi>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mi>h</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mn>1</mn>
+            <mrow data-mjx-texclass="ORD">
+              <mo>/</mo>
+            </mrow>
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mi>m</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mn>0</mn>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msup>
+          <mi>g</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mn>1</mn>
+            <mrow data-mjx-texclass="ORD">
+              <mo>/</mo>
+            </mrow>
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mstyle scriptlevel="0">
+          <mspace width="2em" />
+        </mstyle>
+        <mo stretchy="false">⇒</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="2em" />
+        </mstyle>
+        <mrow class="mml-boxed">
+          <mrow data-mjx-texclass="ORD">
+            <mstyle displaystyle="true" scriptlevel="0">
+              <mrow data-mjx-texclass="ORD">
+                <mstyle scriptlevel="0">
+                  <mspace width="0.278em" />
+                </mstyle>
+                <mi>t</mi>
+                <mo>=</mo>
+                <mi>C</mi>
+                <mstyle scriptlevel="0">
+                  <mspace width="0.167em" />
+                </mstyle>
+                <msqrt>
+                  <mfrac>
+                    <mi>h</mi>
+                    <mi>g</mi>
+                  </mfrac>
+                </msqrt>
+                <mstyle scriptlevel="0">
+                  <mspace width="0.278em" />
+                </mstyle>
+              </mrow>
+            </mstyle>
+          </mrow>
+        </mrow>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:fall-result">(1.21)</span></div>
+<p class="paragraph-title">What the answer tells us.</p>
+<ul><li><p>The time does <em>not</em> depend on the mass. Without air, a heavy and a light apple land together.</p></li><li><p>The time is proportional to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msqrt>
+    <mi>h</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi>g</mi>
+  </msqrt>
+</math></span>: a branch four times higher gives only <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msqrt>
+    <mn>4</mn>
+  </msqrt>
+  <mo>=</mo>
+  <mn>2</mn>
+</math></span> times the time.</p></li><li><p>The only missing information is the number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>C</mi>
+</math></span>. A pure number has no dimension, so dimensions cannot find it. The equations of motion with constant acceleration (Chapter 3) supply <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>C</mi>
+  <mo>=</mo>
+  <msqrt>
+    <mn>2</mn>
+  </msqrt>
+</math></span>.</p></li></ul>
+<p>For a branch <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5.0</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span> high, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>g</mi>
+  <mo>=</mo>
+  <mn>9.8</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <msup>
+      <mi mathvariant="normal">s</mi>
+      <mn>2</mn>
+    </msup>
+  </mrow>
+</math></span>,</p>
+<div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>t</mi>
+        <mo>=</mo>
+        <msqrt>
+          <mn>2</mn>
+        </msqrt>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msqrt>
+          <mfrac>
+            <mrow>
+              <mn>5.0</mn>
+              <mtext> </mtext>
+              <mrow data-mjx-texclass="ORD">
+                <mi mathvariant="normal">m</mi>
+              </mrow>
+            </mrow>
+            <mrow>
+              <mn>9.8</mn>
+              <mtext> </mtext>
+              <mrow data-mjx-texclass="ORD">
+                <mi mathvariant="normal">m</mi>
+                <mrow data-mjx-texclass="ORD">
+                  <mo>/</mo>
+                </mrow>
+                <msup>
+                  <mi mathvariant="normal">s</mi>
+                  <mn>2</mn>
+                </msup>
+              </mrow>
+            </mrow>
+          </mfrac>
+        </msqrt>
+        <mo>=</mo>
+        <msqrt>
+          <mn>2</mn>
+        </msqrt>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <msqrt>
+          <mn>0.510</mn>
+          <mtext> </mtext>
+          <mrow data-mjx-texclass="ORD">
+            <msup>
+              <mi mathvariant="normal">s</mi>
+              <mn>2</mn>
+            </msup>
+          </mrow>
+        </msqrt>
+        <mo>=</mo>
+        <msqrt>
+          <mn>2</mn>
+        </msqrt>
+        <mo>×</mo>
+        <mn>0.714</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">s</mi>
+        </mrow>
+        <mo>=</mo>
+        <mn>1.0</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">s</mi>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:1.22">(1.22)</span></div>
+<p>The meters cancel, and the square root of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi mathvariant="normal">s</mi>
+      <mn>2</mn>
+    </msup>
+  </mrow>
+</math></span> is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span>: the answer is a time, as it must be.</p>
+<h2 id="sec-1-conversion-of-units"><span class="sec-number">1.12</span>Conversion of Units</h2>
+<p>The same quantity can be written in many units. The conversions we use most:</p>
+<div class="math-block math-block--numbered" id="eq-eq-ch01-conversions"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" columnalign="right left" columnspacing="0em" rowspacing="3pt">
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">mi</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>1609</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">m</mi>
+        </mrow>
+        <mo>=</mo>
+        <mn>1.609</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">km</mi>
+        </mrow>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">ft</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>0.3048</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">m</mi>
+        </mrow>
+        <mo>=</mo>
+        <mn>30.48</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">cm</mi>
+        </mrow>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">m</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>39.37</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">in</mi>
+          <mo>.</mo>
+        </mrow>
+        <mo>=</mo>
+        <mn>3.281</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">ft</mi>
+        </mrow>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">in</mi>
+          <mo>.</mo>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>0.0254</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">m</mi>
+        </mrow>
+        <mo>=</mo>
+        <mn>2.54</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">cm</mi>
+        </mrow>
+        <mtext> </mtext>
+        <mtext>(exactly)</mtext>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:ch01-conversions">(1.23)</span></div>
+<p>The method: solve the conversion for the <em>old</em> unit, then replace the old unit by what it equals.</p>
+<section class="callout example" id="example-ex-ch01-speeding"><header><span class="callout-kind">Example 1.12.1</span> <span class="callout-title">Is he speeding?</span></header><p> On a rural interstate in Georgia the speed limit is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>70</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mi</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">h</mi>
+  </mrow>
+</math></span>. A car travels at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>33.0</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span>. Is the driver speeding?</p></section>
+<section class="callout solution"><header>Solution</header><p>We want <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>33.0</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD">
+    <mo>?</mo>
+  </mrow>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mi</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">h</mi>
+  </mrow>
+</math></span></span>. The old units are the meter and the second. Solve for each one:</p>
+<div class="math-block math-block--numbered" id="eq-eq-ch01-old-units"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true" columnalign="right left right left right left" columnspacing="0em 2em 0em 2em 0em" rowspacing="0.7em 0.3em">
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">mi</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>1609</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">m</mi>
+        </mrow>
+      </mtd>
+      <mtd />
+      <mtd style="text-align: left">
+        <mi />
+        <mo stretchy="false">⇒</mo>
+      </mtd>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">m</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mn>1</mn>
+            <mtext> </mtext>
+            <mrow data-mjx-texclass="ORD">
+              <mi data-mjx-auto-op="false">mi</mi>
+            </mrow>
+          </mrow>
+          <mn>1609</mn>
+        </mfrac>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">h</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mn>60</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">min</mi>
+        </mrow>
+        <mo>=</mo>
+        <mn>60</mn>
+        <mo>×</mo>
+        <mn>60</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">s</mi>
+        </mrow>
+        <mo>=</mo>
+        <mn>3600</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">s</mi>
+        </mrow>
+      </mtd>
+      <mtd />
+      <mtd style="text-align: left">
+        <mi />
+        <mo stretchy="false">⇒</mo>
+      </mtd>
+      <mtd>
+        <mn>1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi mathvariant="normal">s</mi>
+        </mrow>
+      </mtd>
+      <mtd style="text-align: left">
+        <mi />
+        <mo>=</mo>
+        <mfrac>
+          <mrow>
+            <mn>1</mn>
+            <mtext> </mtext>
+            <mrow data-mjx-texclass="ORD">
+              <mi mathvariant="normal">h</mi>
+            </mrow>
+          </mrow>
+          <mn>3600</mn>
+        </mfrac>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:ch01-old-units">(1.24)</span></div>
+<p>Replace <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span> on the top and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span> on the bottom:</p>
+<div class="math-block math-block--numbered" id="eq-eq-ch01-speeding"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mn>33.0</mn>
+        <mtext> </mtext>
+        <mfrac>
+          <mrow data-mjx-texclass="ORD">
+            <mi mathvariant="normal">m</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi mathvariant="normal">s</mi>
+          </mrow>
+        </mfrac>
+        <mo>=</mo>
+        <mn>33.0</mn>
+        <mo>×</mo>
+        <mfrac>
+          <mrow data-mjx-texclass="INNER">
+            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
+            <mstyle displaystyle="true" scriptlevel="0">
+              <mfrac>
+                <mrow>
+                  <mn>1</mn>
+                  <mtext> </mtext>
+                  <mrow data-mjx-texclass="ORD">
+                    <mi data-mjx-auto-op="false">mi</mi>
+                  </mrow>
+                </mrow>
+                <mn>1609</mn>
+              </mfrac>
+            </mstyle>
+            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
+          </mrow>
+          <mrow data-mjx-texclass="INNER">
+            <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
+            <mstyle displaystyle="true" scriptlevel="0">
+              <mfrac>
+                <mrow>
+                  <mn>1</mn>
+                  <mtext> </mtext>
+                  <mrow data-mjx-texclass="ORD">
+                    <mi mathvariant="normal">h</mi>
+                  </mrow>
+                </mrow>
+                <mn>3600</mn>
+              </mfrac>
+            </mstyle>
+            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
+          </mrow>
+        </mfrac>
+        <mo>=</mo>
+        <mn>33.0</mn>
+        <mo>×</mo>
+        <mfrac>
+          <mn>3600</mn>
+          <mn>1609</mn>
+        </mfrac>
+        <mtext> </mtext>
+        <mfrac>
+          <mrow data-mjx-texclass="ORD">
+            <mi data-mjx-auto-op="false">mi</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi mathvariant="normal">h</mi>
+          </mrow>
+        </mfrac>
+        <mo>=</mo>
+        <mn>73.8</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">mi</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mo>/</mo>
+          </mrow>
+          <mi mathvariant="normal">h</mi>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:ch01-speeding">(1.25)</span></div>
+<p>(Dividing by a fraction is multiplying by it turned over, so the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3600</mn>
+</math></span> goes to the top.)</p>
+<p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>73.8</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mi</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">h</mi>
+  </mrow>
+</math></span> is more than <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>70</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mi</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">h</mi>
+  </mrow>
+</math></span> (Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-13">1.13</a>). Yes, he is speeding!</p></section>
+<figure id="chapter-01-fig-13" class="figure"><img src="assets/img/ch01_speedometer.png" class="diagram" alt="The converted speed on the car&#x27;s dial: 33.0 m/s is 73.8 mi/h, just past the red mark of the 70 mi/h limit." loading="lazy" style="--figure-width: 46%;"><figcaption>Figure 1.13. The converted speed on the car's dial: 33.0 m/s is 73.8 mi/h, just past the red mark of the 70 mi/h limit.</figcaption></figure>
+<p>The same work can be written in one line, as multiplication by fractions that are equal to one. Turn each fraction so that the old unit cancels:</p>
+<div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mn>33.0</mn>
+        <mtext> </mtext>
+        <mfrac>
+          <mrow data-mjx-texclass="ORD">
+            <mi mathvariant="normal">m</mi>
+          </mrow>
+          <mrow data-mjx-texclass="ORD">
+            <mi mathvariant="normal">s</mi>
+          </mrow>
+        </mfrac>
+        <mo>×</mo>
+        <mfrac>
+          <mrow>
+            <mn>1</mn>
+            <mtext> </mtext>
+            <mrow data-mjx-texclass="ORD">
+              <mi data-mjx-auto-op="false">mi</mi>
+            </mrow>
+          </mrow>
+          <mrow>
+            <mn>1609</mn>
+            <mtext> </mtext>
+            <mrow data-mjx-texclass="ORD">
+              <mi mathvariant="normal">m</mi>
+            </mrow>
+          </mrow>
+        </mfrac>
+        <mo>×</mo>
+        <mfrac>
+          <mrow>
+            <mn>3600</mn>
+            <mtext> </mtext>
+            <mrow data-mjx-texclass="ORD">
+              <mi mathvariant="normal">s</mi>
+            </mrow>
+          </mrow>
+          <mrow>
+            <mn>1</mn>
+            <mtext> </mtext>
+            <mrow data-mjx-texclass="ORD">
+              <mi mathvariant="normal">h</mi>
+            </mrow>
+          </mrow>
+        </mfrac>
+        <mo>=</mo>
+        <mn>73.8</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">mi</mi>
+          <mrow data-mjx-texclass="ORD">
+            <mo>/</mo>
+          </mrow>
+          <mi mathvariant="normal">h</mi>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:1.26">(1.26)</span></div>
+<p>If a unit is squared or cubed, replace it every time it appears: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi mathvariant="normal">m</mi>
+      <mn>3</mn>
+    </msup>
+  </mrow>
+  <mo>=</mo>
+  <mo stretchy="false">(</mo>
+  <mn>3.281</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">ft</mi>
+  </mrow>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mn>3</mn>
+  </msup>
+  <mo>=</mo>
+  <mn>35.3</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi data-mjx-auto-op="false">ft</mi>
+      <mn>3</mn>
+    </msup>
+  </mrow>
+</math></span></span>.</p>
+<h2 id="sec-1-error-and-significant-figures"><span class="sec-number">1.13</span>Error and Significant Figures</h2>
+<h3 id="sec-1-what-is-error-in-a-measurement"><span class="sec-number">1.13.1</span>What is error in a measurement?</h3>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Error and uncertainty</span></header><p>The <strong>error</strong> is the difference between an experimental value and the known value. When we do not know the true value, we give the <strong>uncertainty</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi mathvariant="normal">Δ</mi>
+  <mi>A</mi>
+</math></span> instead, and write the result as</p>
+<div class="math-block math-block--numbered" id="eq-eq-ch01-uncertainty"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>A</mi>
+        <mo>±</mo>
+        <mi mathvariant="normal">Δ</mi>
+        <mi>A</mi>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:ch01-uncertainty">(1.27)</span></div>
+<p>This means that we expect the true value between <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+  <mo>−</mo>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>A</mi>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+  <mo>+</mo>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>A</mi>
+</math></span>.</p></section>
+<p>There are two types of error:</p>
+<ul><li><p><strong>Systematic error</strong>: an inaccuracy in the instrument. It pushes every reading the same way, like a scale that shows <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.2</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+  </mrow>
+</math></span> with nothing on it.</p></li><li><p><strong>Random error</strong>: the limited precision of the instrument, or changing conditions such as the temperature. It makes some readings high and some low, so averaging many readings helps.</p></li></ul>
+<p><em>Human error</em>, such as misusing the equipment or reading the scale incorrectly, is different. It is a mistake. Do not put it in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi mathvariant="normal">Δ</mi>
+  <mi>A</mi>
+</math></span>; find it and repeat the measurement.</p>
+<h3 id="sec-1-significant-figures"><span class="sec-number">1.13.2</span>Significant figures</h3>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Significant figures</span></header><p>The <strong>significant figures</strong> of a number are the digits that are known reliably, plus the last digit, which is uncertain.</p></section>
+<p>For example, measure the radius of a round plate with a ruler (Figure <a class="xref" href="../chapter-01/index.html#chapter-01-fig-14">1.14</a>). The smallest division of the ruler is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mm</mi>
+  </mrow>
+  <mo>=</mo>
+  <mn>0.1</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+</math></span></span>; this is its <em>precision</em>. We read</p>
+<div class="math-block math-block--numbered" id="eq-eq-ch01-radius"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>r</mi>
+        <mo>=</mo>
+        <mn>8.5</mn>
+        <mo>±</mo>
+        <mn>0.1</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">cm</mi>
+        </mrow>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:ch01-radius">(1.28)</span></div>
+<p>so the radius lies between <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>8.4</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>8.6</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+</math></span>. It has two significant figures. Writing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>8.53</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+</math></span>, or <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo form="prefix" lspace="0em" rspace="0em">±</mo>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mn>0.01</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+</math></span>, would be wrong: this ruler cannot show that.</p>
+<figure id="chapter-01-fig-14" class="figure"><img src="assets/img/ch01_disc_radius.png" class="diagram" alt="Measuring the radius of a round plate with a ruler marked in millimeters. Enlarged, the edge of the plate is at the 8.5 cm mark, and the true radius is somewhere in the band from 8.4 to 8.6 cm." loading="lazy" style="--figure-width: 86%;"><figcaption>Figure 1.14. Measuring the radius of a round plate with a ruler marked in millimeters. Enlarged, the edge of the plate is at the
+		8.5 cm mark, and the true radius is somewhere in the band from 8.4 to 8.6 cm.</figcaption></figure>
+<p class="paragraph-title">Rules for counting.</p>
+<p>The significant digits are in bold.</p>
+<ul><li><p><strong>Leading zeros</strong> (to the left of the first nonzero digit) are never significant: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.00</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mn mathvariant="normal">𝟑𝟒𝟐</mn>
+  </mrow>
+</math></span> has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+</math></span>.</p></li><li><p><strong>Zeros between</strong> nonzero digits are significant: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mn mathvariant="normal">𝟑𝟒𝟎𝟓</mn>
+  </mrow>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.0</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mn mathvariant="normal">𝟒𝟎𝟎𝟕</mn>
+  </mrow>
+</math></span> have <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4</mn>
+</math></span>.</p></li><li><p><strong>Trailing zeros after the decimal point</strong> are significant: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.0</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mn mathvariant="normal">𝟑𝟕𝟔𝟎</mn>
+  </mrow>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mn mathvariant="normal">𝟓𝟎𝟎𝟎</mn>
+  </mrow>
+</math></span> have <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4</mn>
+</math></span>.</p></li><li><p><strong>Trailing zeros without a decimal point</strong> are ambiguous: in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3200</mn>
+</math></span> or <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>480</mn>
+</math></span> we cannot know. Scientific notation removes the doubt: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.200</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span> has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4</mn>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.20</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span> has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+</math></span>, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.2</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span> has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+</math></span>.</p></li></ul>
+<p>In <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.200</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span> the first digit, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+</math></span>, is the most significant figure and the last digit, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0</mn>
+</math></span>, is the least significant one.</p>
+<h3 id="sec-1-calculations-with-significant-figures"><span class="sec-number">1.13.3</span>Calculations with significant figures</h3>
+<p class="paragraph-title">Adding and subtracting.</p>
+<p>The result keeps the <em>smallest number of decimal places</em> of any term:</p>
+<div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mn>14.7</mn>
+        <mo>+</mo>
+        <mn>3.862</mn>
+        <mo>=</mo>
+        <mn>18.562</mn>
+        <mstyle scriptlevel="0">
+          <mspace width="0.278em" />
+        </mstyle>
+        <mo stretchy="false">⟶</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="0.278em" />
+        </mstyle>
+        <mn>18.6</mn>
+        <mo>,</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:1.29">(1.29)</span></div>
+<p>because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>14.7</mn>
+</math></span> has only one decimal place.</p>
+<p class="paragraph-title">Rounding.</p>
+<p>Look at the first digit you drop.</p>
+<ul><li><p>More than <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5</mn>
+</math></span>: round up. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>28.37</mn>
+  <mo accent="false" stretchy="false">→</mo>
+  <mn>28.4</mn>
+</math></span>.</p></li><li><p>Less than <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5</mn>
+</math></span>: keep the digit. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>28.33</mn>
+  <mo accent="false" stretchy="false">→</mo>
+  <mn>28.3</mn>
+</math></span>.</p></li><li><p>Exactly <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5</mn>
+</math></span>, with nothing or only zeros after it: round so that the last digit is even. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>28.35</mn>
+  <mo accent="false" stretchy="false">→</mo>
+  <mn>28.4</mn>
+</math></span>, not <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>28.3</mn>
+</math></span>. (With a nonzero digit after the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5</mn>
+</math></span>, round up: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>28.251</mn>
+  <mo accent="false" stretchy="false">→</mo>
+  <mn>28.3</mn>
+</math></span>.)</p></li></ul>
+<p class="paragraph-title">Multiplying and dividing.</p>
+<p>The result keeps the <em>smallest number of significant figures</em> of any factor. Take the area of the plate:</p>
+<div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>A</mi>
+        <mo>=</mo>
+        <mi>π</mi>
+        <msup>
+          <mi>r</mi>
+          <mn>2</mn>
+        </msup>
+        <mo>=</mo>
+        <mi>π</mi>
+        <mstyle scriptlevel="0">
+          <mspace width="0.167em" />
+        </mstyle>
+        <mo stretchy="false">(</mo>
+        <mn>8.5</mn>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <mi data-mjx-auto-op="false">cm</mi>
+        </mrow>
+        <msup>
+          <mo stretchy="false">)</mo>
+          <mn>2</mn>
+        </msup>
+        <mo>=</mo>
+        <mn>226.980069</mn>
+        <mo>…</mo>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <msup>
+            <mi data-mjx-auto-op="false">cm</mi>
+            <mn>2</mn>
+          </msup>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:1.30">(1.30)</span></div>
+<p>The radius has two significant figures, so the area has two. Not <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>227</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi data-mjx-auto-op="false">cm</mi>
+      <mn>2</mn>
+    </msup>
+  </mrow>
+</math></span>, which has three. Write the calculator's answer in scientific notation, then round:</p>
+<div class="math-block math-block--numbered" id="eq-eq-ch01-area"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+  <mtable displaystyle="true">
+    <mtr>
+      <mtd>
+        <mi>A</mi>
+        <mo>=</mo>
+        <mn>2.26980069</mn>
+        <mo>…</mo>
+        <mo>×</mo>
+        <msup>
+          <mn>10</mn>
+          <mrow data-mjx-texclass="ORD">
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <msup>
+            <mi data-mjx-auto-op="false">cm</mi>
+            <mn>2</mn>
+          </msup>
+        </mrow>
+        <mstyle scriptlevel="0">
+          <mspace width="0.278em" />
+        </mstyle>
+        <mo stretchy="false">⟶</mo>
+        <mstyle scriptlevel="0">
+          <mspace width="0.278em" />
+        </mstyle>
+        <mi>A</mi>
+        <mo>=</mo>
+        <mn>2.3</mn>
+        <mo>×</mo>
+        <msup>
+          <mn>10</mn>
+          <mrow data-mjx-texclass="ORD">
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mtext> </mtext>
+        <mrow data-mjx-texclass="ORD">
+          <msup>
+            <mi data-mjx-auto-op="false">cm</mi>
+            <mn>2</mn>
+          </msup>
+        </mrow>
+        <mo>.</mo>
+      </mtd>
+    </mtr>
+  </mtable>
+</math><span class="eqn-number" id="mjx-eqn:eq:ch01-area">(1.31)</span></div>
+<p>Check: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>r</mi>
+  <mo>=</mo>
+  <mn>8.4</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+</math></span> gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>222</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi data-mjx-auto-op="false">cm</mi>
+      <mn>2</mn>
+    </msup>
+  </mrow>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>r</mi>
+  <mo>=</mo>
+  <mn>8.6</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+</math></span> gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>232</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi data-mjx-auto-op="false">cm</mi>
+      <mn>2</mn>
+    </msup>
+  </mrow>
+</math></span>, so the third digit is unknown.</p>
+<p>Exact numbers, such as the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2</mn>
+</math></span> in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mi>r</mi>
+    <mn>2</mn>
+  </msup>
+</math></span> or the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>60</mn>
+</math></span> in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">h</mi>
+  </mrow>
+  <mo>=</mo>
+  <mn>60</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">min</mi>
+  </mrow>
+</math></span>, do not limit the answer. Round only at the end of a calculation, not in the middle.</p>
+<h2 id="sec-1-summary"><span class="sec-number">1.14</span>Summary</h2>
+<figure id="tab-ch01-summary" class="table-figure"><div class="table-wrap"><table><tr><td>
+		<strong>Idea</strong></td><td><strong>Equation or rule</strong></td><td><strong>What it means / when to use it</strong></td></tr><tr><td>
+		Domains of theories</td><td>Classical mechanics: much larger than atoms, much slower than light,
+		<span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>c</mi>
+  <mo>=</mo>
+  <mn>3.00</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>8</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span></span></td><td>The theory of this course. Beyond its limits: relativity, quantum
+		mechanics.</td></tr><tr><td>
+		Scalar and vector</td><td>Scalar: magnitude only, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+  <mo>=</mo>
+  <mn>2.00</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+  </mrow>
+</math></span>. Vector: magnitude and direction. A law:
+		<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>F</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+  <mo>=</mo>
+  <mi>m</mi>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mrow data-mjx-texclass="ORD">
+    <mover accent="true">
+      <mi>a</mi>
+      <mo stretchy="false" style="font-size:0.5em; padding-bottom:0.13em">→</mo>
+    </mover>
+  </mrow>
+</math></span></td><td>Ask: does it point? A vector equation relates both the
+		magnitudes and the directions.</td></tr><tr><td>
+		Measurement</td><td>A number, a unit and an uncertainty: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.82</mn>
+  <mo>±</mo>
+  <mn>0.01</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span></td><td>A number without its unit is
+		not an answer.</td></tr><tr><td>
+		SI base units</td><td>Length: meter (m). Mass: kilogram (kg). Time: second (s)</td><td>Standards: accessible, reliable, the
+		same for all, unchanging. In this course the pound (lb) is a force.</td></tr><tr><td>
+		Powers of ten and prefixes</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>a</mi>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mi>n</mi>
+    </mrow>
+  </msup>
+</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mo>≤</mo>
+  <mi>a</mi>
+  <mo>&lt;</mo>
+  <mn>10</mn>
+</math></span>. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mrow data-mjx-texclass="ORD">
+      <mi mathvariant="normal">k</mi>
+    </mrow>
+    <mo>=</mo>
+    <msup>
+      <mn>10</mn>
+      <mrow data-mjx-texclass="ORD">
+        <mn>3</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mrow data-mjx-texclass="ORD">
+      <mi mathvariant="normal">c</mi>
+    </mrow>
+    <mo>=</mo>
+    <msup>
+      <mn>10</mn>
+      <mrow data-mjx-texclass="ORD">
+        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mn>2</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span>,
+		<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mrow data-mjx-texclass="ORD">
+      <mi mathvariant="normal">m</mi>
+    </mrow>
+    <mo>=</mo>
+    <msup>
+      <mn>10</mn>
+      <mrow data-mjx-texclass="ORD">
+        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mn>3</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi>μ</mi>
+    <mo>=</mo>
+    <msup>
+      <mn>10</mn>
+      <mrow data-mjx-texclass="ORD">
+        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mn>6</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mrow data-mjx-texclass="ORD">
+      <mi mathvariant="normal">n</mi>
+    </mrow>
+    <mo>=</mo>
+    <msup>
+      <mn>10</mn>
+      <mrow data-mjx-texclass="ORD">
+        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mn>9</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span></td><td>Replace the prefix by its power of ten:
+		<span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2.3</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">nm</mi>
+  </mrow>
+  <mo>=</mo>
+  <mn>2.3</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>9</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span></span>. Capitals matter: M is mega, m is milli.</td></tr><tr><td>
+		Time, length and mass</td><td>Second: cesium-133. Meter: the speed of light. Kilogram: the Planck constant</td><td>Defined by nature, so the same everywhere.</td></tr><tr><td>
+		Dimensions</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>x</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>m</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-M">
+    <mi mathvariant="normal">M</mi>
+  </mrow>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>t</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-T">
+    <mi mathvariant="normal">T</mi>
+  </mrow>
+</math></span>. Derived: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>A</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-L">
+      <mi mathvariant="normal">L</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>V</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-L">
+      <mi mathvariant="normal">L</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span></span>,
+		<span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>v</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+</math></span></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>a</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span></span></td><td>The physical nature of a quantity, whatever its unit. A
+		derived dimension is built the way its formula is built.</td></tr><tr><td>
+		Density</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ρ</mi>
+  <mo>=</mo>
+  <mi>m</mi>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mi>V</mi>
+</math></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>ρ</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-M">
+    <mi mathvariant="normal">M</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-L">
+      <mi mathvariant="normal">L</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span></span>, in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <msup>
+      <mi mathvariant="normal">m</mi>
+      <mrow data-mjx-texclass="ORD">
+        <mn>3</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span>. Water:
+		<span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.00</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <msup>
+      <mi mathvariant="normal">m</mi>
+      <mrow data-mjx-texclass="ORD">
+        <mn>3</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span></span></td><td>Mass per unit volume. Find a mass with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+  <mo>=</mo>
+  <mi>ρ</mi>
+  <mi>V</mi>
+</math></span>.</td></tr><tr><td>
+		Dimensional analysis</td><td>Add or subtract only equal dimensions; both sides of an equation have the same dimensions.
+		Unknown powers: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>t</mi>
+  <mo>=</mo>
+  <mi>C</mi>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mi>h</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>α</mi>
+    </mrow>
+  </msup>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mi>m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>β</mi>
+    </mrow>
+  </msup>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mi>g</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>γ</mi>
+    </mrow>
+  </msup>
+</math></span></span> gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>t</mi>
+  <mo>=</mo>
+  <mi>C</mi>
+  <msqrt>
+    <mi>h</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi>g</mi>
+  </msqrt>
+</math></span></td><td>A formula that fails is wrong;
+		one that passes may still be wrong. The pure number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>C</mi>
+</math></span> needs the full law.</td></tr><tr><td>
+		Conversion of units</td><td>Solve for the old unit, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+  <mo>=</mo>
+  <mn>1</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mi</mi>
+  </mrow>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>1609</mn>
+</math></span></span>, and replace it; or multiply
+		by fractions equal to one</td><td>Any change of unit. A squared
+		or cubed unit is replaced each time: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi mathvariant="normal">m</mi>
+      <mrow data-mjx-texclass="ORD">
+        <mn>3</mn>
+      </mrow>
+    </msup>
+  </mrow>
+  <mo>=</mo>
+  <mo stretchy="false">(</mo>
+  <mn>3.281</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">ft</mi>
+  </mrow>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>35.3</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi data-mjx-auto-op="false">ft</mi>
+      <mrow data-mjx-texclass="ORD">
+        <mn>3</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span></span>.</td></tr><tr><td>
+		Error and uncertainty</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+  <mo>±</mo>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>A</mi>
+</math></span>. Systematic error: inaccuracy of the instrument. Random error: its
+		limited precision, or changing conditions</td><td>The true value lies between <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+  <mo>−</mo>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>A</mi>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>A</mi>
+  <mo>+</mo>
+  <mi mathvariant="normal">Δ</mi>
+  <mi>A</mi>
+</math></span>. A
+		human error is a mistake: find it and measure again.</td></tr><tr><td>
+		Counting significant figures</td><td>Leading zeros never count. Zeros between digits, and trailing zeros after the
+		decimal point, count. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.20</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+</math></span> has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+</math></span></td><td>The digits known reliably, the last one uncertain. Write <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3200</mn>
+</math></span>
+		in scientific notation to show how many count.</td></tr><tr><td>
+		Calculating with significant figures</td><td>Add or subtract: keep the fewest decimal places. Multiply or divide: keep the
+		fewest significant figures. Dropping exactly <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>5</mn>
+</math></span>: make the last digit even</td><td>Round only at the end; exact numbers
+		never limit. <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>π</mi>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mo stretchy="false">(</mo>
+  <mn>8.5</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+  <msup>
+    <mo stretchy="false">)</mo>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mo>=</mo>
+  <mn>2.3</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi data-mjx-auto-op="false">cm</mi>
+      <mrow data-mjx-texclass="ORD">
+        <mn>2</mn>
+      </mrow>
+    </msup>
+  </mrow>
+</math></span></span>.</td></tr><tr><td></td></tr></table></div><figcaption>Table 1.3. Chapter 1 in one table, in its order: each idea, its equation or rule, and when to use it.</figcaption></figure>
+<p>Table <a class="xref" href="../chapter-01/index.html#tab-ch01-summary">1.3</a> summarizes the chapter. To revise, cover the last two columns and say them from the first. These tools will appear in almost every problem we solve. The next tool is the vector: motion and forces have a direction, and Chapter 2 shows how to work with directions.</p>
+<h2 id="sec-1-exercises"><span class="sec-number">1.15</span>Exercises</h2>
+<ol><li><p><strong>Scalar or vector?</strong> (a) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.0</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+  </mrow>
+</math></span>; (b) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>20</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span> to the north; (c) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>15</mn>
+  <msup>
+    <mtext> </mtext>
+    <mo>∘</mo>
+  </msup>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">C</mi>
+  </mrow>
+</math></span>; (d) a push to the left; (e) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>2.0</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">h</mi>
+  </mrow>
+</math></span>.</p></li><li><p><strong>Prefixes.</strong> Write each with a power of ten, in the unit asked: (a) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4.7</mn>
+  <mtext> </mtext>
+  <mi>μ</mi>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span> in seconds; (b) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.2</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+  </mrow>
+</math></span> in grams; (c) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>350</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">nm</mi>
+  </mrow>
+</math></span> in millimeters; (d) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.62</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">Mm</mi>
+  </mrow>
+</math></span> in kilometers.</p></li><li><p><strong>Dimensions.</strong> Find the dimension of (a) the area of a circle, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>π</mi>
+  <msup>
+    <mi>r</mi>
+    <mn>2</mn>
+  </msup>
+</math></span>; (b) a force, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>F</mi>
+  <mo>=</mo>
+  <mi>m</mi>
+  <mi>a</mi>
+</math></span>; (c) a pressure, force divided by area, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>P</mi>
+  <mo>=</mo>
+  <mi>F</mi>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mi>A</mi>
+</math></span>.</p></li><li><p><strong>Density.</strong> A steel ball has radius <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>1.00</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+</math></span> and mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>32.9</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">g</mi>
+  </mrow>
+</math></span>. Convert both to SI units, then find its volume and its density.</p></li><li><p><strong>Checking formulas.</strong> An object falls from rest through a height <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>h</mi>
+</math></span>. Which of these can be its speed at the bottom: (a) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>v</mi>
+  <mo>=</mo>
+  <msqrt>
+    <mn>2</mn>
+    <mi>g</mi>
+    <mi>h</mi>
+  </msqrt>
+</math></span>; (b) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>v</mi>
+  <mo>=</mo>
+  <mn>2</mn>
+  <mi>g</mi>
+  <mi>h</mi>
+</math></span>; (c) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>v</mi>
+  <mo>=</mo>
+  <msqrt>
+    <mn>2</mn>
+    <mi>g</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi>h</mi>
+  </msqrt>
+</math></span>? Show the dimensions.</p></li><li><p><strong>Finding a formula.</strong> A small ball of mass <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+</math></span> hangs on a string of length <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ℓ</mi>
+</math></span> and swings back and forth. The time of one full swing is the period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>T</mi>
+</math></span>. (Do not mix up the period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>T</mi>
+</math></span>, a quantity, with the dimension of time <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-T">
+    <mi mathvariant="normal">T</mi>
+  </mrow>
+</math></span>: the period is a time, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <mi>T</mi>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-T">
+    <mi mathvariant="normal">T</mi>
+  </mrow>
+</math></span>.) (a) Assume <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>T</mi>
+  <mo>=</mo>
+  <mi>C</mi>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mi>ℓ</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>α</mi>
+    </mrow>
+  </msup>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mi>m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>β</mi>
+    </mrow>
+  </msup>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mi>g</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mi>γ</mi>
+    </mrow>
+  </msup>
+</math></span></span> and find the powers. (b) For small swings <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>C</mi>
+  <mo>=</mo>
+  <mn>2</mn>
+  <mi>π</mi>
+</math></span> (Chapter 15). Find <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>T</mi>
+</math></span> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ℓ</mi>
+  <mo>=</mo>
+  <mn>1.00</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span>.</p></li><li><p><strong>Converting.</strong> (a) A marathon is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>26.2</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mi</mi>
+  </mrow>
+</math></span>: how many kilometers? (b) A sprinter runs <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>100</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span> in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>9.58</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span>: what is the average speed in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mi</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">h</mi>
+  </mrow>
+</math></span>?</p></li><li><p><strong>Significant figures.</strong> (a) How many significant figures do <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>0.0503</mn>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>120.0</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4.00</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>5</mn>
+    </mrow>
+  </msup>
+</math></span> have? (b) Compute <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>12.47</mn>
+  <mo>+</mo>
+  <mn>3.1</mn>
+</math></span>. (c) Compute <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.2</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+  <mo>×</mo>
+  <mn>4.115</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">cm</mi>
+  </mrow>
+</math></span></span>. (d) Round <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>7.45</mn>
+</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>7.451</mn>
+</math></span> to two significant figures.</p></li></ol>
+<h3 id="sec-1-answers">Answers</h3>
+<ol><li><p>Scalars: (a), (c), (e). Vectors: (b), (d).</p></li><li><p>(a) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4.7</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>6</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span>; (b) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.2</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">g</mi>
+  </mrow>
+</math></span>; (c) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3.5</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>4</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mm</mi>
+  </mrow>
+</math></span>; (d) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>6.2</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>2</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">km</mi>
+  </mrow>
+</math></span>.</p></li><li><p>(a) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-L">
+      <mi mathvariant="normal">L</mi>
+    </mrow>
+    <mn>2</mn>
+  </msup>
+</math></span>; (b) <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-M">
+    <mi mathvariant="normal">M</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span></span>; (c) <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow data-mjx-texclass="ORD" class="dim-M">
+    <mi mathvariant="normal">M</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-L">
+      <mi mathvariant="normal">L</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span></span>.</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>r</mi>
+  <mo>=</mo>
+  <mn>0.0100</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+  </mrow>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>m</mi>
+  <mo>=</mo>
+  <mn>0.0329</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+  </mrow>
+</math></span>; <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>V</mi>
+  <mo>=</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>4</mn>
+      <mn>3</mn>
+    </mfrac>
+  </mstyle>
+  <mi>π</mi>
+  <msup>
+    <mi>r</mi>
+    <mn>3</mn>
+  </msup>
+  <mo>=</mo>
+  <mn>4.19</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>6</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi mathvariant="normal">m</mi>
+      <mn>3</mn>
+    </msup>
+  </mrow>
+</math></span></span>; <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>ρ</mi>
+  <mo>=</mo>
+  <mi>m</mi>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mi>V</mi>
+  <mo>=</mo>
+  <mn>7.85</mn>
+  <mo>×</mo>
+  <msup>
+    <mn>10</mn>
+    <mrow data-mjx-texclass="ORD">
+      <mn>3</mn>
+    </mrow>
+  </msup>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">kg</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <msup>
+      <mi mathvariant="normal">m</mi>
+      <mn>3</mn>
+    </msup>
+  </mrow>
+</math></span></span>.</p></li><li><p>Only (a): <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mo stretchy="false">[</mo>
+  <msqrt>
+    <mi>g</mi>
+    <mi>h</mi>
+  </msqrt>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <mo stretchy="false">]</mo>
+  <mo>=</mo>
+  <msqrt>
+    <msup>
+      <mrow data-mjx-texclass="ORD" class="dim-L">
+        <mi mathvariant="normal">L</mi>
+      </mrow>
+      <mn>2</mn>
+    </msup>
+    <mstyle scriptlevel="0">
+      <mspace width="0.167em" />
+    </mstyle>
+    <msup>
+      <mrow data-mjx-texclass="ORD" class="dim-T">
+        <mi mathvariant="normal">T</mi>
+      </mrow>
+      <mrow data-mjx-texclass="ORD">
+        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mn>2</mn>
+      </mrow>
+    </msup>
+  </msqrt>
+  <mo>=</mo>
+  <mrow data-mjx-texclass="ORD" class="dim-L">
+    <mi mathvariant="normal">L</mi>
+  </mrow>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+</math></span></span>, a speed. (b) has <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-L">
+      <mi mathvariant="normal">L</mi>
+    </mrow>
+    <mn>2</mn>
+  </msup>
+  <mstyle scriptlevel="0">
+    <mspace width="0.167em" />
+  </mstyle>
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>2</mn>
+    </mrow>
+  </msup>
+</math></span></span>; (c) has <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <msup>
+    <mrow data-mjx-texclass="ORD" class="dim-T">
+      <mi mathvariant="normal">T</mi>
+    </mrow>
+    <mrow data-mjx-texclass="ORD">
+      <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+      <mn>1</mn>
+    </mrow>
+  </msup>
+</math></span>.</p></li><li><p>(a) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>α</mi>
+  <mo>=</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>β</mi>
+  <mo>=</mo>
+  <mn>0</mn>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>γ</mi>
+  <mo>=</mo>
+  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mstyle displaystyle="false" scriptlevel="0">
+    <mfrac>
+      <mn>1</mn>
+      <mn>2</mn>
+    </mfrac>
+  </mstyle>
+</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>T</mi>
+  <mo>=</mo>
+  <mi>C</mi>
+  <msqrt>
+    <mi>ℓ</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi>g</mi>
+  </msqrt>
+</math></span>, with no mass; (b) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mi>T</mi>
+  <mo>=</mo>
+  <mn>2.0</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+</math></span>.</p></li><li><p>(a) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>42.2</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">km</mi>
+  </mrow>
+</math></span>; (b) <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>100</mn>
+  <mrow data-mjx-texclass="ORD">
+    <mo>/</mo>
+  </mrow>
+  <mn>9.58</mn>
+  <mo>=</mo>
+  <mn>10.44</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi mathvariant="normal">m</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">s</mi>
+  </mrow>
+  <mo>=</mo>
+  <mn>23.4</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <mi data-mjx-auto-op="false">mi</mi>
+    <mrow data-mjx-texclass="ORD">
+      <mo>/</mo>
+    </mrow>
+    <mi mathvariant="normal">h</mi>
+  </mrow>
+</math></span></span> (round only at the end).</p></li><li><p>(a) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4</mn>
+</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>3</mn>
+</math></span>; (b) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>15.6</mn>
+</math></span>; (c) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>13</mn>
+  <mtext> </mtext>
+  <mrow data-mjx-texclass="ORD">
+    <msup>
+      <mi data-mjx-auto-op="false">cm</mi>
+      <mn>2</mn>
+    </msup>
+  </mrow>
+</math></span>; (d) <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>7.4</mn>
+</math></span> (<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>4</mn>
+</math></span> is even) and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mn>7.5</mn>
+</math></span>.</p></li></ol>
+    <nav class="chapter-nav" aria-label="Chapter navigation">
+      <a href="../chapter-00/index.html">Previous: Math Review</a>
+      <a href="../../../../../courses/phys-2211/index.html#course-contents">All chapters</a>
+      <a href="../chapter-02/index.html">Next: Vectors</a>
+    </nav>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
+  </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+</footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
+</body>
+</html>

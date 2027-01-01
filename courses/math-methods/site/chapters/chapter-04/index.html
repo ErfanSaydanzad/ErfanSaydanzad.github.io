@@ -5,49 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chapter 4: Partial Differentiation | Mathematical Methods in the Physical Sciences</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=a59c8a17">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=9838cff9">
   <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../assets/js/main.js?v=a59c8a17"></script>
+  <script defer src="../../assets/js/main.js?v=9838cff9"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../index.html">
+  <a class="brand" href="../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Mathematical Methods in the Physical Sciences</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../index.html">Home</a>
-    <a href="../../toc.html">Contents</a>
-    <a href="../../projects.html">Projects</a>
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/math-methods/index.html">&larr; Mathematical Methods</a></nav>
 <main class="layout" id="main">
   <aside class="sidebar">
   <div class="sidebar-inner">
-    <p class="sidebar-kicker">Chapter 4</p>
-    <h2>Partial Differentiation</h2>
+    <h2>In this chapter</h2>
     <nav class="chapter-toc" aria-label="Chapter contents">
       <a class="toc-level-2" href="#sec-4-introduction"><span>4.1 Introduction</span></a>
 <a class="toc-level-3" href="#sec-4-notation"><span>Notation</span></a>
@@ -135,7 +121,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.2">(4.2)</span></div>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Partial Derivative</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Partial Derivative</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <msub>
@@ -222,7 +208,7 @@
               <mi>n</mi>
             </msub>
             <mo stretchy="false">)</mo>
-            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mo>−</mo>
             <mi>f</mi>
             <mo stretchy="false">(</mo>
             <msub>
@@ -335,7 +321,7 @@
     </mrow>
   </mfrac>
 </math></span>.</p>
-<figure id="chapter-04-fig-1" class="figure animation"><img src="assets/img/ch04_anim_partial_slice.gif" class="diagram" alt="The partial derivative as the slope of a slice. The plane y = y0 cuts the surface z = f(x,y) along a curve (orange), and f x is the slope of the tangent line to this curve (red). As the plane moves, each value of y0 gives a different slice with its own slope." loading="lazy"><figcaption>Figure 4.1. The partial derivative as the slope of a slice. The plane <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-04-fig-1" class="figure animation"><img src="assets/img/ch04_anim_partial_slice.gif" class="diagram" alt="The partial derivative as the slope of a slice. The plane y = y0 cuts the surface z = f(x,y) along a curve (orange), and (∂ f)/(∂ x) is the slope of the tangent line to this curve (red). As the plane moves, each value of y0 gives a different slice with its own slope." loading="lazy"><figcaption>Figure 4.1. The partial derivative as the slope of a slice. The plane <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <msub>
@@ -487,7 +473,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.5">(4.5)</span></div>
-<p>In the mixed derivative <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>In the mixed derivative <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <msup>
@@ -525,7 +511,7 @@
     </mfrac>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span> we differentiate first with respect to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> we differentiate first with respect to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span>, then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
@@ -642,7 +628,7 @@
   </msub>
 </math></span> as an operator that acts on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
-</math></span>. It is common in physics when derivatives are combined into operators, such as the gradient <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. It is common in physics when derivatives are combined into operators, such as the gradient <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">∇</mi>
   <mo>=</mo>
   <mo stretchy="false">(</mo>
@@ -661,7 +647,7 @@
     <mi>z</mi>
   </msub>
   <mo stretchy="false">)</mo>
-</math></span> and the Laplacian <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and the Laplacian <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi mathvariant="normal">∇</mi>
     <mn>2</mn>
@@ -684,8 +670,8 @@
     <mi>z</mi>
     <mn>2</mn>
   </msubsup>
-</math></span>.</p></li></ul>
-<p>The three notations agree on the order of second derivatives: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></li></ul>
+<p>The three notations agree on the order of second derivatives: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <msup>
@@ -701,7 +687,7 @@
       <mi>x</mi>
     </mrow>
   </mfrac>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>f</mi>
     <mrow data-mjx-texclass="ORD">
@@ -723,7 +709,7 @@
   <mi>x</mi>
 </math></span> and then with respect to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
-</math></span>. Two further conventions are useful. When it matters which variables are held fixed, they are written as a subscript outside parentheses; for example, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. Two further conventions are useful. When it matters which variables are held fixed, they are written as a subscript outside parentheses; for example, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -741,7 +727,7 @@
     </mrow>
     <mi>y</mi>
   </msub>
-</math></span> is the derivative with respect to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is the derivative with respect to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span> at constant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
@@ -755,7 +741,7 @@
   <mo>,</mo>
   <mn>2</mn>
   <mo stretchy="false">)</mo>
-</math></span> or as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> or as <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" fence="true" stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em" />
@@ -779,7 +765,7 @@
       <mo stretchy="false">)</mo>
     </mrow>
   </msub>
-</math></span>. Finally, the straight <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Finally, the straight <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
 </math></span>, as in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
@@ -793,7 +779,7 @@
     </mrow>
   </mfrac>
 </math></span>, is reserved for functions of a single variable and for total derivatives along a path; it is never used for a partial derivative.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Partial Derivatives of a Multivariable Function</span></header><p>Let</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Partial Derivatives of a Multivariable Function</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1097,7 +1083,7 @@
 <p>(as long as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
 </math></span> is sufficiently smooth — Clairaut's Theorem).</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Common mistake</span></header><p>Writing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Common mistake</span></header><p>Writing <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mi>∂</mi>
     <mrow>
@@ -1123,9 +1109,9 @@
       <mi>y</mi>
     </mrow>
   </msup>
-</math></span>. The exponent depends on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The exponent depends on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
-</math></span>, so the chain rule brings down its derivative: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so the chain rule brings down its derivative: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mi>∂</mi>
     <mrow>
@@ -1155,9 +1141,9 @@
       <mi>y</mi>
     </mrow>
   </msup>
-</math></span>, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
-</math></span> treated as a number. Likewise <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> treated as a number. Likewise <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mi>∂</mi>
     <mrow>
@@ -1201,7 +1187,7 @@
       <mi>y</mi>
     </mrow>
   </msup>
-</math></span> needs the product rule, because both factors contain <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> needs the product rule, because both factors contain <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
 </math></span>.</p></section>
 <section class="callout remark"><header>Remark</header><p>For sufficiently smooth functions, the mixed derivatives are equal:</p>
@@ -1264,7 +1250,7 @@
     <mi>y</mi>
     <mn>0</mn>
   </msub>
-</math></span>, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mi>∂</mi>
     <mrow>
@@ -1286,9 +1272,9 @@
     </mfrac>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span> is how fast that slope changes as the slice moves in the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is how fast that slope changes as the slice moves in the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
-</math></span> direction. For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> direction. For <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo>=</mo>
   <mn>2.4</mn>
@@ -1308,7 +1294,7 @@
   <mn>0.25</mn>
   <mi>x</mi>
   <mi>y</mi>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -1326,7 +1312,7 @@
   <mo>+</mo>
   <mn>0.25</mn>
   <mi>y</mi>
-</math></span>, so at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, so at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mo>=</mo>
   <mn>0.6</mn>
@@ -1348,7 +1334,7 @@
 </math></span> at the same rate <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.25</mn>
 </math></span>.</p>
-<figure id="chapter-04-fig-2" class="figure animation"><img src="assets/img/ch04_anim_mixed_partial.gif" class="diagram" alt="Slices of f = 2.4 - 0.3x^2 - 0.2y^2 + 0.25xy at several values of y. The slope of each slice at x = 0.6 increases by 0.25 for each unit increase in y; this rate is the mixed derivative ^2 f y x." loading="lazy"><figcaption>Figure 4.2. Slices of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-04-fig-2" class="figure animation"><img src="assets/img/ch04_anim_mixed_partial.gif" class="diagram" alt="Slices of f = 2.4 - 0.3x^2 - 0.2y^2 + 0.25xy at several values of y. The slope of each slice at x = 0.6 increases by 0.25 for each unit increase in y; this rate is the mixed derivative (∂ ^2 f)/(∂ y ∂ x)." loading="lazy"><figcaption>Figure 4.2. Slices of <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo>=</mo>
   <mn>2.4</mn>
@@ -1368,7 +1354,7 @@
   <mn>0.25</mn>
   <mi>x</mi>
   <mi>y</mi>
-</math></span> at several values of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> at several values of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
 </math></span>. The slope of each slice
 	at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -1380,7 +1366,7 @@
 </math></span> for each unit increase in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
 </math></span>; this rate is the mixed derivative
-	<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+	<span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <msup>
@@ -1396,8 +1382,8 @@
       <mi>x</mi>
     </mrow>
   </mfrac>
-</math></span>.</figcaption></figure>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Change of Variables and Partial Derivatives</span></header><p>Let</p>
+</math></span></span>.</figcaption></figure>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Change of Variables and Partial Derivatives</span></header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1500,7 +1486,7 @@
         <mo stretchy="false">(</mo>
         <mi>θ</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <msup>
           <mi>r</mi>
           <mn>2</mn>
@@ -1569,7 +1555,7 @@
         <mo stretchy="false">(</mo>
         <mi>θ</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <msup>
           <mi>sin</mi>
           <mn>2</mn>
@@ -1700,7 +1686,7 @@
           <mn>2</mn>
         </msup>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mn>2</mn>
         <msup>
           <mi>y</mi>
@@ -1896,7 +1882,7 @@
   <mo>≈</mo>
   <mn>2.68</mn>
 </math></span>).</p>
-<div class="centered"><figure id="chapter-04-fig-3" class="figure"><img src="assets/img/ch04_fig3_held_constant.png" class="diagram" alt="Level curves of z = x^2 - y^2 (blue z &amp;gt; 0, red z &amp;lt; 0) and three ways to increase r at P = (2, 1): three directions, three rates." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 4.3. Level curves of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-04-fig-3" class="figure"><img src="assets/img/ch04_fig3_held_constant.png" class="diagram" alt="Level curves of z = x^2 - y^2 (blue z &gt; 0, red z &lt; 0) and three ways to increase r at P = (2, 1): three directions, three rates." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 4.3. Level curves of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
   <mo>=</mo>
   <msup>
@@ -2027,7 +2013,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.23">(4.23)</span></div>
-<ul><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ul><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <msub>
       <mrow data-mjx-texclass="INNER">
@@ -2047,7 +2033,7 @@
       <mi>V</mi>
     </msub>
   </mstyle>
-</math></span>: how the temperature changes with pressure at <strong>constant volume</strong>. Physically this is a gas in a sealed rigid container: the volume cannot change, so heating the gas raises both its temperature and its pressure together. For an ideal gas <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: how the temperature changes with pressure at <strong>constant volume</strong>. Physically this is a gas in a sealed rigid container: the volume cannot change, so heating the gas raises both its temperature and its pressure together. For an ideal gas <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
   <mi>V</mi>
   <mo>=</mo>
@@ -2057,7 +2043,7 @@
     <mi>B</mi>
   </msub>
   <mi>T</mi>
-</math></span> gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> gives <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -2085,7 +2071,7 @@
     <mi>k</mi>
     <mi>B</mi>
   </msub>
-</math></span> directly.</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> directly.</p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <msub>
       <mrow data-mjx-texclass="INNER">
@@ -2105,7 +2091,7 @@
       <mi>U</mi>
     </msub>
   </mstyle>
-</math></span>: how the temperature changes with pressure at <strong>constant internal energy</strong>. This is the derivative relevant to the Joule free expansion, in which a gas expands into a vacuum inside rigid insulated walls: no heat enters and no work is done, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>: how the temperature changes with pressure at <strong>constant internal energy</strong>. This is the derivative relevant to the Joule free expansion, in which a gas expands into a vacuum inside rigid insulated walls: no heat enters and no work is done, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>U</mi>
 </math></span> is unchanged. For an ideal gas <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>U</mi>
@@ -2293,7 +2279,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.25">(4.25)</span></div>
 <p>This removes ambiguity and prevents misinterpretation of derivatives.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Physics: the thermodynamic cyclic relation</span></header><p>A gas has an equation of state relating <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Physics: the thermodynamic cyclic relation</span></header><p>A gas has an equation of state relating <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
 </math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>V</mi>
@@ -2562,7 +2548,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.29">(4.29)</span></div>
-<p>Substitute this into the left-hand side of <a class="xref" href="../chapter-04/index.html#eq-eq-cyclic-relation">(4.26)</a>. The middle factor may be inverted, because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Substitute this into the left-hand side of <a class="xref" href="../chapter-04/index.html#eq-eq-cyclic-relation">(4.26)</a>. The middle factor may be inverted, because <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -2580,7 +2566,7 @@
     </mrow>
     <mi>p</mi>
   </msub>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -2598,7 +2584,7 @@
     </mrow>
     <mi>p</mi>
   </msub>
-</math></span> hold the <em>same</em> variable <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> hold the <em>same</em> variable <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
 </math></span> fixed and so are genuine reciprocals:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -2892,7 +2878,7 @@
     <mi>B</mi>
   </msub>
   <mi>T</mi>
-</math></span>. </p>
+</math></span>. ✓</p>
 <p>The minus sign has a physical reading. Raise the pressure at fixed volume and the temperature rises; raise the temperature at fixed pressure and the volume rises; so increasing the volume at fixed temperature must <em>lower</em> the pressure. Two increases and one decrease give the negative sign. This relation is used constantly in thermodynamics to trade an unmeasurable derivative for two measurable ones.</p>
 <div class="centered"><figure id="chapter-04-fig-4" class="figure"><img src="assets/img/ch04_fig14_cyclic_pv.png" class="diagram" alt="The p–V diagram near a point. Moving up at fixed V or to the right at fixed p both reach a hotter isotherm, so those two derivatives are positive; moving along the isotherm, the pressure falls as the volume grows. Two positive derivatives and one negative one give the product -1." loading="lazy" style="--figure-width: 50%;"><figcaption>Figure 4.4. The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
@@ -2918,7 +2904,7 @@
   <mi>b</mi>
   <mo stretchy="false">)</mo>
 </math></span>.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Series Expansion of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Series Expansion of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sin</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -3166,7 +3152,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.35">(4.35)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Series Expansion of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Series Expansion of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ln</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -3251,7 +3237,7 @@
         <mo>−</mo>
         <mi>y</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mfrac>
           <mrow>
             <mo stretchy="false">(</mo>
@@ -3297,7 +3283,7 @@
         <mo>−</mo>
         <mi>y</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mfrac>
           <mrow>
             <msup>
@@ -3604,7 +3590,7 @@
             <mo stretchy="false">(</mo>
             <mi>X</mi>
             <mo stretchy="false">)</mo>
-            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           </mrow>
           <mrow data-mjx-texclass="ORD">
             <mi>a</mi>
@@ -3706,7 +3692,7 @@
             <mo>,</mo>
             <mi>Y</mi>
             <mo stretchy="false">)</mo>
-            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">|</mo>
+            <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">|</mo>
           </mrow>
           <mrow data-mjx-texclass="ORD">
             <mo stretchy="false">(</mo>
@@ -4001,7 +3987,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.43">(4.43)</span></div>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Common mistake</span></header><p>Dropping the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Common mistake</span></header><p>Dropping the factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
 </math></span> of the mixed term. The cross term appears twice in the square of the bracket, once as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>∂</mi>
@@ -4094,7 +4080,7 @@
               <mo>,</mo>
               <mn>0</mn>
               <mo stretchy="false">)</mo>
-              <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+              <mo>+</mo>
               <msub>
                 <mrow data-mjx-texclass="INNER">
                   <mo data-mjx-texclass="OPEN" fence="true" stretchy="true" symmetric="true" form="prefix" lspace="0em" rspace="0em" />
@@ -4928,7 +4914,7 @@
     <mi>y</mi>
     <mn>2</mn>
   </msup>
-</math></span> term. That term is easy to lose: it comes from the mixed derivative <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> term. That term is easy to lose: it comes from the mixed derivative <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <msup>
@@ -4947,7 +4933,7 @@
       </msup>
     </mrow>
   </mfrac>
-</math></span>, not from differentiating three times in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, not from differentiating three times in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span>. When using the multivariable Taylor series, every mixed derivative of the given total order must be included, each with its binomial coefficient.</p></section>
 <p>Each order of the series fits the surface over a larger region. The first-order part is the tangent plane <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -4955,7 +4941,7 @@
   <mo>=</mo>
   <mi>x</mi>
 </math></span>; the cubic terms bend it into the shape of the surface.</p>
-<figure id="chapter-04-fig-5" class="figure animation"><img src="assets/img/ch04_anim_taylor_surface.gif" class="diagram" alt="The surface z = (x)(y) near the origin, its tangent plane z = x, and the cubic approximation z = x - x^36 - xy^22. Green marks the region where each approximation is within 0.05 of the surface: a thin strip for the tangent plane, and a much larger region for the cubic approximation." loading="lazy"><figcaption>Figure 4.5. The surface <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-04-fig-5" class="figure animation"><img src="assets/img/ch04_anim_taylor_surface.gif" class="diagram" alt="The surface z = sin (x) cos (y) near the origin, its tangent plane z = x, and the cubic approximation z = x - (x^3)/6 - (xy^2)/2. Green marks the region where each approximation is within 0.05 of the surface: a thin strip for the tangent plane, and a much larger region for the cubic approximation." loading="lazy"><figcaption>Figure 4.5. The surface <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
   <mo>=</mo>
   <mi>sin</mi>
@@ -4977,7 +4963,7 @@
   <mo>=</mo>
   <mi>x</mi>
 </math></span>, and the cubic
-	approximation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+	approximation <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>z</mi>
   <mo>=</mo>
   <mi>x</mi>
@@ -5000,7 +4986,7 @@
     </mrow>
     <mn>2</mn>
   </mfrac>
-</math></span>. Green marks the region where each
+</math></span></span>. Green marks the region where each
 	approximation is within <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.05</mn>
 </math></span> of the surface: a thin strip for the tangent plane, and a much
@@ -5008,7 +4994,7 @@
 <h2 id="sec-4-total-differentials"><span class="sec-number">4.4</span>Total Differentials</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=yA0hq_tR8aI&amp;t=1199s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 13, Part 5: Total Differentials (19:59)</span></a></p>
 <h3 id="sec-4-review-one-variable">Review: One Variable</h3>
-<figure id="chapter-04-fig-6" class="figure"><img src="assets/img/Fig_4_1.jpeg" alt="Illustration of the differential: for a small change dx, the corresponding change in y is approximated by dy = y&amp;#x27; dx." loading="lazy" style="--figure-width: 40%;"><figcaption>Figure 4.6. Illustration of the differential: for a small change <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-04-fig-6" class="figure"><img src="assets/img/ch04_fig_differential_one_variable.png" class="diagram" alt="Illustration of the differential: for a small change dx, the corresponding change in y is approximated by dy = y&#x27; dx." loading="lazy" style="--figure-width: 40%;"><figcaption>Figure 4.6. Illustration of the differential: for a small change <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>x</mi>
 </math></span>, the corresponding change in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -5019,7 +5005,7 @@
   <mo>=</mo>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mi>d</mi>
   <mi>x</mi>
@@ -5038,7 +5024,7 @@
       <mtd>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mfrac>
@@ -5132,7 +5118,7 @@
         <mo>=</mo>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -5162,7 +5148,7 @@
 </math></span> is a good approximation to a small change in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
 </math></span>.</p>
-<figure id="chapter-04-fig-7" class="figure animation"><img src="assets/img/ch04_anim_differential.gif" class="diagram" alt="For a step dx (green), the differential df (red) is the rise along the tangent line, and the true change f (blue) is the rise along the curve. As dx shrinks, the two become nearly equal." loading="lazy"><figcaption>Figure 4.7. For a step <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-04-fig-7" class="figure animation"><img src="assets/img/ch04_anim_differential.gif" class="diagram" alt="For a step dx (green), the differential df (red) is the rise along the tangent line, and the true change Δ f (blue) is the rise along the curve. As dx shrinks, the two become nearly equal." loading="lazy"><figcaption>Figure 4.7. For a step <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>x</mi>
 </math></span> (green), the differential <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -5262,7 +5248,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>y</mi>
-</math></span> is a product of two small numbers and is negligible, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is a product of two small numbers and is negligible, so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>A</mi>
   <mo>=</mo>
@@ -5305,8 +5291,8 @@
   </mfrac>
   <mi>d</mi>
   <mi>y</mi>
-</math></span>.</p>
-<div class="centered"><figure id="chapter-04-fig-8" class="figure"><img src="assets/img/ch04_fig5_differential_rectangle.png" class="diagram" alt="dA = y\,dx + x\,dy: the two strips; the corner dx\,dy is negligible." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 4.8. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p>
+<div class="centered"><figure id="chapter-04-fig-8" class="figure"><img src="assets/img/ch04_fig5_differential_rectangle.png" class="diagram" alt="dA = y dx + x dy: the two strips; the corner dx dy is negligible." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 4.8. <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>A</mi>
   <mo>=</mo>
@@ -5377,7 +5363,7 @@
   <mi>d</mi>
   <mi>y</mi>
 </math></span>.</p>
-<div class="centered"><figure id="chapter-04-fig-9" class="figure"><img src="assets/img/ch04_fig6_tangent_plane.png" class="diagram" alt="The total differential on the tangent plane (yellow): the rise f xdx of the step dx (blue) plus the rise f ydy of the step dy (red) is df." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 4.9. The total differential on the tangent plane (yellow): the rise
+<div class="centered"><figure id="chapter-04-fig-9" class="figure"><img src="assets/img/ch04_fig6_tangent_plane.png" class="diagram" alt="The total differential on the tangent plane (yellow): the rise (∂ f)/(∂ x)dx of the step dx (blue) plus the rise (∂ f)/(∂ y)dy of the step dy (red) is df." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 4.9. The total differential on the tangent plane (yellow): the rise
 		<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
@@ -5496,7 +5482,7 @@
 <h2 id="sec-4-chain-rule-differentiating-a-function-of-a-function"><span class="sec-number">4.5</span>Chain Rule: Differentiating a Function of a Function</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=yA0hq_tR8aI&amp;t=1439s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 13, Part 6: The Chain Rule (23:59)</span></a></p>
 <p>The chain rule extends naturally to functions of functions. If a variable depends on another, which in turn depends on a third, we can differentiate by following the chain of dependencies.</p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Chain Rule for Composite Functions</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Chain Rule for Composite Functions</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <mi>y</mi>
@@ -6352,7 +6338,7 @@
         <mn>4</mn>
         <mi>t</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <msup>
@@ -6438,7 +6424,7 @@
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
 </math></span>, and the product rule gives the same result.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Common mistake</span></header><p>Writing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Common mistake</span></header><p>Writing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -6799,7 +6785,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.81">(4.81)</span></div>
-<p>Now substitute <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Now substitute <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>d</mi>
@@ -6824,7 +6810,7 @@
       </mrow>
     </mfrac>
   </mstyle>
-</math></span>:</p>
+</math></span></span>:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -6953,7 +6939,7 @@
   <mo>&lt;</mo>
   <mn>0</mn>
 </math></span> says.</p>
-<figure id="chapter-04-fig-10" class="figure animation"><img src="assets/img/ch04_anim_inverse_slopes.gif" class="diagram" alt="The curve t = x + e^x (blue, with x on the horizontal axis) and its mirror image in the diagonal, which is the inverse function x(t) (green, with t on the horizontal axis). The reflection turns the slope 2 at (0, 1) into the slope 12 at (1, 0)." loading="lazy"><figcaption>Figure 4.10. The curve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-04-fig-10" class="figure animation"><img src="assets/img/ch04_anim_inverse_slopes.gif" class="diagram" alt="The curve t = x + e^x (blue, with x on the horizontal axis) and its mirror image in the diagonal, which is the inverse function x(t) (green, with t on the horizontal axis). The reflection turns the slope 2 at (0, 1) into the slope 1/2 at (1, 0)." loading="lazy"><figcaption>Figure 4.10. The curve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>t</mi>
   <mo>=</mo>
   <mi>x</mi>
@@ -6994,7 +6980,7 @@
   <mn>0</mn>
   <mo stretchy="false">)</mo>
 </math></span>.</figcaption></figure>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Common mistake</span></header><p>Differentiating <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Common mistake</span></header><p>Differentiating <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mi>x</mi>
@@ -7008,7 +6994,7 @@
   </msup>
 </math></span>. The variable inside is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
-</math></span>, so the chain rule adds a factor: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so the chain rule adds a factor: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mi>d</mi>
     <mrow>
@@ -7038,7 +7024,7 @@
       <mi>t</mi>
     </mrow>
   </mfrac>
-</math></span>.</p></section>
+</math></span></span>.</p></section>
 <section class="callout example"><header>Example</header><p>Find the equation of the tangent line to the curve</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -7097,7 +7083,7 @@
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mn>21</mn>
         <mo>=</mo>
         <mn>1</mn>
@@ -7181,7 +7167,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.85">(4.85)</span></div>
-<p>(Equivalently, take the differential of every term, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>(Equivalently, take the differential of every term, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>3</mn>
   <msup>
     <mi>x</mi>
@@ -7221,7 +7207,7 @@
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>, and divide by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, and divide by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>x</mi>
 </math></span>.)</p>
@@ -7477,7 +7463,7 @@
     <mn>7</mn>
   </mfrac>
 </math></span>.</p>
-<div class="centered"><figure id="chapter-04-fig-11" class="figure"><img src="assets/img/ch04_fig7_implicit_tangent.png" class="diagram" alt="The curve x^3 - 3y^3 + xy + 21 = 0 and its tangent line y = 17 x + 137 at (1, 2)." loading="lazy" style="--figure-width: 60%;"><figcaption>Figure 4.11. The curve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-04-fig-11" class="figure"><img src="assets/img/ch04_fig7_implicit_tangent.png" class="diagram" alt="The curve x^3 - 3y^3 + xy + 21 = 0 and its tangent line y = 1/7 x + 13/7 at (1, 2)." loading="lazy" style="--figure-width: 60%;"><figcaption>Figure 4.11. The curve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>x</mi>
     <mn>3</mn>
@@ -7565,7 +7551,7 @@
 <h2 id="sec-4-more-on-chain-rule"><span class="sec-number">4.7</span>More on Chain Rule</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=s_K0UUjbDQg&amp;t=239s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 14, Part 2: The Chain Rule for Several Variables (3:59)</span></a></p>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=s_K0UUjbDQg&amp;t=515s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 14, Part 3: The Chain Rule with Constraints (8:35)</span></a></p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">General Chain Rule</span></header><p>Suppose</p>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">General Chain Rule</span></header><p>Suppose</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -8596,12 +8582,12 @@
 </math></span> is the sum over the paths. Leaving out a path (a middle variable that depends on <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>s</mi>
 </math></span>) is the most common mistake.</p>
-<div class="centered"><figure id="chapter-04-fig-12" class="figure"><img src="assets/img/ch04_fig9_chain_tree.png" class="diagram" alt="The three paths from u to s (coloured): u s = u x x s + u y y s + u z z s." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 4.12. The three paths from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-04-fig-12" class="figure"><img src="assets/img/ch04_fig9_chain_tree.png" class="diagram" alt="The three paths from u to s (coloured): (∂ u)/(∂ s) = (∂ u)/(∂ x)(∂ x)/(∂ s) + (∂ u)/(∂ y)(∂ y)/(∂ s) + (∂ u)/(∂ z)(∂ z)/(∂ s)." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 4.12. The three paths from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>u</mi>
 </math></span> to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>s</mi>
 </math></span> (coloured):
-		<span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+		<span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -8675,7 +8661,7 @@
       <mi>s</mi>
     </mrow>
   </mfrac>
-</math></span>.</figcaption></figure></div>
+</math></span></span>.</figcaption></figure></div>
 <section class="callout example"><header>Example</header><p>Let</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -11060,7 +11046,7 @@
   <mi>s</mi>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>t</mi>
-</math></span> exchanged, and it is. Second, we evaluate the result at a particular point. The values <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> exchanged, and it is. Second, we evaluate the result at a particular point. The values <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mi>x</mi>
   <mo>,</mo>
@@ -11082,7 +11068,7 @@
   <mo>,</mo>
   <mn>0</mn>
   <mo stretchy="false">)</mo>
-</math></span> satisfy both constraints, since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> satisfy both constraints, since <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mn>2</mn>
     <mn>2</mn>
@@ -11102,7 +11088,7 @@
   <mn>0</mn>
   <mo>+</mo>
   <mn>5</mn>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mn>2</mn>
     <mn>3</mn>
@@ -11128,7 +11114,7 @@
     <mn>0</mn>
     <mn>2</mn>
   </msup>
-</math></span>. With <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. With <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>t</mi>
   <mo>=</mo>
   <mn>0</mn>
@@ -11219,7 +11205,7 @@
   <mo>+</mo>
   <mi>x</mi>
   <mi>y</mi>
-</math></span> changes. The derivative <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> changes. The derivative <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -11232,7 +11218,7 @@
   </mfrac>
   <mo>≈</mo>
   <mn>0.84</mn>
-</math></span> is the rate of change at the starting point. Over a large step the average rate is smaller (about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> is the rate of change at the starting point. Over a large step the average rate is smaller (about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.26</mn>
 </math></span> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
@@ -11250,7 +11236,7 @@
 </math></span> approaches <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.84</mn>
 </math></span>; a numerical difference quotient agrees with the formula to six decimal places.</p>
-<figure id="chapter-04-fig-13" class="figure animation"><img src="assets/img/ch04_anim_constraint_crossing.gif" class="diagram" alt="The two constraint curves at t = 0: x^2 + y^3 = st + 5 (blue) and x^3 - y^2 = s^2 + t^2 (red, drawn at s = 7 and, faintly, at s = 7 + 0.5). As s increases, their crossing point moves from (2, 1) along the orange path, and z = x^2 + xy changes, initially at the rate z s = 77/22 0.84. The animation then shrinks the step, and z/ s approaches this value (from 0.264 to 0.839)." loading="lazy"><figcaption>Figure 4.13. The two constraint curves at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-04-fig-13" class="figure animation"><img src="assets/img/ch04_anim_constraint_crossing.gif" class="diagram" alt="The two constraint curves at t = 0: x^2 + y^3 = st + 5 (blue) and x^3 - y^2 = s^2 + t^2 (red, drawn at s = √7 and, faintly, at s = √7 + 0.5). As s increases, their crossing point moves from (2, 1) along the orange path, and z = x^2 + xy changes, initially at the rate (∂ z)/(∂ s) = 7√7/22 ≈ 0.84. The animation then shrinks the step, and Δ z/Δ s approaches this value (from 0.264 to 0.839)." loading="lazy"><figcaption>Figure 4.13. The two constraint curves at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>t</mi>
   <mo>=</mo>
   <mn>0</mn>
@@ -11324,7 +11310,7 @@
   <mi>x</mi>
   <mi>y</mi>
 </math></span> changes,
-			initially at the rate <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+			initially at the rate <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -11346,7 +11332,7 @@
   <mn>22</mn>
   <mo>≈</mo>
   <mn>0.84</mn>
-</math></span>. The animation then shrinks the
+</math></span></span>. The animation then shrinks the
 			step, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi mathvariant="normal">Δ</mi>
   <mi>z</mi>
@@ -11461,7 +11447,7 @@
     <mi>t</mi>
     <mn>2</mn>
   </msup>
-</math></span>, find <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, find <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -11481,7 +11467,7 @@
       <mi>x</mi>
     </mrow>
   </msub>
-</math></span>.</p>
+</math></span></span>.</p>
 <p class="solution-head">Solution.</p>
 <p class="paragraph-title">Step 1. Set <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
@@ -11989,7 +11975,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.135">(4.135)</span></div>
-<p>We want to study derivatives such as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>We want to study derivatives such as <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -12000,7 +11986,7 @@
       <mi>x</mi>
     </mrow>
   </mfrac>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -12011,8 +11997,8 @@
       <mi>θ</mi>
     </mrow>
   </mfrac>
-</math></span>, etc., and check whether they are reciprocals.</p>
-<p class="paragraph-title">Step 1. Compute <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, etc., and check whether they are reciprocals.</p>
+<p class="paragraph-title">Step 1. Compute <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -12023,7 +12009,7 @@
       <mi>x</mi>
     </mrow>
   </mfrac>
-</math></span></p>
+</math></span></span></p>
 <p>From</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -12123,7 +12109,7 @@
     <mn>2</mn>
   </msup>
 </math></span> to clear the denominator.</p>
-<p class="paragraph-title">Step 2. Compute <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p class="paragraph-title">Step 2. Compute <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -12134,7 +12120,7 @@
       <mi>θ</mi>
     </mrow>
   </mfrac>
-</math></span></p>
+</math></span></span></p>
 <p>From <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mo>=</mo>
@@ -12213,7 +12199,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.139">(4.139)</span></div>
-<p>These derivatives are <em>not reciprocals</em>. The reason: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>These derivatives are <em>not reciprocals</em>. The reason: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">(</mo>
   </mrow>
@@ -12233,9 +12219,9 @@
     </mrow>
     <mi>y</mi>
   </msub>
-</math></span> means <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> means <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
-</math></span> is held constant, whereas <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is held constant, whereas <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">(</mo>
   </mrow>
@@ -12255,7 +12241,7 @@
     </mrow>
     <mi>r</mi>
   </msub>
-</math></span> means <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> means <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>r</mi>
 </math></span> is held constant. Since the conditions differ, they are not reciprocals.</p></section>
 <div class="centered"><figure id="chapter-04-fig-14" class="figure"><img src="assets/img/ch04_fig11_polar_paths.png" class="diagram" alt="The two derivatives move the point P along different paths: holding y fixed moves it horizontally (blue), while holding r fixed moves it along a circle (red). Because the paths differ, the two derivatives are not reciprocals of each other." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 4.14. The two derivatives move the point <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -12459,7 +12445,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.143">(4.143)</span></div>
 <p>So these are reciprocals.</p>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Rule</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Rule</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -13226,7 +13212,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.153">(4.153)</span></div>
-<section class="callout remark"><header>Remark</header><p>Notice: although individual pairs like <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header>Remark</header><p>Notice: although individual pairs like <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -13237,7 +13223,7 @@
       <mi>x</mi>
     </mrow>
   </mfrac>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>∂</mi>
@@ -13248,7 +13234,7 @@
       <mi>θ</mi>
     </mrow>
   </mfrac>
-</math></span> are not reciprocals, the Jacobian matrices <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> are not reciprocals, the Jacobian matrices <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
     <mtable columnspacing="1em" rowspacing="1em 0.4em">
@@ -13298,7 +13284,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
     <mtable columnspacing="1em" rowspacing="1em 0.4em">
@@ -13358,7 +13344,7 @@
     </mtable>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span> are inverses of each other.</p></section>
+</math></span></span> are inverses of each other.</p></section>
 <h2 id="sec-4-change-of-variables-laplace-equation-in-polar-coordinates"><span class="sec-number">4.9</span>Change of Variables: Laplace Equation in Polar Coordinates</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=s_K0UUjbDQg&amp;t=1253s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 14, Part 5: Laplace's Equation in Polar Coordinates (20:53)</span></a></p>
 <p>We want to write the Laplace equation</p>
@@ -14427,7 +14413,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.164">(4.164)</span></div>
-<p class="paragraph-title">Compute <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p class="paragraph-title">Compute <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <msup>
@@ -14448,7 +14434,7 @@
       </msup>
     </mrow>
   </mfrac>
-</math></span>.</p>
+</math></span></span>.</p>
 <p>Write</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -15644,7 +15630,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.174">(4.174)</span></div>
-<p class="paragraph-title">Compute <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p class="paragraph-title">Compute <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <msup>
@@ -15665,7 +15651,7 @@
       </msup>
     </mrow>
   </mfrac>
-</math></span>.</p>
+</math></span></span>.</p>
 <p>Similarly,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -16895,7 +16881,7 @@
   <mo stretchy="false">(</mo>
   <mi>θ</mi>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <msup>
     <mi>cos</mi>
     <mn>2</mn>
@@ -17222,7 +17208,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:4.187">(4.187)</span></div>
-<p>Note the extra <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Note the extra <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mn>1</mn>
     <mi>r</mi>
@@ -17237,7 +17223,7 @@
       <mi>r</mi>
     </mrow>
   </mfrac>
-</math></span> term, which has no counterpart in Cartesian coordinates. It is not an algebraic accident: it is what accounts for the fact that circles of larger radius have more room, and it is the reason solutions in polar coordinates involve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> term, which has no counterpart in Cartesian coordinates. It is not an algebraic accident: it is what accounts for the fact that circles of larger radius have more room, and it is the reason solutions in polar coordinates involve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ln</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -17362,7 +17348,7 @@
     <mi>y</mi>
     <mn>2</mn>
   </msup>
-</math></span>, gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, gives <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mspace width="0.167em" /><mi>cos</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
@@ -17394,7 +17380,7 @@
   </mrow>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> in polar form, in agreement with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> in polar form, in agreement with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>f</mi>
     <mrow data-mjx-texclass="ORD">
@@ -17417,7 +17403,7 @@
   <mo>=</mo>
   <mn>0</mn>
 </math></span> in Cartesian form.</p>
-<div class="centered"><figure id="chapter-04-fig-15" class="figure"><img src="assets/img/ch04_fig12_log_funnel.png" class="diagram" alt="The function f = (r) on a ring around the origin, drawn over a polar grid. It is a solution of Laplace&#x27;s equation." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 4.15. The function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-04-fig-15" class="figure"><img src="assets/img/ch04_fig12_log_funnel.png" class="diagram" alt="The function f = ln (r) on a ring around the origin, drawn over a polar grid. It is a solution of Laplace&#x27;s equation." loading="lazy" style="--figure-width: 45%;"><figcaption>Figure 4.15. The function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo>=</mo>
   <mi>ln</mi>
@@ -17543,7 +17529,7 @@
         <mo stretchy="false">(</mo>
         <mi>a</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mi>F</mi>
         <mo stretchy="false">(</mo>
         <mi>x</mi>
@@ -17774,7 +17760,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>u</mi>
-</math></span>; and the third is the band added because the curve itself rises, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>; and the third is the band added because the curve itself rises, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="INNER">
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
     <msubsup>
@@ -17801,7 +17787,7 @@
   </mrow>
   <mi>d</mi>
   <mi>x</mi>
-</math></span>.</p>
+</math></span></span>.</p>
 <div class="centered"><figure id="chapter-04-fig-16" class="figure"><img src="assets/img/ch04_fig13_leibniz_pieces.png" class="diagram" alt="The three terms of Leibniz&#x27;s rule as three pieces of area, for f = e^xt/t between u = x and v = 2x. The step dx is drawn large for visibility." loading="lazy" style="--figure-width: 75%;"><figcaption>Figure 4.16. The three terms of Leibniz's rule as three pieces of area, for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo>=</mo>
@@ -17830,7 +17816,7 @@
   <mi>d</mi>
   <mi>x</mi>
 </math></span> is drawn large for visibility.</figcaption></figure></div>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Leibniz rule with variable limits</span></header><p>Evaluate</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Leibniz rule with variable limits</span></header><p>Evaluate</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -18023,7 +18009,7 @@
         <mo stretchy="false">(</mo>
         <mn>2</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mfrac>
           <msup>
             <mi>e</mi>
@@ -18039,7 +18025,7 @@
         <mo stretchy="false">(</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msubsup>
           <mo data-mjx-texclass="OP">∫</mo>
           <mi>x</mi>
@@ -18335,7 +18321,7 @@
 <h2 id="sec-4-where-partial-differentiation-is-used"><span class="sec-number">4.11</span>Where Partial Differentiation Is Used</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=s_K0UUjbDQg&amp;t=1863s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 14, Part 7: Partial Derivatives at Work (31:03)</span></a></p>
 <p>The thermodynamic examples earlier in this chapter are the most immediate application, but the techniques developed here recur throughout the rest of these notes. It is worth seeing the pattern now.</p>
-<ul><li><p><strong>Which variables are held fixed matters.</strong> This is the single most important idea in the chapter, and the one most often skipped. The three derivatives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ul><li><p><strong>Which variables are held fixed matters.</strong> This is the single most important idea in the chapter, and the one most often skipped. The three derivatives <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -18353,7 +18339,7 @@
     </mrow>
     <mi>θ</mi>
   </msub>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -18371,7 +18357,7 @@
     </mrow>
     <mi>x</mi>
   </msub>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -18389,7 +18375,7 @@
     </mrow>
     <mi>y</mi>
   </msub>
-</math></span> computed at the start are genuinely different numbers. Thermodynamics is where students first meet this, and where forgetting it does the most damage.</p></li><li><p><strong>Changing coordinates.</strong> Rewriting the Laplacian in polar coordinates, as in <a class="xref" href="../chapter-04/index.html#eq-eq-laplacian-polar">(4.186)</a>, is what makes problems with circular symmetry tractable. The same calculation in spherical coordinates underlies the hydrogen atom (Chapters 12–13).</p></li><li><p><strong>Small changes and error propagation.</strong> The total differential <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> computed at the start are genuinely different numbers. Thermodynamics is where students first meet this, and where forgetting it does the most damage.</p></li><li><p><strong>Changing coordinates.</strong> Rewriting the Laplacian in polar coordinates, as in <a class="xref" href="../chapter-04/index.html#eq-eq-laplacian-polar">(4.186)</a>, is what makes problems with circular symmetry tractable. The same calculation in spherical coordinates underlies the hydrogen atom (Chapters 12–13).</p></li><li><p><strong>Small changes and error propagation.</strong> The total differential <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>f</mi>
   <mo>=</mo>
@@ -18418,7 +18404,7 @@
   </mfrac>
   <mi>d</mi>
   <mi>y</mi>
-</math></span> is how uncertainty in measured quantities propagates into a computed result.</p></li><li><p><strong>Partial differential equations.</strong> Laplace's, the diffusion and the wave equations are all relations among partial derivatives; Chapter 10 is devoted to solving them.</p></li><li><p><strong>Differentiating under the integral sign.</strong> Leibniz's rule turns some otherwise intractable integrals into differential equations, and is the basis of several techniques in Chapters 5 and 7.</p></li></ul>
+</math></span></span> is how uncertainty in measured quantities propagates into a computed result.</p></li><li><p><strong>Partial differential equations.</strong> Laplace's, the diffusion and the wave equations are all relations among partial derivatives; Chapter 10 is devoted to solving them.</p></li><li><p><strong>Differentiating under the integral sign.</strong> Leibniz's rule turns some otherwise intractable integrals into differential equations, and is the basis of several techniques in Chapters 5 and 7.</p></li></ul>
 <section class="callout remark"><header>Remark</header><p>Notice how much of the chapter reduces to one habit: write the total differential, then impose whatever is being held constant. The chain rule, implicit differentiation, the reciprocal relations and the cyclic relation <a class="xref" href="../chapter-04/index.html#eq-eq-cyclic-relation">(4.26)</a> were all obtained that way. If a problem asks how one quantity changes when another is varied under some constraint, start by writing <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>f</mi>
@@ -18437,7 +18423,7 @@
   </mfrac>
 </math></span></td><td>Differentiate in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
-</math></span>, all other variables held fixed.</td></tr><tr><td>Held-constant notation</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, all other variables held fixed.</td></tr><tr><td>Held-constant notation</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -18455,7 +18441,7 @@
     </mrow>
     <mi>θ</mi>
   </msub>
-</math></span></td><td>The subscript says what is fixed; without it the symbol is ambiguous.</td></tr><tr><td>Mixed partials</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>The subscript says what is fixed; without it the symbol is ambiguous.</td></tr><tr><td>Mixed partials</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>f</mi>
     <mrow data-mjx-texclass="ORD">
@@ -18473,7 +18459,7 @@
   </msub>
 </math></span></td><td>Equal for sufficiently smooth <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
-</math></span> (Clairaut).</td></tr><tr><td>Total differential</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> (Clairaut).</td></tr><tr><td>Total differential</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
   <mi>f</mi>
   <mo>=</mo>
@@ -18502,7 +18488,7 @@
   </mfrac>
   <mi>d</mi>
   <mi>y</mi>
-</math></span></td><td>The workhorse of the chapter.</td></tr><tr><td>Chain rule</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>The workhorse of the chapter.</td></tr><tr><td>Chain rule</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>d</mi>
@@ -18555,7 +18541,7 @@
       <mi>t</mi>
     </mrow>
   </mfrac>
-</math></span></td><td>One term per intermediate variable.</td></tr><tr><td>Matrix chain rule</td><td>row vector <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>One term per intermediate variable.</td></tr><tr><td>Matrix chain rule</td><td>row vector <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo>×</mo>
 </math></span> Jacobian</td><td>Shapes: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
@@ -18572,7 +18558,7 @@
   <mo stretchy="false">(</mo>
   <mi>x</mi>
   <mo stretchy="false">)</mo>
-</math></span>.</td></tr><tr><td>Reciprocal rule</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td>Reciprocal rule</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -18612,7 +18598,7 @@
     </mrow>
     <mi>w</mi>
   </msub>
-</math></span></td><td>Only when the <em>same</em> variable is held fixed.</td></tr><tr><td>Cyclic relation</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Only when the <em>same</em> variable is held fixed.</td></tr><tr><td>Cyclic relation</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -18667,7 +18653,7 @@
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
-</math></span></td><td>Note the minus sign.</td></tr><tr><td>Two-variable Taylor</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Note the minus sign.</td></tr><tr><td>Two-variable Taylor</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo data-mjx-texclass="OP">∑</mo>
   <mfrac>
     <mn>1</mn>
@@ -18705,7 +18691,7 @@
     <mi>n</mi>
   </msup>
   <mi>f</mi>
-</math></span></td><td>Include every mixed derivative of each order.</td></tr><tr><td>Laplacian in polar</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Include every mixed derivative of each order.</td></tr><tr><td>Laplacian in polar</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <msup>
@@ -18769,7 +18755,7 @@
       </msup>
     </mrow>
   </mfrac>
-</math></span></td><td>The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>The <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mn>1</mn>
     <mi>r</mi>
@@ -18784,7 +18770,7 @@
       <mi>r</mi>
     </mrow>
   </mfrac>
-</math></span> term has no Cartesian analogue.</td></tr><tr><td>Leibniz's rule</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> term has no Cartesian analogue.</td></tr><tr><td>Leibniz's rule</td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>d</mi>
@@ -18804,7 +18790,7 @@
   <mo stretchy="false">)</mo>
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>−</mo>
   <mi>f</mi>
@@ -18815,7 +18801,7 @@
   <mo stretchy="false">)</mo>
   <msup>
     <mi>u</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <msubsup>
@@ -18835,7 +18821,7 @@
   </mfrac>
   <mi>d</mi>
   <mi>t</mi>
-</math></span></td><td>Variable limits and a parameter in the integrand.</td></tr></table></div>
+</math></span></span></td><td>Variable limits and a parameter in the integrand.</td></tr></table></div>
 <h2 id="sec-4-for-the-interested-reader">For the Interested Reader</h2>
 <p>This chapter is the multivariable calculus a physics course actually uses, compressed. If any of it went past too quickly, the sources below cover the same ground at a gentler pace. Everything listed is free.</p>
 <h3 id="sec-4-videos">Videos</h3>
@@ -18858,7 +18844,7 @@
 <p><a href="https://www.youtube.com/watch?v=dfvnCHqzK54" target="_blank" rel="noopener">Open video on YouTube</a></p></section>
 <h3 id="sec-4-websites">Websites</h3>
 <ul><li><p><strong>OpenStax, <em>Calculus Volume 3</em>, Chapter 4.</strong> <a href="https://openstax.org/books/calculus-volume-3/pages/4-1-functions-of-several-variables">4.1 Functions of Several Variables</a>, <a href="https://openstax.org/books/calculus-volume-3/pages/4-3-partial-derivatives">4.3 Partial Derivatives</a> and <a href="https://openstax.org/books/calculus-volume-3/pages/4-5-the-chain-rule">4.5 The Chain Rule</a> — many more worked examples than we have room for, with exercises.</p></li><li><p><strong>Paul's Online Math Notes.</strong> <a href="https://tutorial.math.lamar.edu/Classes/CalcIII/PartialDerivatives.aspx">Partial Derivatives</a> and <a href="https://tutorial.math.lamar.edu/Classes/CalcIII/ChainRule.aspx">Chain Rule</a> — the quickest source of extra practice once you know which technique you need. The chain-rule page is particularly good on tree diagrams for keeping track of which variable depends on which.</p></li></ul>
-<section class="callout remark"><header>Remark</header><p>One thing you will not find in the calculus sources: the notation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header>Remark</header><p>One thing you will not find in the calculus sources: the notation <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="INNER">
       <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em">(</mo>
@@ -18876,22 +18862,36 @@
     </mrow>
     <mi>V</mi>
   </msub>
-</math></span> with an explicit subscript. Mathematics courses usually fix the independent variables once and never revisit the choice, so the ambiguity never arises. In thermodynamics it arises constantly, which is why this chapter labours the point. For that side of the subject a thermodynamics text will serve you better than a calculus one.</p></section>
+</math></span></span> with an explicit subscript. Mathematics courses usually fix the independent variables once and never revisit the choice, so the ambiguity never arises. In thermodynamics it arises constantly, which is why this chapter labours the point. For that side of the subject a thermodynamics text will serve you better than a calculus one.</p></section>
 <h3 id="sec-4-video-lectures">Video lectures</h3>
 <p>Each section of this chapter links to the part of a lecture that teaches it. The full lectures are below, and all of them are in the <a href="https://www.youtube.com/playlist?list=PLMf1SoafIGr0">course playlist</a>.</p>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=yA0hq_tR8aI&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 13: Partial Differentiation (full lecture)</span></a></p>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=s_K0UUjbDQg&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 14: Implicit Differentiation, Coordinates and Leibniz's Rule (full lecture)</span></a></p>
     <nav class="chapter-nav" aria-label="Chapter navigation">
       <a href="../chapter-03/index.html">Previous: Linear Algebra</a>
-      <a href="../../toc.html">Contents</a>
+      <a href="../../../../../courses/math-methods/index.html#course-contents">All chapters</a>
       <a href="../chapter-05/index.html">Next: Multiple Integrals; Applications of Integration</a>
     </nav>
   </article>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

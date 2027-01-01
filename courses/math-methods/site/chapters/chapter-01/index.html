@@ -5,49 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chapter 1: Infinite Series and Power Series | Mathematical Methods in the Physical Sciences</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=a59c8a17">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=9838cff9">
   <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../assets/js/main.js?v=a59c8a17"></script>
+  <script defer src="../../assets/js/main.js?v=9838cff9"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../index.html">
+  <a class="brand" href="../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Mathematical Methods in the Physical Sciences</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../index.html">Home</a>
-    <a href="../../toc.html">Contents</a>
-    <a href="../../projects.html">Projects</a>
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/math-methods/index.html">&larr; Mathematical Methods</a></nav>
 <main class="layout" id="main">
   <aside class="sidebar">
   <div class="sidebar-inner">
-    <p class="sidebar-kicker">Chapter 1</p>
-    <h2>Infinite Series and Power Series</h2>
+    <h2>In this chapter</h2>
     <nav class="chapter-toc" aria-label="Chapter contents">
       <a class="toc-level-2" href="#sec-1-definitions-and-notation"><span>1.1 Definitions and Notation</span></a>
 <a class="toc-level-2" href="#sec-1-geometric-sequences-and-series"><span>1.2 Geometric Sequences and Series</span></a>
@@ -100,7 +86,7 @@
     </header>
     <h2 id="sec-1-definitions-and-notation"><span class="sec-number">1.1</span>Definitions and Notation</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=54OLcnvLUy0&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 2, Part 1: Sequences and Series (0:00)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Sequence</span></header><p>A <strong>sequence</strong> is an ordered list of numbers:</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Sequence</span></header><p>A <strong>sequence</strong> is an ordered list of numbers:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -143,7 +129,7 @@
   <mi>n</mi>
 </math></span>.</p></section>
 <p class="paragraph-title">Examples of Sequences</p>
-<ul><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ul><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mo>,</mo>
   <mn>2</mn>
@@ -175,7 +161,7 @@
   </msub>
   <mo>=</mo>
   <mi>n</mi>
-</math></span></p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mn>1</mn>
     <mn>2</mn>
@@ -222,8 +208,8 @@
     <mi>n</mi>
     <mn>2</mn>
   </msup>
-</math></span></p></li></ul>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Partial sum</span></header><p>The <strong>partial sum</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></p></li></ul>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Partial sum</span></header><p>The <strong>partial sum</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>S</mi>
     <mi>N</mi>
@@ -251,7 +237,7 @@
         </msub>
         <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mi>N</mi>
@@ -300,7 +286,7 @@
   <mo>…</mo>
 </math></span></p></section>
 <p class="paragraph-title">Examples of Partial Sums</p>
-<ul><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ul><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>S</mi>
     <mn>4</mn>
@@ -328,7 +314,7 @@
   <mn>4</mn>
   <mo>=</mo>
   <mn>10</mn>
-</math></span></p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>S</mi>
     <mn>3</mn>
@@ -366,8 +352,8 @@
   </msup>
   <mo>=</mo>
   <mn>14</mn>
-</math></span></p></li></ul>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Infinite series</span></header><p>An <strong>infinite series</strong> is the sum of all terms in a sequence:</p>
+</math></span></span></p></li></ul>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Infinite series</span></header><p>An <strong>infinite series</strong> is the sum of all terms in a sequence:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -472,7 +458,7 @@
   <mo>…</mo>
 </math></span></p></section>
 <p class="paragraph-title">Examples of Infinite Series</p>
-<ul><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ul><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <munderover>
     <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
     <mrow data-mjx-texclass="ORD">
@@ -493,7 +479,7 @@
   <mn>3</mn>
   <mo>+</mo>
   <mo>⋯</mo>
-</math></span></p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <munderover>
     <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
     <mrow data-mjx-texclass="ORD">
@@ -526,7 +512,7 @@
   </msup>
   <mo>+</mo>
   <mo>⋯</mo>
-</math></span></p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></p></li><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <munderover>
     <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
     <mrow data-mjx-texclass="ORD">
@@ -586,12 +572,12 @@
   </mstyle>
   <mo>−</mo>
   <mo>⋯</mo>
-</math></span></p></li></ul>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Notation</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></p></li></ul>
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Notation</span></header><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mo>!</mo>
 </math></span> (read <em>"n factorial"</em>) is defined as:</p>
-<ul><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ul><li><p><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mo>!</mo>
   <mo>=</mo>
@@ -608,12 +594,12 @@
   <mn>2</mn>
   <mo>⋅</mo>
   <mn>1</mn>
-</math></span></p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0</mn>
   <mo>!</mo>
   <mo>=</mo>
   <mn>1</mn>
-</math></span></p></li><li><p>Example: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></p></li><li><p>Example: <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>5</mn>
   <mo>!</mo>
   <mo>=</mo>
@@ -628,10 +614,10 @@
   <mn>1</mn>
   <mo>=</mo>
   <mn>120</mn>
-</math></span></p></li></ul></section>
+</math></span></span></p></li></ul></section>
 <h2 id="sec-1-geometric-sequences-and-series"><span class="sec-number">1.2</span>Geometric Sequences and Series</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=54OLcnvLUy0&amp;t=285s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 2, Part 2: Geometric Series (4:45)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Geometric sequence</span></header><p>A <strong>geometric sequence</strong> is a sequence in which each term is obtained by multiplying the previous one by a fixed number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Geometric sequence</span></header><p>A <strong>geometric sequence</strong> is a sequence in which each term is obtained by multiplying the previous one by a fixed number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>r</mi>
 </math></span>, called the <strong>common ratio</strong>:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -664,7 +650,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.5">(1.5)</span></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Watch the indexing</span></header><p>Geometric series are conventionally indexed from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Watch the indexing</span></header><p>Geometric series are conventionally indexed from <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
   <mo>=</mo>
   <mn>0</mn>
@@ -734,7 +720,7 @@
   <mi>r</mi>
   <mo>=</mo>
   <mn>2</mn>
-</math></span></p></li><li><p><strong>Decay (e.g., Bouncing Ball):</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></p></li><li><p><strong>Decay (e.g., Bouncing Ball):</strong> <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mo>,</mo>
   <mtext> </mtext>
@@ -757,7 +743,7 @@
   <mo>,</mo>
   <mtext> </mtext>
   <mo>…</mo>
-</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>r</mi>
   <mo>=</mo>
   <mfrac>
@@ -828,7 +814,7 @@
         </msup>
         <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>a</mi>
         <msup>
           <mi>r</mi>
@@ -872,7 +858,7 @@
         </msup>
         <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>a</mi>
         <msup>
           <mi>r</mi>
@@ -989,7 +975,7 @@
   <mo accent="false" stretchy="false">→</mo>
   <mi mathvariant="normal">∞</mi>
 </math></span>.</p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Infinite geometric series</span></header><p>The series <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Infinite geometric series</span></header><p>The series <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <mo>+</mo>
   <mi>a</mi>
@@ -1215,7 +1201,7 @@
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
   <mn>1</mn>
 </math></span> the partial sums stay bounded but never settle down, and that is enough to diverge.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Why convergence must come first</span></header><p>The subtraction trick that proved the finite-sum formula is safe only because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Why convergence must come first</span></header><p>The subtraction trick that proved the finite-sum formula is safe only because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>S</mi>
     <mi>N</mi>
@@ -1283,7 +1269,7 @@
 </math></span>, so it diverges and there is no number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>S</mi>
 </math></span> to subtract. Adding, subtracting or multiplying infinite series term by term is legitimate only once they are known to converge, which is why the convergence tests come before any such manipulation.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Bouncing Ball</span></header><p>A ball is dropped from a height of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Bouncing Ball</span></header><p>A ball is dropped from a height of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
 </math></span> yard and rebounds to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
@@ -1518,7 +1504,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.19">(1.19)</span></div>
 <p>Note that the ball bounces infinitely many times yet travels only a finite distance — infinitely many terms can still add up to a finite total.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Repeating Decimal <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Repeating Decimal <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.333</mn>
   <mo>…</mo>
 </math></span></span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -1567,7 +1553,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.20">(1.20)</span></div>
-<p>This is a geometric series with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>This is a geometric series with <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <mo>=</mo>
   <mfrac>
@@ -1582,7 +1568,7 @@
     <mn>1</mn>
     <mn>10</mn>
   </mfrac>
-</math></span>:</p>
+</math></span></span>:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1621,7 +1607,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.21">(1.21)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Repeating Decimal <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Repeating Decimal <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.785714</mn>
   <mo>…</mo>
 </math></span></span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -1759,7 +1745,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.24">(1.24)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Repeating Decimal <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Repeating Decimal <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>0.2333</mn>
   <mo>…</mo>
 </math></span></span></header><p>Here only the <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -1831,7 +1817,7 @@
     <mn>1</mn>
     <mn>10</mn>
   </mfrac>
-</math></span>, so it equals <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so it equals <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mn>1</mn>
     <mrow>
@@ -1849,7 +1835,7 @@
     <mn>10</mn>
     <mn>9</mn>
   </mfrac>
-</math></span>, and</p>
+</math></span></span>, and</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -1910,7 +1896,7 @@
   <mn>0.2333</mn>
   <mo>…</mo>
 </math></span></p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Physics: multiple reflections in a glass plate</span></header><p>A beam of light of intensity <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Physics: multiple reflections in a glass plate</span></header><p>A beam of light of intensity <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>I</mi>
     <mn>0</mn>
@@ -2716,7 +2702,7 @@
 <h2 id="sec-1-testing-series-for-convergence"><span class="sec-number">1.4</span>Testing Series for Convergence</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=54OLcnvLUy0&amp;t=927s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 2, Part 4: Convergence and the Preliminary Test (15:27)</span></a></p>
 <h3 id="sec-1-preliminary-test"><span class="sec-number">1.4.1</span>Preliminary Test</h3>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Preliminary Test</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Preliminary Test</span></header><p>If <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munder>
       <mo data-mjx-texclass="OP" movablelimits="true" stretchy="true">lim</mo>
@@ -2733,7 +2719,7 @@
     <mo>≠</mo>
     <mn>0</mn>
   </mstyle>
-</math></span>, the series <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, the series <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <mo data-mjx-texclass="OP">∑</mo>
     <msub>
@@ -2742,7 +2728,7 @@
     </msub>
   </mstyle>
 </math></span> <strong>diverges</strong>.</p>
-<p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>If <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munder>
       <mo data-mjx-texclass="OP" movablelimits="true" stretchy="true">lim</mo>
@@ -2759,7 +2745,7 @@
     <mo>=</mo>
     <mn>0</mn>
   </mstyle>
-</math></span>, further testing is required — the test says nothing either way.</p></section>
+</math></span></span>, further testing is required — the test says nothing either way.</p></section>
 <section class="callout example"><header>Example</header><p>Test the series</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -2837,7 +2823,7 @@
   <mn>0</mn>
 </math></span>, the series <strong>diverges</strong> by the Preliminary Test.</p></section>
 <h3 id="sec-1-comparison-test"><span class="sec-number">1.4.2</span>Comparison Test</h3>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Comparison Test</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Comparison Test</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo data-mjx-texclass="OP">∑</mo>
   <msub>
     <mi>a</mi>
@@ -2922,7 +2908,7 @@
     <mi>n</mi>
   </msub>
 </math></span> <strong>diverges</strong>.</p></section>
-<section class="callout example"><header>Example</header><p>Test <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header>Example</header><p>Test <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -2941,7 +2927,7 @@
       </mrow>
     </mfrac>
   </mstyle>
-</math></span> for convergence.</p>
+</math></span></span> for convergence.</p>
 <p class="solution-head">Solution.</p>
 <p>We compare against a geometric series. Both <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
@@ -3086,7 +3072,7 @@
 </math></span> <strong>converges</strong>.</p></section>
 <h3 id="sec-1-integral-test"><span class="sec-number">1.4.3</span>Integral Test</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=54OLcnvLUy0&amp;t=1491s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 2, Part 6: The Integral Test (24:51)</span></a></p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Integral Test</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Integral Test</span></header><p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>a</mi>
     <mi>n</mi>
@@ -3261,7 +3247,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:integral-test-bounds">(1.45)</span></div>
 <p>The sum and the area differ by at most the first term, so one is finite exactly when the other is.</p>
-<section class="callout example"><header>Example</header><p>Test the <strong>harmonic series</strong> <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header>Example</header><p>Test the <strong>harmonic series</strong> <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -3277,7 +3263,7 @@
       <mi>n</mi>
     </mfrac>
   </mstyle>
-</math></span>.</p>
+</math></span></span>.</p>
 <p class="solution-head">Solution.</p>
 <p>Let <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
@@ -3429,7 +3415,7 @@
   <mo>=</mo>
   <mn>0</mn>
 </math></span> alone is never enough to conclude convergence.</p></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">The <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
 </math></span>-series</span></header><p>For a constant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
@@ -3694,7 +3680,7 @@
     </mfrac>
   </mstyle>
 </math></span>).</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">The integral is not the sum</span></header><p>The Integral Test decides <em>whether</em> a series converges; the value of the integral is not the value of the sum. For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">The integral is not the sum</span></header><p>The Integral Test decides <em>whether</em> a series converges; the value of the integral is not the value of the sum. For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
   <mo>=</mo>
   <mn>2</mn>
@@ -3763,7 +3749,7 @@
 </math></span>.</p></section>
 <h3 id="sec-1-ratio-test"><span class="sec-number">1.4.4</span>Ratio Test</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=54OLcnvLUy0&amp;t=1243s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 2, Part 5: The Ratio Test (20:43)</span></a></p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Ratio Test</span></header><p>Let</p>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Ratio Test</span></header><p>Let</p>
 <div class="math-block math-block--numbered" id="eq-eq-ratio-rho"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -3864,7 +3850,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.51">(1.51)</span></div></section>
-<section class="callout example"><header>Example</header><p>Test <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header>Example</header><p>Test <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -3886,7 +3872,7 @@
       </msup>
     </mfrac>
   </mstyle>
-</math></span>, a sum of the kind that arises when computing average energies from a partition function.</p>
+</math></span></span>, a sum of the kind that arises when computing average energies from a partition function.</p>
 <p class="solution-head">Solution.</p>
 <p>Here <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -4030,7 +4016,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:ratio-n2-over-2n">(1.52)</span></div>
-<p>Since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Since <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mrow>
       <mi>n</mi>
@@ -4048,7 +4034,7 @@
   </mfrac>
   <mo accent="false" stretchy="false">→</mo>
   <mn>1</mn>
-</math></span>, we get</p>
+</math></span></span>, we get</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -4108,7 +4094,7 @@
 <p>so the series <strong>converges</strong> by the Ratio Test. Notice the general lesson: an exponential in the denominator beats any power of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span> in the numerator.</p></section>
-<section class="callout example"><header>Example</header><p>Test <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header>Example</header><p>Test <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -4149,7 +4135,7 @@
     <mo>+</mo>
     <mo>⋯</mo>
   </mstyle>
-</math></span>.</p>
+</math></span></span>.</p>
 <p class="solution-head">Solution.</p>
 <p>Here <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -4333,7 +4319,7 @@
   <mn>1</mn>
 </math></span>, and the test is inconclusive.</p></section>
 <h3 id="sec-1-limit-comparison-test"><span class="sec-number">1.4.5</span>Limit Comparison Test</h3>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Limit Comparison Test</span></header><p>If</p>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Limit Comparison Test</span></header><p>If</p>
 <div class="math-block math-block--numbered" id="eq-eq-limit-comparison"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -4436,7 +4422,7 @@
 <p class="solution-head">Solution.</p>
 <p>Keep only the highest power of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
-</math></span> in each part. In the numerator <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> in each part. In the numerator <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msqrt>
     <mn>2</mn>
     <msup>
@@ -4465,7 +4451,7 @@
     <mspace width="0.167em" />
   </mstyle>
   <mi>n</mi>
-</math></span>, and in the denominator <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, and in the denominator <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>4</mn>
   <msup>
     <mi>n</mi>
@@ -4688,7 +4674,7 @@
 <h2 id="sec-1-alternating-series"><span class="sec-number">1.5</span>Alternating Series</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=uHnE9O9ORoQ&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 3, Part 1: Alternating Series (0:00)</span></a></p>
 <p>Many series we have studied so far have non-negative terms. We now consider an important class of series whose terms alternate in sign.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Alternating Series</span></header><p>A series is called <strong>alternating</strong> if the signs of its terms switch between positive and negative, for example</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Alternating Series</span></header><p>A series is called <strong>alternating</strong> if the signs of its terms switch between positive and negative, for example</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -4764,7 +4750,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:alt-series-general">(1.60)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Alternating harmonic series</span></header><div class="math-block math-block--numbered" id="eq-eq-alt-harmonic"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Alternating harmonic series</span></header><div class="math-block math-block--numbered" id="eq-eq-alt-harmonic"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -4791,7 +4777,7 @@
         </mfrac>
         <mo>−</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mfrac>
           <mrow>
             <mo stretchy="false">(</mo>
@@ -4815,7 +4801,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:eq:alt-harmonic">(1.61)</span></div></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Alternating Series Test (Leibniz Criterion)</span></header><p>An alternating series of the form <a class="xref" href="../chapter-01/index.html#eq-eq-alt-series-general">(1.60)</a></p>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Alternating Series Test (Leibniz Criterion)</span></header><p>An alternating series of the form <a class="xref" href="../chapter-01/index.html#eq-eq-alt-series-general">(1.60)</a></p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -4919,7 +4905,7 @@
   </msub>
 </math></span>, the first term left out.</p>
 <h3 id="sec-1-absolute-vs-conditional-convergence"><span class="sec-number">1.5.1</span>Absolute vs. Conditional Convergence</h3>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Absolute and conditional convergence</span></header><ul><li><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Absolute and conditional convergence</span></header><ul><li><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <mo data-mjx-texclass="OP">∑</mo>
     <mo stretchy="false">|</mo>
@@ -4964,7 +4950,7 @@
     </msub>
   </mstyle>
 </math></span> is <strong>conditionally convergent</strong>.</p></li></ul></section>
-<section class="callout theorem" id="theorem-thm-abs-implies-conv"><header><span class="callout-kind">Theorem 1.5.2</span><span class="callout-title">Absolute convergence implies convergence</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem" id="theorem-thm-abs-implies-conv"><header><span class="callout-kind">Theorem 1.5.2</span> <span class="callout-title">Absolute convergence implies convergence</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <mo data-mjx-texclass="OP">∑</mo>
     <mo stretchy="false">|</mo>
@@ -5010,7 +4996,7 @@
   </msub>
   <mo stretchy="false">|</mo>
 </math></span> for exactly this reason.</p>
-<section class="callout example"><header>Example</header><p>Test <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header>Example</header><p>Test <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -5041,7 +5027,7 @@
       </msup>
     </mfrac>
   </mstyle>
-</math></span> for convergence.</p>
+</math></span></span> for convergence.</p>
 <p class="solution-head">Solution.</p>
 <p>The terms alternate in sign, so no comparison or integral test applies directly. Take absolute values:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -5119,7 +5105,7 @@
   </msub>
   <mo stretchy="false">|</mo>
 </math></span> converges, the theorem above tells us the original series converges — and it converges <strong>absolutely</strong>.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">The alternating harmonic series is only conditionally convergent</span></header><p>Consider <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">The alternating harmonic series is only conditionally convergent</span></header><p>Consider <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -5147,7 +5133,7 @@
       <mi>n</mi>
     </mfrac>
   </mstyle>
-</math></span> from <a class="xref" href="../chapter-01/index.html#eq-eq-alt-harmonic">(1.61)</a>.</p>
+</math></span></span> from <a class="xref" href="../chapter-01/index.html#eq-eq-alt-harmonic">(1.61)</a>.</p>
 <p class="solution-head">Solution.</p>
 <p>Set <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
@@ -5160,7 +5146,7 @@
     <mo>/</mo>
   </mrow>
   <mi>n</mi>
-</math></span>. Then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>. Then <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>a</mi>
     <mrow data-mjx-texclass="ORD">
@@ -5188,7 +5174,7 @@
     <mi>a</mi>
     <mi>n</mi>
   </msub>
-</math></span> for all <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> for all <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span>, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <munder>
@@ -5329,7 +5315,7 @@
   </msub>
   <mo stretchy="false">|</mo>
 </math></span>.</td><td>Terms have mixed signs.</td></tr></table></div>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Two standard yardsticks</span></header><p>Nearly every comparison comes back to one of these:</p>
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Two standard yardsticks</span></header><p>Nearly every comparison comes back to one of these:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -5409,7 +5395,7 @@
 </math><span class="eqn-number" id="mjx-eqn:1.65">(1.65)</span></div></section>
 <h2 id="sec-1-power-series"><span class="sec-number">1.7</span>Power Series</h2>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=uHnE9O9ORoQ&amp;t=224s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 3, Part 2: Power Series (3:44)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Power Series</span></header><p>A <strong>power series</strong> centered at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Power Series</span></header><p>A <strong>power series</strong> centered at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
 </math></span> is an infinite series of the form</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -5452,7 +5438,7 @@
         <mo>−</mo>
         <mi>a</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>c</mi>
           <mn>2</mn>
@@ -5516,7 +5502,7 @@
   <mi>x</mi>
 </math></span> does it converge?</em> That is what the next subsection answers.</p></section>
 <h3 id="sec-1-radius-and-interval-of-convergence"><span class="sec-number">1.7.1</span>Radius and Interval of Convergence</h3>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Radius of Convergence</span></header><p>For a power series <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Radius of Convergence</span></header><p>For a power series <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -5542,7 +5528,7 @@
       <mi>n</mi>
     </msup>
   </mstyle>
-</math></span>, there exists a real number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, there exists a real number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
   <mo>∈</mo>
   <mo stretchy="false">[</mo>
@@ -5576,7 +5562,7 @@
   <mo>=</mo>
   <mi>R</mi>
 </math></span>, <strong>convergence must be checked separately</strong>.</p></li></ol></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Finding <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Finding <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>R</mi>
 </math></span> using the Ratio Test</span></header><p>If</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -6171,7 +6157,7 @@
     <mo stretchy="false">)</mo>
     <mi>n</mi>
   </msup>
-</math></span>, so the term is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so the term is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <mfrac>
       <mrow>
@@ -6210,7 +6196,7 @@
       <mi>n</mi>
     </mfrac>
   </mstyle>
-</math></span>. This is the alternating harmonic series, which converges — but only <em>conditionally</em>, since taking absolute values gives the divergent harmonic series.</p></li><li><p><strong>At <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. This is the alternating harmonic series, which converges — but only <em>conditionally</em>, since taking absolute values gives the divergent harmonic series.</p></li><li><p><strong>At <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mo>=</mo>
   <mn>5</mn>
@@ -6228,7 +6214,7 @@
     <mn>3</mn>
     <mi>n</mi>
   </msup>
-</math></span>, so the term is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so the term is <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <mfrac>
       <msup>
@@ -6254,7 +6240,7 @@
       <mi>n</mi>
     </mfrac>
   </mstyle>
-</math></span>. This is the harmonic series, which <strong>diverges</strong>.</p></li></ul>
+</math></span></span>. This is the harmonic series, which <strong>diverges</strong>.</p></li></ul>
 <p>Hence the interval of convergence is</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
@@ -6281,7 +6267,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.73">(1.73)</span></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">The commonest endpoint mistake</span></header><p>Notice what happened at the endpoints above. It is tempting to look only at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">The commonest endpoint mistake</span></header><p>Notice what happened at the endpoints above. It is tempting to look only at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mi>n</mi>
@@ -6356,7 +6342,7 @@
   <mi>p</mi>
 </math></span>-series to decide convergence.</p></section>
 <h2 id="sec-1-theorems-about-power-series"><span class="sec-number">1.8</span>Theorems About Power Series</h2>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Fundamental Properties of Power Series</span></header><p>Suppose</p>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Fundamental Properties of Power Series</span></header><p>Suppose</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -6418,7 +6404,7 @@
       <mtd>
         <msup>
           <mi>f</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>x</mi>
@@ -6543,7 +6529,7 @@
   <mo stretchy="false">(</mo>
   <mi>x</mi>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <mi>a</mi>
   <mo stretchy="false">|</mo>
   <mo>&lt;</mo>
@@ -6582,7 +6568,7 @@
         <mo stretchy="false">(</mo>
         <mi>x</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mi>a</mi>
         <msup>
           <mo stretchy="false">)</mo>
@@ -6662,7 +6648,7 @@
         <mo>−</mo>
         <mi>a</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>c</mi>
           <mn>2</mn>
@@ -6692,7 +6678,7 @@
             <mtd>
               <msup>
                 <mi>f</mi>
-                <mo data-mjx-alternate="1">′</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
               </msup>
               <mo stretchy="false">(</mo>
               <mi>x</mi>
@@ -6716,7 +6702,7 @@
               <mo>−</mo>
               <mi>a</mi>
               <mo stretchy="false">)</mo>
-              <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+              <mo>+</mo>
               <mn>3</mn>
               <msub>
                 <mi>c</mi>
@@ -6739,7 +6725,7 @@
             <mtd>
               <msup>
                 <mi>f</mi>
-                <mo data-mjx-alternate="1">″</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
               </msup>
               <mo stretchy="false">(</mo>
               <mi>x</mi>
@@ -6769,7 +6755,7 @@
               <mo>−</mo>
               <mi>a</mi>
               <mo stretchy="false">)</mo>
-              <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+              <mo>+</mo>
               <mo>⋯</mo>
               <mo>,</mo>
             </mtd>
@@ -6817,7 +6803,7 @@
         </mstyle>
         <msup>
           <mi>f</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>a</mi>
@@ -6838,7 +6824,7 @@
         </mstyle>
         <msup>
           <mi>f</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>a</mi>
@@ -6902,7 +6888,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.81">(1.81)</span></div>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Taylor Series</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Taylor Series</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
 </math></span> can be written as a power series about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
@@ -7091,7 +7077,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.84">(1.84)</span></div></div>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">What this argument does and does not show</span></header><p>Read the proof carefully: it <em>assumes</em> that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">What this argument does and does not show</span></header><p>Read the proof carefully: it <em>assumes</em> that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
 </math></span> equals <em>some</em> power series, and then shows the coefficients could only be <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
@@ -7239,7 +7225,7 @@
     <mi>p</mi>
   </msup>
 </math></span> — is analytic on the interval stated, so in practice you may expand freely. Just do not mistake “infinitely differentiable” for “equal to its Taylor series”.</p></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">Maclaurin Series</span></header><p>A <strong>Maclaurin series</strong> is a Taylor series centered at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">Maclaurin Series</span></header><p>A <strong>Maclaurin series</strong> is a Taylor series centered at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <mo>=</mo>
   <mn>0</mn>
@@ -7358,7 +7344,7 @@
             <mtd>
               <msup>
                 <mi>f</mi>
-                <mo data-mjx-alternate="1">′</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
               </msup>
               <mo stretchy="false">(</mo>
               <mi>x</mi>
@@ -7382,7 +7368,7 @@
               </mstyle>
               <msup>
                 <mi>f</mi>
-                <mo data-mjx-alternate="1">′</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
               </msup>
               <mo stretchy="false">(</mo>
               <mn>0</mn>
@@ -7399,7 +7385,7 @@
             <mtd>
               <msup>
                 <mi>f</mi>
-                <mo data-mjx-alternate="1">″</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
               </msup>
               <mo stretchy="false">(</mo>
               <mi>x</mi>
@@ -7424,7 +7410,7 @@
               </mstyle>
               <msup>
                 <mi>f</mi>
-                <mo data-mjx-alternate="1">″</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
               </msup>
               <mo stretchy="false">(</mo>
               <mn>0</mn>
@@ -7441,7 +7427,7 @@
             <mtd>
               <msup>
                 <mi>f</mi>
-                <mo data-mjx-alternate="1">‴</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">‴</mo></mpadded>
               </msup>
               <mo stretchy="false">(</mo>
               <mi>x</mi>
@@ -7466,7 +7452,7 @@
               </mstyle>
               <msup>
                 <mi>f</mi>
-                <mo data-mjx-alternate="1">‴</mo>
+                <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">‴</mo></mpadded>
               </msup>
               <mo stretchy="false">(</mo>
               <mn>0</mn>
@@ -7684,7 +7670,7 @@
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
 </math></span> is even and its series below contains only even powers. This is a quick way to catch algebra errors: if an even power appears in a series for an odd function, something has gone wrong.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Physics: the small-angle pendulum</span></header><p>A pendulum of length <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Physics: the small-angle pendulum</span></header><p>A pendulum of length <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
 </math></span> swinging through an angle <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>θ</mi>
@@ -7829,7 +7815,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.92">(1.92)</span></div>
-<p>which is linear and has the familiar oscillating solution <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>which is linear and has the familiar oscillating solution <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>θ</mi>
   <mo stretchy="false">(</mo>
   <mi>t</mi>
@@ -7847,7 +7833,7 @@
     <mi>t</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ω</mi>
   <mo>=</mo>
   <msqrt>
@@ -7992,7 +7978,7 @@
   <mo>&gt;</mo>
   <mn>0</mn>
 </math></span>: the true restoring force is weaker than the approximation assumes, so the pendulum takes longer to swing back.</p>
-<figure id="chapter-01-fig-1" class="figure animation"><img src="assets/img/ch01_anim_pendulum.gif" class="diagram" alt="The angle /0 over four periods for release angles of 10^ (top) and 60^ (bottom). Blue: the exact motion, computed numerically. Dashed red: the small-angle approximation 0( t). The two agree at 10^ but drift apart at 60^. On the left, both pendulums hang from the same pivot." loading="lazy"><figcaption>Figure 1.1. The angle <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-01-fig-1" class="figure animation"><img src="assets/img/ch01_anim_pendulum.gif" class="diagram" alt="The angle θ/θ0 over four periods for release angles of 10°(top) and 60°(bottom). Blue: the exact motion, computed numerically. Dashed red: the small-angle approximation θ0 cos (ω t). The two agree at 10°but drift apart at 60°. On the left, both pendulums hang from the same pivot." loading="lazy"><figcaption>Figure 1.1. The angle <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>θ</mi>
   <mrow data-mjx-texclass="ORD">
     <mo>/</mo>
@@ -10415,7 +10401,7 @@
 </math></span>. Dividing by a series always risks a smaller radius of convergence than either series started with.</p></section>
 <h3 id="sec-1-using-the-binomial-series"><span class="sec-number">1.10.4</span>Using the Binomial Series</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=uHnE9O9ORoQ&amp;t=1228s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 3, Part 6: The Binomial Series and arctan (20:28)</span></a></p>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">General Binomial Series</span></header><p>For any real or complex exponent <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">General Binomial Series</span></header><p>For any real or complex exponent <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
 </math></span>,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -10555,7 +10541,7 @@
 </math></span> depending on the value of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
 </math></span>.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">The exponent <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">The exponent <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
 </math></span></span></header><p>The letter <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
@@ -10773,7 +10759,7 @@
       <mn>2</mn>
     </mfrac>
   </mstyle>
-</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msqrt>
     <mn>1</mn>
     <mo>+</mo>
@@ -10811,7 +10797,7 @@
     <mi>x</mi>
     <mi>n</mi>
   </msup>
-</math></span>. Compute the first few coefficients directly from the definition, each being a product of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Compute the first few coefficients directly from the definition, each being a product of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
 </math></span> factors divided by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>n</mi>
@@ -11128,7 +11114,7 @@
 </math><span class="eqn-number" id="mjx-eqn:1.120">(1.120)</span></div>
 <p>Only the first two terms are needed in most applications: for small <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msqrt>
     <mn>1</mn>
     <mo>+</mo>
@@ -11144,8 +11130,8 @@
     </mfrac>
   </mstyle>
   <mi>x</mi>
-</math></span>.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Physics: why gravitational potential energy is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></section>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Physics: why gravitational potential energy is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>m</mi>
   <mi>g</mi>
   <mi>h</mi>
@@ -11427,7 +11413,7 @@
   <mi>m</mi>
   <mi>g</mi>
   <mi>h</mi>
-</math></span>, and it identifies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, and it identifies <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>g</mi>
   <mo>=</mo>
   <mi>G</mi>
@@ -11446,7 +11432,7 @@
     <mtext>m/s</mtext>
     <mn>2</mn>
   </msup>
-</math></span> — the surface gravity is not an independent constant of nature but the first series coefficient of the true <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> — the surface gravity is not an independent constant of nature but the first series coefficient of the true <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
   <mrow data-mjx-texclass="ORD">
     <mo>/</mo>
@@ -11496,7 +11482,7 @@
   <mn>1</mn>
 </math></span>. Only for whole-number <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
-</math></span> may the coefficient be written with factorials, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> may the coefficient be written with factorials, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mrow data-mjx-texclass="ORD">
     <mrow data-mjx-texclass="OPEN">
       <mo minsize="1.2em" maxsize="1.2em" stretchy="true">(</mo>
@@ -11529,7 +11515,7 @@
       <mo>!</mo>
     </mrow>
   </mfrac>
-</math></span>; for any other <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>; for any other <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
 </math></span> (such as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
@@ -11580,7 +11566,7 @@
   </mfrac>
 </math></span> of the theorem.</p></section>
 <h3 id="sec-1-substitution-of-a-polynomial-or-a-series-into-another-series"><span class="sec-number">1.10.5</span>Substitution of a Polynomial or a Series into Another Series</h3>
-<section class="callout example"><header>Example</header><p>From <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header>Example</header><p>From <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mfrac>
     <mn>1</mn>
     <mrow>
@@ -11603,7 +11589,7 @@
     <mi>t</mi>
     <mi>n</mi>
   </msup>
-</math></span>, substitute <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, substitute <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>t</mi>
   <mo>=</mo>
   <msup>
@@ -11684,7 +11670,7 @@
   <mi>x</mi>
 </math></span> for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
-</math></span> in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> in <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mi>x</mi>
@@ -11717,7 +11703,7 @@
   </mfrac>
   <mo>+</mo>
   <mo>⋯</mo>
-</math></span>; every odd power changes sign:</p>
+</math></span></span>; every odd power changes sign:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -11769,7 +11755,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:1.126">(1.126)</span></div>
-<p>Now add and subtract the two series. In <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>Now add and subtract the two series. In <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>cosh</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -11798,7 +11784,7 @@
     </msup>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span> the odd powers cancel and the even ones double; in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> the odd powers cancel and the even ones double; in <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sinh</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -11827,7 +11813,7 @@
     </msup>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span> it is the other way round:</p>
+</math></span></span> it is the other way round:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -13047,7 +13033,7 @@
         <mo>−</mo>
         <mn>1</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mfrac>
           <mrow>
             <mo stretchy="false">(</mo>
@@ -13267,7 +13253,7 @@
 </math></span> times the one before. This is typical — when the expansion variable is small, a couple of terms suffice.</p></section>
 <h3 id="sec-1-recovering-simple-physical-laws">Recovering Simple Physical Laws</h3>
 <p>The examples below show the pattern that recurs throughout physics: an exact formula is awkward, but its first few series terms are both simple and accurate in the regime of interest. We have already seen two instances — the small-angle pendulum in Section <a class="xref" href="../chapter-01/index.html#sec-1-taylor-and-maclaurin-series">1.9</a> and gravitational potential energy in Section <a class="xref" href="../chapter-01/index.html#sec-1-techniques-for-obtaining-power-series-expansions">1.10</a>.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Physics: why <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Physics: why <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>K</mi>
   <mo>=</mo>
   <mstyle displaystyle="false" scriptlevel="0">
@@ -13355,7 +13341,7 @@
     <mi>c</mi>
     <mn>2</mn>
   </msup>
-</math></span>, so that <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so that <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>K</mi>
   <mo>=</mo>
   <mi>m</mi>
@@ -13384,7 +13370,7 @@
     <mn>1</mn>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
   </mrow>
-</math></span>. For small <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. For small <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span>,</p>
 <div class="math-block math-block--numbered" id="eq-eq-binomial-half"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -13558,7 +13544,7 @@
     </mrow>
   </msup>
 </math></span> — utterly negligible. Newtonian mechanics is not a different theory here; it is the first term of a series.</p>
-<div class="centered"><figure id="chapter-01-fig-3" class="figure"><img src="assets/img/ch01_fig2_kinetic_energy.png" class="diagram" alt="Kinetic energy as a function of speed: the exact relativistic value (blue) and Newton&#x27;s 12 mv^2 (dashed red). The two curves coincide at everyday speeds; as v approaches c, the exact energy grows without limit." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 1.3. Kinetic energy as a function of speed: the exact relativistic value (blue)
+<div class="centered"><figure id="chapter-01-fig-3" class="figure"><img src="assets/img/ch01_fig2_kinetic_energy.png" class="diagram" alt="Kinetic energy as a function of speed: the exact relativistic value (blue) and Newton&#x27;s 1/2 mv^2 (dashed red). The two curves coincide at everyday speeds; as v approaches c, the exact energy grows without limit." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 1.3. Kinetic energy as a function of speed: the exact relativistic value (blue)
 		and Newton's <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="false" scriptlevel="0">
     <mfrac>
@@ -13577,7 +13563,7 @@
 		approaches <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>c</mi>
 </math></span>, the exact energy grows without limit.</figcaption></figure></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Physics: the classical limit of Planck's radiation law</span></header><p>A hot object emits light across a range of frequencies. Planck's law gives the energy radiated at frequency <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Physics: the classical limit of Planck's radiation law</span></header><p>A hot object emits light across a range of frequencies. Planck's law gives the energy radiated at frequency <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>ν</mi>
 </math></span> by a body at absolute temperature <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>T</mi>
@@ -13859,7 +13845,7 @@
   <mi>ν</mi>
   <mo stretchy="false">)</mo>
 </math></span>, and Planck's law avoids the “ultraviolet catastrophe” — the classical prediction that a hot body radiates infinite total energy.</p>
-<div class="centered"><figure id="chapter-01-fig-4" class="figure"><img src="assets/img/ch01_fig4_planck.png" class="diagram" alt="Planck&#x27;s radiation law (blue) and the classical Rayleigh–Jeans law (dashed red), plotted against x = h/kT. The two agree at low frequencies; at high frequencies the classical curve keeps rising, while Planck&#x27;s law turns over and falls to zero." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 1.4. Planck's radiation law (blue) and the classical Rayleigh–Jeans law (dashed
+<div class="centered"><figure id="chapter-01-fig-4" class="figure"><img src="assets/img/ch01_fig4_planck.png" class="diagram" alt="Planck&#x27;s radiation law (blue) and the classical Rayleigh–Jeans law (dashed red), plotted against x = hν/kT. The two agree at low frequencies; at high frequencies the classical curve keeps rising, while Planck&#x27;s law turns over and falls to zero." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 1.4. Planck's radiation law (blue) and the classical Rayleigh–Jeans law (dashed
 		red), plotted against <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mo>=</mo>
@@ -13886,14 +13872,14 @@
   <mo>+</mo>
   <mi>d</mi>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mo stretchy="false">(</mo>
   <mi>a</mi>
   <mo>+</mo>
   <mn>2</mn>
   <mi>d</mi>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mo>⋯</mo>
 </math></span></td><td>Constant difference <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>d</mi>
@@ -13944,7 +13930,7 @@
   <mi>p</mi>
 </math></span>-series. Diverges.</td></tr><tr><td><strong><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
-</math></span>-Series</strong></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>-Series</strong></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -13963,7 +13949,7 @@
       </msup>
     </mfrac>
   </mstyle>
-</math></span></td><td>Converges for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Converges for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
   <mo>&gt;</mo>
   <mn>1</mn>
@@ -13989,7 +13975,7 @@
   </mstyle>
   <mo>−</mo>
   <mo>⋯</mo>
-</math></span></td><td>Signs alternate; may converge conditionally.</td></tr><tr><td><strong>Power Series</strong></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td>Signs alternate; may converge conditionally.</td></tr><tr><td><strong>Power Series</strong></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -14013,11 +13999,11 @@
       <mi>n</mi>
     </msup>
   </mstyle>
-</math></span></td><td>Converges on an interval around <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Converges on an interval around <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
   <mo>=</mo>
   <mi>a</mi>
-</math></span>.</td></tr><tr><td><strong>Taylor Series</strong></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td><strong>Taylor Series</strong></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -14056,7 +14042,7 @@
       <mi>n</mi>
     </msup>
   </mstyle>
-</math></span></td><td>Power-series representation of an analytic function.</td></tr><tr><td><strong>Maclaurin Series</strong></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Power-series representation of an analytic function.</td></tr><tr><td><strong>Maclaurin Series</strong></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <munderover>
       <mo data-mjx-texclass="OP" stretchy="true">∑</mo>
@@ -14091,11 +14077,11 @@
       <mi>n</mi>
     </msup>
   </mstyle>
-</math></span></td><td>Taylor series centred at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Taylor series centred at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>.</td></tr><tr><td><strong>Binomial Series</strong></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td><strong>Binomial Series</strong></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <mo stretchy="false">(</mo>
     <mn>1</mn>
@@ -14132,7 +14118,7 @@
       <mi>n</mi>
     </msup>
   </mstyle>
-</math></span></td><td>Valid for any real or complex <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span></td><td>Valid for any real or complex <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>p</mi>
 </math></span>, with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">|</mo>
@@ -14140,7 +14126,7 @@
   <mo stretchy="false">|</mo>
   <mo>&lt;</mo>
   <mn>1</mn>
-</math></span>.</td></tr><tr><td><strong>Fourier Series</strong></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>.</td></tr><tr><td><strong>Fourier Series</strong></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <msub>
       <mi>a</mi>
@@ -14186,7 +14172,7 @@
       <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em">]</mo>
     </mrow>
   </mstyle>
-</math></span></td><td>Represents periodic functions using sines and cosines.</td></tr></table></div><figcaption>Table 1.1. Major types of infinite series and their defining properties.</figcaption></figure>
+</math></span></span></td><td>Represents periodic functions using sines and cosines.</td></tr></table></div><figcaption>Table 1.1. Major types of infinite series and their defining properties.</figcaption></figure>
 <h2 id="sec-1-for-the-interested-reader">For the Interested Reader</h2>
 <p>Everything in this chapter is standard first-year material, so if a topic did not settle the first time, a second presentation of it often helps. Everything listed below is free to read or watch. The material is grouped the way the chapter is: first convergence, then power series.</p>
 <h3 id="sec-1-convergence-of-series">Convergence of series</h3>
@@ -14232,15 +14218,29 @@
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=uHnE9O9ORoQ&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 3: Power Series and Taylor Series (full lecture)</span></a></p>
     <nav class="chapter-nav" aria-label="Chapter navigation">
       <a href="../chapter-00/index.html">Previous: Math Review for Calculus-Based Physics</a>
-      <a href="../../toc.html">Contents</a>
+      <a href="../../../../../courses/math-methods/index.html#course-contents">All chapters</a>
       <a href="../chapter-02/index.html">Next: Complex Numbers</a>
     </nav>
   </article>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>

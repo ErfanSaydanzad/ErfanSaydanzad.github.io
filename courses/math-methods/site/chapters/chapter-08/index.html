@@ -5,49 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chapter 8: Ordinary Differential Equations | Mathematical Methods in the Physical Sciences</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cstyle%3E.e%7Bstroke%3A%231a1c1e%7D.w%7Bstroke%3A%230f5f66%7D%40media%28prefers-color-scheme%3Adark%29%7B.e%7Bstroke%3A%23e4e7ec%7D.w%7Bstroke%3A%235fb6bd%7D%7D%3C%2Fstyle%3E%3Cg%20fill%3D%22none%22%20stroke-width%3D%223.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20class%3D%22e%22%20d%3D%22M9.5%207V25M9.5%207H24M9.5%2025H24%22%2F%3E%3Cpath%20class%3D%22w%22%20d%3D%22M6%2016Q10.75%209%2015.5%2016T25%2016%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
-  <link rel="preload" href="../../assets/fonts/source-serif-4-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/css/site.css?v=a59c8a17">
+  <link rel="preload" href="../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/site.css?v=9838cff9">
   <link rel="preload" href="../../assets/fonts/latinmodern-math.woff2" as="font" type="font/woff2" crossorigin>
-  <script defer src="../../assets/js/main.js?v=a59c8a17"></script>
+  <script defer src="../../assets/js/main.js?v=9838cff9"></script>
 
-<style>
-.site-header { justify-content: flex-start; gap: 16px; }
-.site-header .top-nav { margin-left: auto; }
-.site-up {
-  display: inline-flex; align-items: center; gap: 6px; flex: none;
-  padding: 4px 11px 4px 8px;
-  border: 1px solid var(--line); border-radius: 999px;
-  color: var(--muted); font-family: var(--sans); font-size: 0.78rem;
-  line-height: 1.4; text-decoration: none; white-space: nowrap;
-  transition: color .15s ease, border-color .15s ease, background-color .15s ease;
-}
-.site-up:hover, .site-up:focus-visible {
-  color: var(--accent); border-color: var(--accent); background: var(--wash);
-}
-.site-up svg { width: 12px; height: 12px; flex: none; }
-@media (max-width: 560px) {
-  .site-up { padding: 3px 8px 3px 6px; font-size: 0.72rem; gap: 4px; }
-}
-</style></head>
+  <link rel="preload" href="../../../../../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../assets/css/course-notes.css?v=d17513d3">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <a class="site-up" href="../../../../../index.html"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Saydanzad Group</span></a>
-  <a class="brand" href="../../index.html">
+  <a class="brand" href="../../../../../index.html">
     <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M9 6.5V25.5M9 6.5H24M9 25.5H24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 16Q10.5 9.5 15.5 16T25.5 16" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
-    <span>Mathematical Methods in the Physical Sciences</span>
+    <span>Saydanzad Group</span>
   </a>
   <nav class="top-nav" aria-label="Primary">
-    <a href="../../index.html">Home</a>
-    <a href="../../toc.html">Contents</a>
-    <a href="../../projects.html">Projects</a>
+    <a href="../../../../../index.html">Home</a>
+    <a href="../../../../../research.html">Research</a>
+    <a href="../../../../../courses.html" aria-current="page">Courses</a>
+    <a href="../../../../../group.html">Group</a>
+    <a href="../../../../../publications.html">Publications</a>
+    <a href="../../../../../cv.html">CV</a>
   </nav>
 </header>
+<nav class="course-toolbar" aria-label="Course navigation"><a class="course-back" href="../../../../../courses/math-methods/index.html">&larr; Mathematical Methods</a></nav>
 <main class="layout" id="main">
   <aside class="sidebar">
   <div class="sidebar-inner">
-    <p class="sidebar-kicker">Chapter 8</p>
-    <h2>Ordinary Differential Equations</h2>
+    <h2>In this chapter</h2>
     <nav class="chapter-toc" aria-label="Chapter contents">
       <a class="toc-level-2" href="#sec-8-introduction-and-general-form"><span>8.1 Introduction and General Form</span></a>
 <a class="toc-level-2" href="#sec-8-classification-of-odes"><span>8.2 Classification of ODEs</span></a>
@@ -158,7 +144,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.1">(8.1)</span></div>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Second-order ordinary differential equation</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Second-order ordinary differential equation</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -203,7 +189,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.2">(8.2)</span></div></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Basic Terminology for ODEs</span></header><ul><li><p><strong>Order of an ODE:</strong> The <strong>order</strong> of a differential equation is the highest derivative that appears in the equation.</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Basic Terminology for ODEs</span></header><ul><li><p><strong>Order of an ODE:</strong> The <strong>order</strong> of a differential equation is the highest derivative that appears in the equation.</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -349,7 +335,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.5">(8.5)</span></div></li></ul></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Order and degree</span></header><p>The equation</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Order and degree</span></header><p>The equation</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -409,12 +395,12 @@
 <p>has order 2, because its highest derivative is <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
 </math></span>, and degree 3, because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
 </math></span> appears cubed. The degree is not always defined: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sin</mi>
@@ -423,7 +409,7 @@
     <mo data-mjx-texclass="OPEN" form="prefix" lspace="0em" rspace="0em" stretchy="false">(</mo>
     <msup>
       <mi>y</mi>
-      <mo data-mjx-alternate="1">″</mo>
+      <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
     </msup>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
@@ -434,7 +420,7 @@
 </math></span> has order 2 but no degree, because it is not a polynomial in <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
 </math></span>.</p></section>
 <p>The solution of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
@@ -461,7 +447,7 @@
   </mstyle>
   <mi>d</mi>
   <mi>x</mi>
-</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <mn>2</mn>
@@ -484,7 +470,7 @@
   </msup>
   <mo>+</mo>
   <mi>C</mi>
-</math></span>. The constant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. The constant <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>C</mi>
 </math></span> is not a detail. The equation fixes only the slope of the curve at every point, and every curve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
@@ -498,10 +484,10 @@
 </math></span> has that slope everywhere (Figure <a class="xref" href="../chapter-08/index.html#chapter-08-fig-1">8.1</a>): one equation has a whole family of solutions. A first-order equation leaves one free constant, and one more fact, such as the value of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
 </math></span> at one point, picks one curve of the family.</p>
-<figure id="chapter-08-fig-1" class="figure"><img src="assets/img/ch08_fig01_slope_parabolas.png" class="diagram" alt="The equation y&amp;#x27; = 2x fixes only the slope at each point (the short grey segments: flat on the y axis, steeper further out). Every parabola y = x^2 + C follows the segments everywhere: one equation, a family of solutions." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 8.1. The equation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-08-fig-1" class="figure"><img src="assets/img/ch08_fig01_slope_parabolas.png" class="diagram" alt="The equation y&#x27; = 2x fixes only the slope at each point (the short grey segments: flat on the y axis, steeper further out). Every parabola y = x^2 + C follows the segments everywhere: one equation, a family of solutions." loading="lazy" style="--figure-width: 55%;"><figcaption>Figure 8.1. The equation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>2</mn>
@@ -582,7 +568,7 @@
         </msup>
         <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mn>1</mn>
@@ -595,7 +581,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <msub>
@@ -635,7 +621,7 @@
 </math></span> are known functions of the independent variable <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span>.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Linear ODE, by its operator</span></header><p>Collect the left side into one operator, which takes in a function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Linear ODE, by its operator</span></header><p>Collect the left side into one operator, which takes in a function <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
 </math></span> and gives out a new function,</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -667,7 +653,7 @@
         </msup>
         <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mn>1</mn>
@@ -680,7 +666,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <msub>
@@ -748,7 +734,7 @@
           <mn>1</mn>
         </msub>
         <mo stretchy="false">]</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>b</mi>
         <mstyle scriptlevel="0">
           <mspace width="0.167em" />
@@ -818,7 +804,7 @@
   </mstyle>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span>, or <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>sin</mi>
@@ -841,13 +827,13 @@
       <mtd style="text-align: left">
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mn>3</mn>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mn>2</mn>
@@ -873,7 +859,7 @@
       <mtd style="text-align: left">
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>y</mi>
@@ -882,7 +868,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mn>0.</mn>
@@ -898,7 +884,7 @@
   <mo>=</mo>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>y</mi>
@@ -907,9 +893,9 @@
   </mstyle>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
-</math></span>, the product term of a combination gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, the product term of a combination gives <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mi>a</mi>
   <msub>
@@ -928,14 +914,14 @@
   <msubsup>
     <mi>y</mi>
     <mn>1</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mo>+</mo>
   <mi>b</mi>
   <msubsup>
     <mi>y</mi>
     <mn>2</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mo stretchy="false">)</mo>
   <mo>=</mo>
@@ -950,7 +936,7 @@
   <msubsup>
     <mi>y</mi>
     <mn>1</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mo>+</mo>
   <mi>a</mi>
@@ -966,7 +952,7 @@
   <msubsup>
     <mi>y</mi>
     <mn>2</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mo>+</mo>
   <msub>
@@ -976,10 +962,10 @@
   <msubsup>
     <mi>y</mi>
     <mn>1</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <msup>
     <mi>b</mi>
     <mn>2</mn>
@@ -991,9 +977,9 @@
   <msubsup>
     <mi>y</mi>
     <mn>2</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
-</math></span>, not <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, not <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <mstyle scriptlevel="0">
     <mspace width="0.167em" />
@@ -1005,7 +991,7 @@
   <msubsup>
     <mi>y</mi>
     <mn>1</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mo>+</mo>
   <mi>b</mi>
@@ -1019,7 +1005,7 @@
   <msubsup>
     <mi>y</mi>
     <mn>2</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
 </math></span>: <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>N</mi>
@@ -1044,7 +1030,7 @@
 </math></span> both solve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>y</mi>
@@ -1053,7 +1039,7 @@
   </mstyle>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
@@ -1099,14 +1085,14 @@
 </math></span> solve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>y</mi>
   <mo>=</mo>
   <mn>0</mn>
 </math></span>, and so does their sum.</p></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">A common mistake</span></header><p>Only <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">A common mistake</span></header><p>Only <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
 </math></span> and its derivatives decide whether an equation is linear. Functions of <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
@@ -1117,7 +1103,7 @@
   </msup>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>sin</mi>
@@ -1141,7 +1127,7 @@
 </math></span> is linear, while <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>y</mi>
@@ -1150,7 +1136,7 @@
   </mstyle>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
@@ -1190,7 +1176,7 @@
     <mi>y</mi>
     <mn>2</mn>
   </msub>
-</math></span> is also a solution, since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> is also a solution, since <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
   <mo stretchy="false">[</mo>
   <msub>
@@ -1223,7 +1209,7 @@
     <mn>1</mn>
   </msub>
   <mo stretchy="false">]</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <msub>
     <mi>C</mi>
     <mn>2</mn>
@@ -1237,7 +1223,7 @@
   <mo stretchy="false">]</mo>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>. (For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. (For <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
   <mo stretchy="false">[</mo>
   <mi>y</mi>
@@ -1314,7 +1300,7 @@
         </msup>
         <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mn>0</mn>
@@ -1395,7 +1381,7 @@
         </msup>
         <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mn>0</mn>
@@ -1438,7 +1424,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <msub>
                   <mi>y</mi>
                   <mi>p</mi>
@@ -1470,7 +1456,7 @@
   <mo stretchy="false">[</mo>
   <mi>y</mi>
   <mo stretchy="false">]</mo>
-</math></span>; then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>; then <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>L</mi>
   <mo stretchy="false">[</mo>
   <msub>
@@ -1491,7 +1477,7 @@
     <mi>h</mi>
   </msub>
   <mo stretchy="false">]</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mi>L</mi>
   <mo stretchy="false">[</mo>
   <msub>
@@ -1505,7 +1491,7 @@
   <mi>f</mi>
   <mo>=</mo>
   <mi>f</mi>
-</math></span>. Conversely, any two solutions of the full equation differ by a solution of the homogeneous one, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. Conversely, any two solutions of the full equation differ by a solution of the homogeneous one, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>y</mi>
     <mi>h</mi>
@@ -1561,7 +1547,7 @@
         </msup>
         <mo>+</mo>
         <mo>⋯</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <msub>
           <mi>a</mi>
           <mn>1</mn>
@@ -1571,7 +1557,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <msub>
@@ -1736,7 +1722,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.17">(8.17)</span></div>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Solve the differential equation</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Solve the differential equation</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -2005,7 +1991,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.23">(8.23)</span></div>
 <p>confirming that the solution satisfies the ODE.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Solve the differential equation</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Solve the differential equation</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -2427,7 +2413,7 @@
   </mstyle>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>2</mn>
@@ -2440,7 +2426,7 @@
   <mn>2</mn>
   <mi>x</mi>
 </math></span>.</p>
-<div class="centered"><figure id="chapter-08-fig-2" class="figure"><img src="assets/img/ch08_fig02_family_of_lines.png" class="diagram" alt="The solutions y = ax - 1 of x\,y&amp;#x27; = y + 1 (grey) all pass through (0,-1). The condition y(1) = 1 picks the one line through (1,1): y = 2x - 1." loading="lazy" style="--figure-width: 50%;"><figcaption>Figure 8.2. The solutions <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-08-fig-2" class="figure"><img src="assets/img/ch08_fig02_family_of_lines.png" class="diagram" alt="The solutions y = ax - 1 of x y&#x27; = y + 1 (grey) all pass through (0,-1). The condition y(1) = 1 picks the one line through (1,1): y = 2x - 1." loading="lazy" style="--figure-width: 50%;"><figcaption>Figure 8.2. The solutions <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <mi>a</mi>
@@ -2454,7 +2440,7 @@
   </mstyle>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mi>y</mi>
@@ -2532,7 +2518,7 @@
 </math></span>: the constant multiplies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
 </math></span>.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Solve the differential equation</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Solve the differential equation</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
@@ -2679,7 +2665,7 @@
 <p><strong>Step 2. Monotonicity and physical interpretation.</strong> Since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <msqrt>
@@ -2713,7 +2699,7 @@
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.36">(8.36)</span></div>
 <p>The figure below shows the slope field and the increasing sine segments that satisfy this condition.</p>
-<div class="centered"><figure id="chapter-08-fig-3" class="figure"><img src="assets/img/Fig8_1.jpeg" alt="The slope field with the increasing segments of the sine curve, which are the parts that satisfy (x+) 0." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 8.3. The slope field with the increasing segments of the sine curve, which are the parts that satisfy <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<div class="centered"><figure id="chapter-08-fig-3" class="figure"><img src="assets/img/ch08_fig_slope_field.png" class="diagram" alt="The slope field with the increasing segments of the sine curve, which are the parts that satisfy cos (x+α)≥ 0." loading="lazy" style="--figure-width: 80%;"><figcaption>Figure 8.3. The slope field with the increasing segments of the sine curve, which are the parts that satisfy <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>cos</mi>
   <mo data-mjx-texclass="NONE" lspace="0em" rspace="0em">⁡</mo>
   <mrow>
@@ -2764,7 +2750,7 @@
 <p>are valid constant solutions since <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
@@ -2814,7 +2800,7 @@
 </math></span>. Because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>≥</mo>
   <mn>0</mn>
@@ -3153,7 +3139,7 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <msqrt>
@@ -3174,7 +3160,7 @@
 </math></span> correspond to the flat portions of the slope field where <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
@@ -3414,13 +3400,13 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.46">(8.46)</span></div></li></ol>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Solve the first-order linear ODE</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Solve the first-order linear ODE</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mn>2</mn>
@@ -3456,7 +3442,7 @@
       <mtd>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>P</mi>
@@ -3802,7 +3788,7 @@
       <mtd>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -3834,7 +3820,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mn>2</mn>
@@ -3861,7 +3847,7 @@
           </mrow>
         </msup>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mn>2</mn>
         <mo stretchy="false">(</mo>
         <msup>
@@ -3905,7 +3891,7 @@
       <mtd>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>P</mi>
@@ -3968,7 +3954,7 @@
         </msup>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>P</mi>
@@ -4034,7 +4020,7 @@
         </msup>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>.</mo>
       </mtd>
@@ -4051,7 +4037,7 @@
   </msup>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mstyle displaystyle="true" scriptlevel="0">
@@ -4069,7 +4055,7 @@
   </mstyle>
   <msup>
     <mi>z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span>. Substitute this into the previous equation:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -4088,7 +4074,7 @@
         </mstyle>
         <msup>
           <mi>z</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>P</mi>
@@ -4119,7 +4105,7 @@
       <mtd>
         <msup>
           <mi>z</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mo stretchy="false">(</mo>
@@ -4164,7 +4150,7 @@
           </mstyle>
           <msup>
             <mi>z</mi>
-            <mo data-mjx-alternate="1">′</mo>
+            <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
           </msup>
           <mo>+</mo>
           <mo stretchy="false">(</mo>
@@ -4243,13 +4229,13 @@
     </mrow>
   </msup>
 </math></span>, we convert a nonlinear equation into a solvable linear form. This transformation frequently appears in problems involving population dynamics, exponential growth and decay, and fluid motion.</p></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Reduce to linear form and solve</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Reduce to linear form and solve</span></header><div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
       <mtd>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>y</mi>
@@ -4309,7 +4295,7 @@
         </msup>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <msup>
@@ -4354,7 +4340,7 @@
 </math></span>. Then <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mstyle displaystyle="false" scriptlevel="0">
@@ -4376,7 +4362,7 @@
   </msup>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
@@ -4392,13 +4378,13 @@
   </msup>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>3</mn>
   <msup>
     <mi>z</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
 </math></span>. Substitute:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -4408,7 +4394,7 @@
         <mn>3</mn>
         <msup>
           <mi>z</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>z</mi>
@@ -4423,7 +4409,7 @@
         </mstyle>
         <msup>
           <mi>z</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mstyle displaystyle="false" scriptlevel="0">
@@ -4453,7 +4439,7 @@
       <mtd>
         <msup>
           <mi>z</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>p</mi>
@@ -4666,7 +4652,7 @@
         <mo>−</mo>
         <mn>3</mn>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>C</mi>
         <mrow data-mjx-texclass="ORD">
           <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">]</mo>
@@ -4858,7 +4844,7 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
 </math></span>.</p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Exact Differential Equation</span></header><p>The first–order differential equation</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Exact Differential Equation</span></header><p>The first–order differential equation</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -5084,7 +5070,7 @@
   <mi>N</mi>
 </math></span> have continuous partial derivatives.</p></section>
 <p><strong>Solution Procedure:</strong></p>
-<ol><li><p>Check whether <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<ol><li><p>Check whether <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mstyle displaystyle="true" scriptlevel="0">
     <mfrac>
       <mrow>
@@ -5110,7 +5096,7 @@
       </mrow>
     </mfrac>
   </mstyle>
-</math></span>. If true, the equation is exact.</p></li><li><p>Integrate <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>. If true, the equation is exact.</p></li><li><p>Integrate <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>M</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -5264,7 +5250,7 @@
         <mo>+</mo>
         <msup>
           <mi>F</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>y</mi>
@@ -5322,7 +5308,7 @@
         <mo>+</mo>
         <msup>
           <mi>F</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>y</mi>
@@ -5335,7 +5321,7 @@
 <p>From this, we can solve for <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>F</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">(</mo>
   <mi>y</mi>
@@ -5347,7 +5333,7 @@
       <mtd>
         <msup>
           <mi>F</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>y</mi>
@@ -5359,7 +5345,7 @@
         <mo>,</mo>
         <mi>y</mi>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+        <mo>−</mo>
         <mfrac>
           <mi>∂</mi>
           <mrow>
@@ -5438,7 +5424,7 @@
 </math><span class="eqn-number" id="mjx-eqn:8.81">(8.81)</span></div></li><li><p>Integrate <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>F</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">(</mo>
   <mi>y</mi>
@@ -5458,7 +5444,7 @@
   <mo>=</mo>
   <mi>C</mi>
 </math></span>.</p></li></ol>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Solving an Exact Differential Equation</span></header><p>Solve</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Solving an Exact Differential Equation</span></header><p>Solve</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -5695,7 +5681,7 @@
         <mo>+</mo>
         <msup>
           <mi>F</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>y</mi>
@@ -5727,7 +5713,7 @@
 </math></span>, which implies <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>F</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">(</mo>
   <mi>y</mi>
@@ -6174,7 +6160,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.94">(8.94)</span></div>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Integrating factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Integrating factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>μ</mi>
   <mo>=</mo>
   <mi>μ</mi>
@@ -6353,7 +6339,7 @@
             <mo>+</mo>
             <mn>1</mn>
             <mo stretchy="false">)</mo>
-            <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+            <mo>−</mo>
             <mn>1</mn>
           </mrow>
           <mi>x</mi>
@@ -6806,7 +6792,7 @@
         <mo>+</mo>
         <msup>
           <mi>F</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>y</mi>
@@ -6842,7 +6828,7 @@
         </mstyle>
         <msup>
           <mi>F</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>y</mi>
@@ -6903,7 +6889,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.106">(8.106)</span></div></section>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Integrating factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Integrating factor <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>μ</mi>
   <mo>=</mo>
   <mi>μ</mi>
@@ -7380,7 +7366,7 @@
         <mo>+</mo>
         <msup>
           <mi>F</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>y</mi>
@@ -7422,7 +7408,7 @@
         </mstyle>
         <msup>
           <mi>F</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mi>y</mi>
@@ -7522,7 +7508,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <msub>
@@ -7537,7 +7523,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <msub>
@@ -7624,7 +7610,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>b</mi>
@@ -7633,7 +7619,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>c</mi>
@@ -7685,7 +7671,7 @@
 </math></span>).</p>
 <h3 id="sec-8-homogeneous-equations-with-constant-coefficients"><span class="sec-number">8.4.1</span>Homogeneous Equations with Constant Coefficients</h3>
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=Tml3f5Fv7dc&amp;t=1096s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 22, Part 5: The Exponential Guess (18:16)</span></a></p>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Homogeneous Linear ODE (Second Order)</span></header><p>A second–order <strong>homogeneous linear differential equation with constant coefficients</strong> has the form</p>
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Homogeneous Linear ODE (Second Order)</span></header><p>A second–order <strong>homogeneous linear differential equation with constant coefficients</strong> has the form</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -7696,7 +7682,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>b</mi>
@@ -7705,7 +7691,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>c</mi>
@@ -7737,7 +7723,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.120">(8.120)</span></div></section>
-<section class="callout theorem"><header><span class="callout-kind">Theorem</span><span class="callout-title">General Solution of a Constant–Coefficient ODE</span></header><p>Consider the homogeneous linear differential equation</p>
+<section class="callout theorem"><header><span class="callout-kind">Theorem</span> <span class="callout-title">General Solution of a Constant–Coefficient ODE</span></header><p>Consider the homogeneous linear differential equation</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -7748,7 +7734,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>b</mi>
@@ -7757,7 +7743,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>c</mi>
@@ -8095,7 +8081,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.124">(8.124)</span></div></section>
-<section class="callout remark"><header><span class="callout-kind">Remark</span><span class="callout-title">Why two solutions</span></header><p>A second-order law, such as Newton's, needs two starting facts: the starting position and the starting velocity. The general solution must therefore carry two free constants, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout remark"><header><span class="callout-kind">Remark</span> <span class="callout-title">Why two solutions</span></header><p>A second-order law, such as Newton's, needs two starting facts: the starting position and the starting velocity. The general solution must therefore carry two free constants, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <msub>
@@ -8148,7 +8134,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>b</mi>
@@ -8157,7 +8143,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>c</mi>
@@ -8197,7 +8183,7 @@
       <mtd>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mi>r</mi>
@@ -8214,7 +8200,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>=</mo>
         <msup>
@@ -8252,7 +8238,7 @@
           </mrow>
         </msup>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>b</mi>
         <mo stretchy="false">(</mo>
         <mi>r</mi>
@@ -8264,7 +8250,7 @@
           </mrow>
         </msup>
         <mo stretchy="false">)</mo>
-        <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+        <mo>+</mo>
         <mi>c</mi>
         <mo stretchy="false">(</mo>
         <msup>
@@ -8685,12 +8671,12 @@
         <msubsup>
           <mi>y</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msubsup>
         <mo>=</mo>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <msup>
           <mi>e</mi>
@@ -8716,12 +8702,12 @@
         <msubsup>
           <mi>y</mi>
           <mn>2</mn>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msubsup>
         <mo>=</mo>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <msup>
           <mi>e</mi>
@@ -8735,7 +8721,7 @@
         <mi>r</mi>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <msup>
           <mi>e</mi>
@@ -8771,13 +8757,13 @@
   <msubsup>
     <mi>y</mi>
     <mn>2</mn>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mo>,</mo>
   <msubsup>
     <mi>y</mi>
     <mn>2</mn>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msubsup>
 </math></span> into the ODE:</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
@@ -8790,14 +8776,14 @@
         </mrow>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mn>2</mn>
         <mi>r</mi>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <msup>
@@ -8822,7 +8808,7 @@
         </mrow>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>r</mi>
@@ -8872,12 +8858,12 @@
 </math></span> and group terms by <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>,</mo>
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>,</mo>
   <mi>v</mi>
@@ -8889,7 +8875,7 @@
         <mi>a</mi>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mo stretchy="false">(</mo>
@@ -8901,7 +8887,7 @@
         <mo stretchy="false">)</mo>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mo stretchy="false">(</mo>
@@ -9008,7 +8994,7 @@
         </mstyle>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mn>0</mn>
@@ -9021,7 +9007,7 @@
         </mstyle>
         <msup>
           <mi>v</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>=</mo>
         <mn>0</mn>
@@ -9329,7 +9315,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.143">(8.143)</span></div>
-<p>The same result comes from the two complex solutions directly: by Euler's formula, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The same result comes from the two complex solutions directly: by Euler's formula, <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -9423,7 +9409,7 @@
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span>, and the choice <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, and the choice <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>c</mi>
     <mn>1</mn>
@@ -9513,7 +9499,7 @@
 </math></span> in the repeated-root case is precisely the condition <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>p</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">(</mo>
   <mi>r</mi>
@@ -9539,7 +9525,7 @@
 </math></span>. This is why the reduction–of–order equation collapses to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>v</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>=</mo>
   <mn>0</mn>
@@ -9613,13 +9599,13 @@
 </math></span>. For example, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mn>2</mn>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mn>5</mn>
@@ -9652,7 +9638,7 @@
   <mn>2</mn>
   <mo>=</mo>
   <mn>2</mn>
-</math></span>, and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <msup>
@@ -9693,18 +9679,18 @@
   <mrow data-mjx-texclass="ORD">
     <mo minsize="1.2em" maxsize="1.2em" stretchy="true" lspace="0em" rspace="0em">)</mo>
   </mrow>
-</math></span>.</p></li></ul></section>
+</math></span></span>.</p></li></ul></section>
 <p>For a block on a spring with a damper, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>b</mi>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>c</mi>
@@ -9773,16 +9759,16 @@
     </mrow>
   </msup>
 </math></span>. A car's shock absorbers are tuned close to critical damping.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Two starting facts fix the two constants</span></header><p>Solve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Two starting facts fix the two constants</span></header><p>Solve <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>−</mo>
   <mn>3</mn>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mn>2</mn>
@@ -9799,7 +9785,7 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">(</mo>
   <mn>0</mn>
@@ -9808,7 +9794,7 @@
   <mn>1</mn>
 </math></span>.</p>
 <p class="solution-head">Solution.</p>
-<p>The characteristic equation <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>The characteristic equation <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>r</mi>
     <mn>2</mn>
@@ -9831,7 +9817,7 @@
   <mo stretchy="false">)</mo>
   <mo>=</mo>
   <mn>0</mn>
-</math></span> has the roots <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> has the roots <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>1</mn>
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
@@ -9891,7 +9877,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo stretchy="false">(</mo>
         <mn>0</mn>
@@ -9984,7 +9970,7 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo stretchy="false">(</mo>
   <mn>0</mn>
@@ -10011,7 +9997,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">″</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>b</mi>
@@ -10020,7 +10006,7 @@
         </mstyle>
         <msup>
           <mi>y</mi>
-          <mo data-mjx-alternate="1">′</mo>
+          <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
         </msup>
         <mo>+</mo>
         <mi>c</mi>
@@ -10065,7 +10051,7 @@
                 <mo stretchy="false">(</mo>
                 <mi>x</mi>
                 <mo stretchy="false">)</mo>
-                <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+                <mo>+</mo>
                 <msub>
                   <mi>y</mi>
                   <mi>p</mi>
@@ -10095,13 +10081,13 @@
   <mi>a</mi>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>b</mi>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>c</mi>
@@ -10122,7 +10108,7 @@
   <mi>x</mi>
   <mo stretchy="false">)</mo>
 </math></span>.</p></li></ul></section>
-<section class="callout definition"><header><span class="callout-kind">Definition</span><span class="callout-title">Method of Undetermined Coefficients</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout definition"><header><span class="callout-kind">Definition</span> <span class="callout-title">Method of Undetermined Coefficients</span></header><p>If <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -10331,16 +10317,16 @@
 </math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>θ</mi>
 </math></span>.</p>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">The rule, and the warning</span></header><p>Take <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">The rule, and the warning</span></header><p>Take <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>−</mo>
   <mn>3</mn>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mn>2</mn>
@@ -10442,7 +10428,7 @@
   <mi>A</mi>
   <mo>=</mo>
   <mn>1</mn>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <msub>
@@ -10475,7 +10461,7 @@
       <mi>x</mi>
     </mrow>
   </msup>
-</math></span>.</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</p></li><li><p><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>f</mi>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
@@ -10498,7 +10484,7 @@
       <mi>x</mi>
     </mrow>
   </msup>
-</math></span> gives <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> gives <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <mn>1</mn>
   <mo>−</mo>
@@ -10528,7 +10514,7 @@
       <mi>x</mi>
     </mrow>
   </msup>
-</math></span>, because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, because <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>e</mi>
     <mrow data-mjx-texclass="ORD">
@@ -10561,7 +10547,7 @@
   <msubsup>
     <mi>y</mi>
     <mi>p</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msubsup>
   <mo>=</mo>
   <mi>A</mi>
@@ -10580,7 +10566,7 @@
   <msubsup>
     <mi>y</mi>
     <mi>p</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msubsup>
   <mo>=</mo>
   <mi>A</mi>
@@ -10595,7 +10581,7 @@
       <mi>x</mi>
     </mrow>
   </msup>
-</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mstyle scriptlevel="0">
     <mspace width="0.167em" />
@@ -10614,14 +10600,14 @@
   <mo>+</mo>
   <mn>2</mn>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">−</mo>
+  <mo>−</mo>
   <mn>3</mn>
   <mo stretchy="false">(</mo>
   <mi>x</mi>
   <mo>+</mo>
   <mn>1</mn>
   <mo stretchy="false">)</mo>
-  <mo form="prefix" lspace="0em" rspace="0em">+</mo>
+  <mo>+</mo>
   <mn>2</mn>
   <mi>x</mi>
   <mrow data-mjx-texclass="ORD">
@@ -10646,7 +10632,7 @@
       <mi>x</mi>
     </mrow>
   </msup>
-</math></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo>=</mo>
   <mo form="prefix" lspace="0em" rspace="0em">−</mo>
@@ -10670,7 +10656,7 @@
   </msup>
 </math></span>.</p></li></ul></section>
 <h3 id="sec-8-example-forced-and-damped-harmonic-oscillator"><span class="sec-number">8.4.3</span>Example: Forced and Damped Harmonic Oscillator</h3>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Forced and Damped Harmonic Oscillator (dot notation)</span></header><p>Consider the driven, damped oscillator</p>
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Forced and Damped Harmonic Oscillator (dot notation)</span></header><p>Consider the driven, damped oscillator</p>
 <div class="math-block math-block--numbered"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
   <mtable displaystyle="true">
     <mtr>
@@ -11159,7 +11145,7 @@
     <mi>x</mi>
     <mn>0</mn>
   </msub>
-</math></span> and <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span> and <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover>
@@ -11189,7 +11175,7 @@
   </msub>
   <mo>=</mo>
   <mn>0</mn>
-</math></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, so <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>C</mi>
     <mn>2</mn>
@@ -12561,7 +12547,7 @@
     </mtr>
   </mtable>
 </math><span class="eqn-number" id="mjx-eqn:8.174">(8.174)</span></div>
-<p>More precisely, minimising the denominator <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<p>More precisely, minimising the denominator <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mo stretchy="false">(</mo>
   <msubsup>
     <mi>ω</mi>
@@ -12586,7 +12572,7 @@
     <mo stretchy="false">)</mo>
     <mn>2</mn>
   </msup>
-</math></span> gives the peak at <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> gives the peak at <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ω</mi>
     <mrow data-mjx-texclass="ORD">
@@ -12607,7 +12593,7 @@
       <mn>2</mn>
     </msup>
   </msqrt>
-</math></span>, which reduces to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>, which reduces to <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mi>ω</mi>
     <mn>0</mn>
@@ -12708,7 +12694,7 @@
   <mi>t</mi>
   <mo stretchy="false">)</mo>
 </math></span> remains.</p></section>
-<figure id="chapter-08-fig-6" class="figure"><img src="assets/img/ch08_fig05_resonance.png" class="diagram" alt="Left: the steady amplitude A() for three dampings. The peak sits near the natural frequency 0, and the weaker the damping, the taller and sharper it is: resonance. Right: the phase = - goes from 0 (a slow push is followed in step) through -/2 at resonance to - (a fast push finds the block moving the other way)." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 8.6. Left: the steady amplitude <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<figure id="chapter-08-fig-6" class="figure"><img src="assets/img/ch08_fig05_resonance.png" class="diagram" alt="Left: the steady amplitude A(ω) for three dampings. The peak sits near the natural frequency ω0, and the weaker the damping, the taller and sharper it is: resonance. Right: the phase θ = -φ goes from 0 (a slow push is followed in step) through -π/2 at resonance to -π (a fast push finds the block moving the other way)." loading="lazy" style="--figure-width: 95%;"><figcaption>Figure 8.6. Left: the steady amplitude <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>A</mi>
   <mo stretchy="false">(</mo>
   <mi>ω</mi>
@@ -12849,7 +12835,7 @@
   <mi>k</mi>
   <mi>y</mi>
 </math></span> describes radioactive decay, population growth, cooling, and the charging of a capacitor — the separable equations of this chapter.</p></li><li><p><strong>Chemical kinetics and mixing.</strong> Reaction rates and concentration in a stirred tank are first-order linear ODEs solved by the integrating factor.</p></li><li><p><strong>The starting point for everything later.</strong> Series solutions (Chapter 9) handle ODEs with variable coefficients that these elementary methods cannot; partial differential equations (Chapter 10) are solved by separating them into ordinary ones.</p></li></ul>
-<section class="callout example"><header><span class="callout-kind">Example</span><span class="callout-title">Why the middle-height buildings fell in Mexico City, 1985</span></header><p>In the earthquake of 19 September 1985, the buildings of Mexico City that collapsed were mostly between six and fifteen floors, while many lower and taller buildings beside them stood. The soft clay of the old lake bed under the city shook back and forth with a period of about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+<section class="callout example"><header><span class="callout-kind">Example</span> <span class="callout-title">Why the middle-height buildings fell in Mexico City, 1985</span></header><p>In the earthquake of 19 September 1985, the buildings of Mexico City that collapsed were mostly between six and fifteen floors, while many lower and taller buildings beside them stood. The soft clay of the old lake bed under the city shook back and forth with a period of about <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mstyle scriptlevel="0">
     <mspace width="0.167em" />
@@ -12972,7 +12958,7 @@
   </msub>
 </math></span>, while the columns and the friction act only on the bending <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>x</mi>
-</math></span>, so Newton's law reads <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span>, so Newton's law reads <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>m</mi>
   <mo stretchy="false">(</mo>
   <mrow data-mjx-texclass="ORD">
@@ -13004,7 +12990,7 @@
       <mo>˙</mo>
     </mover>
   </mrow>
-</math></span>; with <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>; with <span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msub>
     <mrow data-mjx-texclass="ORD">
       <mover>
@@ -13032,7 +13018,7 @@
     <mi>t</mi>
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
-</math></span> the ground's term moves to the right side as the push. Write the damping as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span> the ground's term moves to the right side as the push. Write the damping as <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>γ</mi>
   <mo>=</mo>
   <mi>ζ</mi>
@@ -13142,7 +13128,7 @@
   </mstyle>
   <mtext>s</mtext>
 </math></span>: they were driven at resonance.</p>
-<div class="centered"><figure id="chapter-08-fig-7" class="figure"><img src="assets/img/ch08_fig06_buildings.png" class="diagram" alt="The steady sway of a building, divided by the ground&#x27;s motion, against the building&#x27;s natural period, for ground shaking with period 2\,s and 5\% damping. The peak sits at 2\,s." loading="lazy" style="--figure-width: 70%;"><figcaption>Figure 8.7. The steady sway of a building, divided by the ground's motion, against the building's natural period,
+<div class="centered"><figure id="chapter-08-fig-7" class="figure"><img src="assets/img/ch08_fig06_buildings.png" class="diagram" alt="The steady sway of a building, divided by the ground&#x27;s motion, against the building&#x27;s natural period, for ground shaking with period 2 s and 5% damping. The peak sits at 2 s." loading="lazy" style="--figure-width: 70%;"><figcaption>Figure 8.7. The steady sway of a building, divided by the ground's motion, against the building's natural period,
 		for ground shaking with period <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mn>2</mn>
   <mstyle scriptlevel="0">
@@ -13235,7 +13221,7 @@
 </math></span>.</td></tr><tr><td>Linear (1st order)</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>P</mi>
@@ -13266,7 +13252,7 @@
 </math></span>.</td></tr><tr><td>Bernoulli</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>P</mi>
@@ -13377,13 +13363,13 @@
   <mi>a</mi>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>b</mi>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>c</mi>
@@ -13413,7 +13399,7 @@
     <mi>r</mi>
     <mn>2</mn>
   </msub>
-</math></span></td><td></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <msub>
@@ -13445,7 +13431,7 @@
       <mi>x</mi>
     </mrow>
   </msup>
-</math></span>.</td></tr><tr><td>  repeated root <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</td></tr><tr><td>  repeated root <span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>r</mi>
 </math></span></td><td></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
@@ -13474,7 +13460,7 @@
   <mo>±</mo>
   <mi>i</mi>
   <mi>β</mi>
-</math></span></td><td></td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></td><td></td><td><span class="math-inline math-inline--long"><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>y</mi>
   <mo>=</mo>
   <msup>
@@ -13511,17 +13497,17 @@
     <mo data-mjx-texclass="CLOSE" form="postfix" lspace="0em" rspace="0em" stretchy="false">)</mo>
   </mrow>
   <mo stretchy="false">)</mo>
-</math></span>.</td></tr><tr><td>Nonhomogeneous (2nd)</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
+</math></span></span>.</td></tr><tr><td>Nonhomogeneous (2nd)</td><td><span class="math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML">
   <mi>a</mi>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">″</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">″</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>b</mi>
   <msup>
     <mi>y</mi>
-    <mo data-mjx-alternate="1">′</mo>
+    <mpadded voffset="-0.6em" height="0.35em" depth="0em"><mo lspace="0em" rspace="0em" style="font-size:1.4em">′</mo></mpadded>
   </msup>
   <mo>+</mo>
   <mi>c</mi>
@@ -13572,15 +13558,29 @@
 <p class="lecture-video"><a href="https://www.youtube.com/watch?v=Tml3f5Fv7dc&amp;t=0s" target="_blank" rel="noopener"><span class="lecture-video-play" aria-hidden="true"></span><span class="lecture-video-tag">Video</span> <span>Lecture 22: Why Mexico City's Buildings Fell - Ordinary Differential Equations (full lecture)</span></a></p>
     <nav class="chapter-nav" aria-label="Chapter navigation">
       <a href="../chapter-07/index.html">Previous: Fourier Series and Transforms</a>
-      <a href="../../toc.html">Contents</a>
+      <a href="../../../../../courses/math-methods/index.html#course-contents">All chapters</a>
       <a href="../chapter-09/index.html">Next: Series Solutions of Ordinary Differential Equations (Chapter 12)</a>
     </nav>
   </article>
 </main>
 <footer class="site-footer">
-  <div class="site-footer-inner">
-    <p>&copy; 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <p class="footer-name">Erfan Saydanzad</p>
+      <p class="footer-org">Kennesaw State University · Department of Physics</p>
+      <p class="footer-address">Crawford Laboratory (Bldg. 846), Room 127 · Marietta Campus · Kennesaw State University, 1100 South Marietta Pkwy, Marietta, GA 30060</p>
+    </div>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="mailto:esaydanz@kennesaw.edu" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6.5h18v11H3z"/><path d="m3 7 9 6.5L21 7"/></svg><span>esaydanz@kennesaw.edu</span></a>
+      <a href="https://scholar.google.com/citations?user=4B5xKk0AAAAJ&amp;hl=en" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 1.5 9 12 15l10.5-6z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg><span>Google Scholar</span></a>
+      <a href="https://orcid.org/0000-0002-1472-5593" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.2"/><path d="M9 9.5v7"/><circle cx="9" cy="7" r=".9" fill="currentColor" stroke="none"/><path d="M12.8 16.5v-7h2.4a3.5 3.5 0 0 1 0 7z"/></svg><span>ORCID 0000-0002-1472-5593</span></a>
+      <a href="https://www.linkedin.com/in/erfan-saydanzad-1b6293b8/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4z"/><path d="M8 10.5v6"/><path d="M12 16.5v-3.2a1.8 1.8 0 0 1 3.6 0v3.2"/><circle cx="8" cy="7.6" r=".9" fill="currentColor" stroke="none"/></svg><span>LinkedIn</span></a>
+      <a href="https://facultyweb.kennesaw.edu/esaydanz/" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18-2.5-2.7-2.5-15.3 0-18z"/></svg><span>KSU faculty page</span></a>
+      <a href="https://www.youtube.com/@erfanSaydanzad" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.2 9.2 5 2.8-5 2.8z" fill="currentColor"/></svg><span>YouTube</span></a>
+    </nav>
   </div>
+  <p class="footer-legal">© 2026 Erfan Saydanzad. All rights reserved. This material is published for reading and personal study; it may not be copied, redistributed, or reused in other work without written permission.</p>
 </footer>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5e17c213f13c4007acb1416da43cfc9a"}'></script>
 </body>
 </html>
